@@ -57,7 +57,7 @@ class _SettingsPageState extends State<SettingsPage> {
 
   Future<void> _syncCloud() async {
     setState(() => _syncing = true);
-    final res = await SupabaseSyncService.instance.pullLatestContent();
+    final res = await SupabaseSyncService.instance.syncAll();
     if (!mounted) return;
     setState(() => _syncing = false);
     if (res.success) {
@@ -95,10 +95,10 @@ class _SettingsPageState extends State<SettingsPage> {
           const Divider(),
           ListTile(
             leading: const Icon(Icons.cloud_sync_rounded),
-            title: const Text('同步云端题库与讲解'),
+            title: const Text('云端双向同步（题库与学习记录）'),
             subtitle: Text(
               AppConfig.hasSupabase
-                  ? '已连接 Supabase 云端'
+                  ? '已连接 Supabase 云端，支持拉取新题库并备份历史/错题'
                   : '离线模式（打包时注入 SUPABASE_URL 可启用云端同步）',
             ),
             trailing: _syncing

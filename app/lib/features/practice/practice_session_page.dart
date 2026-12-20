@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 
 import '../../core/db/local_db.dart';
+import '../../core/services/supabase_sync_service.dart';
 import '../../core/services/tts_service.dart';
 import '../../models/study_models.dart';
 
@@ -105,6 +106,8 @@ class _PracticeSessionPageState extends State<PracticeSessionPage> {
         session: session,
         attempts: _attempts,
       );
+      // 静默尝试云端备份（失败不影响本地保存）
+      SupabaseSyncService.instance.pushStudyProgress();
       if (mounted) {
         setState(() => _finished = true);
       }
