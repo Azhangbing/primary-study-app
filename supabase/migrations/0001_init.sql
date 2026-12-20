@@ -203,3 +203,18 @@ values
   ('renjiao_2026_math', 'math', '人民教育出版社', 2026, '人教版数学（2026新版）'),
   ('pep_2026_en', 'english', '人民教育出版社（PEP）', 2026, '人教版PEP英语（2026新版）')
 on conflict (id) do nothing;
+
+-- 最小必要表权限（适配 Supabase 新版 Postgres 默认权限）
+grant usage on schema public to anon, authenticated;
+grant select on
+  public.textbook_versions,
+  public.curriculum_nodes,
+  public.knowledge_points,
+  public.questions,
+  public.app_releases
+to anon, authenticated;
+grant select, insert, update, delete on
+  public.practice_sessions,
+  public.practice_attempts,
+  public.wrong_book
+to authenticated;
