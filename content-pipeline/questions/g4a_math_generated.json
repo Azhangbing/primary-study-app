@@ -1,0 +1,370 @@
+[
+  {
+    "id": "q_math_g4a_gen_mul_001",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l1",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp01"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "参数化生成·竖式计算",
+    "stem": "计算：172 × 32 = ________",
+    "media": {},
+    "options": [],
+    "answer": "5504",
+    "answer_aliases": [
+      "5,504"
+    ],
+    "explanation": {
+      "steps": [
+        "先算 172 × 2 = 344",
+        "再算 172 × 30 = 5160",
+        "相加得 5504"
+      ],
+      "key_point": "三位数乘两位数分两步相乘并对齐数位。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "172 * 32 == 5504"
+  },
+  {
+    "id": "q_math_g4a_gen_price_001",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u4_l2",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "knowledge_point_ids": [
+      "math_g4a_u4_kp01"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "2026新增单元·总价模型",
+    "stem": "文具店一盒彩笔有 10 支，共售 110 元。买 3 支这样的彩笔需要 ________ 元。",
+    "media": {},
+    "options": [],
+    "answer": "33",
+    "answer_aliases": [
+      "33元"
+    ],
+    "explanation": {
+      "steps": [
+        "求单价：110 ÷ 10 = 11（元/支）",
+        "求总价：11 × 3 = 33（元）"
+      ],
+      "key_point": "总价 = 单价 × 数量。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "(110 // 10) * 3 == 33"
+  },
+  {
+    "id": "q_math_g4a_gen_cr_001",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u8_l1",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "knowledge_point_ids": [
+      "math_g4a_u8_kp01"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 3,
+    "source_tag": "2026新版总复习·鸡兔同笼",
+    "stem": "笼子里有鸡和兔共 17 个头，44 条腿，兔有 ________ 只。",
+    "media": {},
+    "options": [],
+    "answer": "5",
+    "answer_aliases": [
+      "5只"
+    ],
+    "explanation": {
+      "steps": [
+        "假设全是鸡：17 × 2 = 34（条）腿",
+        "相差腿数：44 - 34 = 10（条）",
+        "兔的只数：10 ÷ (4 - 2) = 5（只）"
+      ],
+      "key_point": "检验：5×4 + 12×2 = 44 条腿。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "(44 - 17 * 2) // 2 == 5"
+  },
+  {
+    "id": "q_math_g4a_gen_mul_002",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l1",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp01"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "参数化生成·竖式计算",
+    "stem": "计算：396 × 38 = ________",
+    "media": {},
+    "options": [],
+    "answer": "15048",
+    "answer_aliases": [
+      "15,048"
+    ],
+    "explanation": {
+      "steps": [
+        "先算 396 × 8 = 3168",
+        "再算 396 × 30 = 11880",
+        "相加得 15048"
+      ],
+      "key_point": "三位数乘两位数分两步相乘并对齐数位。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "396 * 38 == 15048"
+  },
+  {
+    "id": "q_math_g4a_gen_price_002",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u4_l2",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "knowledge_point_ids": [
+      "math_g4a_u4_kp01"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "2026新增单元·总价模型",
+    "stem": "文具店一盒彩笔有 10 支，共售 120 元。买 9 支这样的彩笔需要 ________ 元。",
+    "media": {},
+    "options": [],
+    "answer": "108",
+    "answer_aliases": [
+      "108元"
+    ],
+    "explanation": {
+      "steps": [
+        "求单价：120 ÷ 10 = 12（元/支）",
+        "求总价：12 × 9 = 108（元）"
+      ],
+      "key_point": "总价 = 单价 × 数量。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "(120 // 10) * 9 == 108"
+  },
+  {
+    "id": "q_math_g4a_gen_cr_002",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u8_l1",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "knowledge_point_ids": [
+      "math_g4a_u8_kp01"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 3,
+    "source_tag": "2026新版总复习·鸡兔同笼",
+    "stem": "笼子里有鸡和兔共 15 个头，48 条腿，兔有 ________ 只。",
+    "media": {},
+    "options": [],
+    "answer": "9",
+    "answer_aliases": [
+      "9只"
+    ],
+    "explanation": {
+      "steps": [
+        "假设全是鸡：15 × 2 = 30（条）腿",
+        "相差腿数：48 - 30 = 18（条）",
+        "兔的只数：18 ÷ (4 - 2) = 9（只）"
+      ],
+      "key_point": "检验：9×4 + 6×2 = 48 条腿。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "(48 - 15 * 2) // 2 == 9"
+  },
+  {
+    "id": "q_math_g4a_gen_mul_003",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l1",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp01"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "参数化生成·竖式计算",
+    "stem": "计算：113 × 17 = ________",
+    "media": {},
+    "options": [],
+    "answer": "1921",
+    "answer_aliases": [
+      "1,921"
+    ],
+    "explanation": {
+      "steps": [
+        "先算 113 × 7 = 791",
+        "再算 113 × 10 = 1130",
+        "相加得 1921"
+      ],
+      "key_point": "三位数乘两位数分两步相乘并对齐数位。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "113 * 17 == 1921"
+  },
+  {
+    "id": "q_math_g4a_gen_price_003",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u4_l2",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "knowledge_point_ids": [
+      "math_g4a_u4_kp01"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "2026新增单元·总价模型",
+    "stem": "文具店一盒彩笔有 6 支，共售 24 元。买 3 支这样的彩笔需要 ________ 元。",
+    "media": {},
+    "options": [],
+    "answer": "12",
+    "answer_aliases": [
+      "12元"
+    ],
+    "explanation": {
+      "steps": [
+        "求单价：24 ÷ 6 = 4（元/支）",
+        "求总价：4 × 3 = 12（元）"
+      ],
+      "key_point": "总价 = 单价 × 数量。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "(24 // 6) * 3 == 12"
+  },
+  {
+    "id": "q_math_g4a_gen_cr_003",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u8_l1",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "knowledge_point_ids": [
+      "math_g4a_u8_kp01"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 3,
+    "source_tag": "2026新版总复习·鸡兔同笼",
+    "stem": "笼子里有鸡和兔共 12 个头，42 条腿，兔有 ________ 只。",
+    "media": {},
+    "options": [],
+    "answer": "9",
+    "answer_aliases": [
+      "9只"
+    ],
+    "explanation": {
+      "steps": [
+        "假设全是鸡：12 × 2 = 24（条）腿",
+        "相差腿数：42 - 24 = 18（条）",
+        "兔的只数：18 ÷ (4 - 2) = 9（只）"
+      ],
+      "key_point": "检验：9×4 + 3×2 = 42 条腿。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "(42 - 12 * 2) // 2 == 9"
+  },
+  {
+    "id": "q_math_g4a_gen_mul_004",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l1",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp01"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "参数化生成·竖式计算",
+    "stem": "计算：363 × 32 = ________",
+    "media": {},
+    "options": [],
+    "answer": "11616",
+    "answer_aliases": [
+      "11,616"
+    ],
+    "explanation": {
+      "steps": [
+        "先算 363 × 2 = 726",
+        "再算 363 × 30 = 10890",
+        "相加得 11616"
+      ],
+      "key_point": "三位数乘两位数分两步相乘并对齐数位。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "363 * 32 == 11616"
+  },
+  {
+    "id": "q_math_g4a_gen_price_004",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u4_l2",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "knowledge_point_ids": [
+      "math_g4a_u4_kp01"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "2026新增单元·总价模型",
+    "stem": "文具店一盒彩笔有 8 支，共售 48 元。买 6 支这样的彩笔需要 ________ 元。",
+    "media": {},
+    "options": [],
+    "answer": "36",
+    "answer_aliases": [
+      "36元"
+    ],
+    "explanation": {
+      "steps": [
+        "求单价：48 ÷ 8 = 6（元/支）",
+        "求总价：6 × 6 = 36（元）"
+      ],
+      "key_point": "总价 = 单价 × 数量。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "(48 // 8) * 6 == 36"
+  },
+  {
+    "id": "q_math_g4a_gen_cr_004",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u8_l1",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "knowledge_point_ids": [
+      "math_g4a_u8_kp01"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 3,
+    "source_tag": "2026新版总复习·鸡兔同笼",
+    "stem": "笼子里有鸡和兔共 15 个头，44 条腿，兔有 ________ 只。",
+    "media": {},
+    "options": [],
+    "answer": "7",
+    "answer_aliases": [
+      "7只"
+    ],
+    "explanation": {
+      "steps": [
+        "假设全是鸡：15 × 2 = 30（条）腿",
+        "相差腿数：44 - 30 = 14（条）",
+        "兔的只数：14 ÷ (4 - 2) = 7（只）"
+      ],
+      "key_point": "检验：7×4 + 8×2 = 44 条腿。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "(44 - 15 * 2) // 2 == 7"
+  }
+]

@@ -1,0 +1,56 @@
+[
+  {
+    "id": "en_g4a_u3_kp01",
+    "edition_id": "pep_2026_en",
+    "node_id": "en_g4a_u3_l1",
+    "grade": 4,
+    "semester": "up",
+    "subject": "english",
+    "title": "Unit 3 · Places we live in（社区场所）",
+    "summary": "掌握常用场所词汇与 There is a ... 句型，能介绍自己家附近的公共设施。",
+    "difficulty": 1,
+    "tags": ["There be", "场所词汇"],
+    "blocks": [
+      {
+        "type": "vocab",
+        "items": [
+          { "word": "park", "phonetic": "/pɑːk/", "meaning": "公园", "example": "There is a nice park near my home." },
+          { "word": "library", "phonetic": "/ˈlaɪbrəri/", "meaning": "图书馆", "example": "We often read books in the library." },
+          { "word": "hospital", "phonetic": "/ˈhɒspɪtl/", "meaning": "医院", "example": "The hospital is next to the shop." },
+          { "word": "playground", "phonetic": "/ˈpleɪɡraʊnd/", "meaning": "操场；游乐场", "example": "Children play on the playground." }
+        ]
+      },
+      {
+        "type": "concept",
+        "title": "There is 句型",
+        "text": "表示“某处有某物”用 There is a + 单数名词 + 地点。\n例：There is a library in our community."
+      }
+    ]
+  },
+  {
+    "id": "en_g4a_u4_kp01",
+    "edition_id": "pep_2026_en",
+    "node_id": "en_g4a_u4_l2",
+    "grade": 4,
+    "semester": "up",
+    "subject": "english",
+    "title": "Unit 4 · Helping in the community（正在做什么）",
+    "summary": "初步感知现在进行时 be + doing，能描述社区工作者和志愿者正在做的事。",
+    "difficulty": 2,
+    "tags": ["现在进行时", "社区服务"],
+    "blocks": [
+      {
+        "type": "vocab",
+        "items": [
+          { "word": "firefighter", "phonetic": "/ˈfaɪəfaɪtə/", "meaning": "消防员", "example": "A firefighter helps people stay safe." },
+          { "word": "cleaner", "phonetic": "/ˈkliːnə/", "meaning": "清洁工", "example": "The cleaner is sweeping the street." },
+          { "word": "driver", "phonetic": "/ˈdraɪvə/", "meaning": "司机", "example": "The bus driver is driving carefully." }
+        ]
+      },
+      {
+        "type": "tip",
+        "text": "be + 动词 -ing 表示“正在做某事”：He is cleaning the park.（他正在打扫公园。）"
+      }
+    ]
+  }
+]

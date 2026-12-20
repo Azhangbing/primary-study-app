@@ -1,0 +1,26 @@
+[
+  {
+    "id": "math_g4a_u6_kp01",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u6_l2",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "title": "复式条形统计图（读图与比较）",
+    "summary": "2026 新版移入本册！看懂图例、纵轴 1 格代表多少，能横向对比两组数据的差距与趋势。",
+    "difficulty": 2,
+    "tags": ["2026新版调整", "统计与概率"],
+    "blocks": [
+      {
+        "type": "concept",
+        "title": "读图三步法",
+        "text": "1. 看标题和图例：分清两种颜色的直条分别代表哪一组。\n2. 看横轴与纵轴：算出 1 格代表多少个单位。\n3. 比高低、算总和/差值：结合生活情景提出合理建议。"
+      },
+      {
+        "type": "svg",
+        "title": "四年级两个班借阅图书情况（复式条形图示意）",
+        "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 360 155' width='360' height='155'><rect width='360' height='155' rx='10' fill='#F8FAFC'/><line x1='45' y1='25' x2='45' y2='120' stroke='#64748B' stroke-width='2'/><line x1='45' y1='120' x2='335' y2='120' stroke='#64748B' stroke-width='2'/><text x='18' y='124' font-size='10' fill='#475569'>0</text><text x='14' y='88' font-size='10' fill='#475569'>20</text><text x='14' y='52' font-size='10' fill='#475569'>40</text><line x1='45' y1='84' x2='335' y2='84' stroke='#E2E8F0' stroke-dasharray='3,3'/><line x1='45' y1='48' x2='335' y2='48' stroke='#E2E8F0' stroke-dasharray='3,3'/><rect x='75' y='66' width='22' height='54' fill='#2563EB'/><rect x='101' y='48' width='22' height='72' fill='#10B981'/><text x='80' y='136' font-size='11' fill='#334155'>科普类</text><rect x='165' y='84' width='22' height='36' fill='#2563EB'/><rect x='191' y='66' width='22' height='54' fill='#10B981'/><text x='170' y='136' font-size='11' fill='#334155'>文学类</text><rect x='255' y='57' width='22' height='63' fill='#2563EB'/><rect x='281' y='75' width='22' height='45' fill='#10B981'/><text x='260' y='136' font-size='11' fill='#334155'>历史类</text><rect x='230' y='10' width='12' height='12' fill='#2563EB'/><text x='246' y='20' font-size='10' fill='#334155'>四(1)班</text><rect x='285' y='10' width='12' height='12' fill='#10B981'/><text x='301' y='20' font-size='10' fill='#334155'>四(2)班</text></svg>"
+      }
+    ]
+  }
+]

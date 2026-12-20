@@ -1,0 +1,146 @@
+[
+  {
+    "id": "en_g4a_u1_kp01",
+    "edition_id": "pep_2026_en",
+    "node_id": "en_g4a_u1_l1",
+    "grade": 4,
+    "semester": "up",
+    "subject": "english",
+    "title": "Unit 1A · Family jobs（家人职业问答）",
+    "summary": "掌握职业类核心词汇与询问家人职业的句型，注意职业名词前的冠词 a/an。",
+    "difficulty": 1,
+    "tags": ["PEP2026新版", "核心句型", "词汇"],
+    "blocks": [
+      {
+        "type": "vocab",
+        "items": [
+          { "word": "doctor", "phonetic": "/ˈdɒktə(r)/", "meaning": "医生", "example": "My mother is a doctor." },
+          { "word": "farmer", "phonetic": "/ˈfɑːmə(r)/", "meaning": "农民", "example": "My grandpa is a farmer." },
+          { "word": "nurse", "phonetic": "/nɜːs/", "meaning": "护士", "example": "She is a kind nurse." },
+          { "word": "factory worker", "phonetic": "/ˈfæktri ˈwɜːkə(r)/", "meaning": "工厂工人", "example": "His father is a factory worker." },
+          { "word": "office worker", "phonetic": "/ˈɒfɪs ˈwɜːkə(r)/", "meaning": "上班族；公司职员", "example": "My aunt is an office worker." }
+        ]
+      },
+      {
+        "type": "concept",
+        "title": "核心句型",
+        "text": "— What's your father's job?\n— He's a factory worker.\n— Is this your mother? What's her job?\n— Yes, she's a doctor."
+      },
+      {
+        "type": "pitfall",
+        "text": "注意冠词：office 开头是元音音素 /ɒ/，所以说 an office worker，不能说 a office worker！"
+      }
+    ]
+  },
+  {
+    "id": "en_g4a_u1_kp02",
+    "edition_id": "pep_2026_en",
+    "node_id": "en_g4a_u1_l2",
+    "grade": 4,
+    "semester": "up",
+    "subject": "english",
+    "title": "Unit 1B · Chores at home（帮家里做家务）",
+    "summary": "学会表达日常家务活动和询问“我们可以为家人做什么”。",
+    "difficulty": 1,
+    "tags": ["家务", "动词短语"],
+    "blocks": [
+      {
+        "type": "vocab",
+        "items": [
+          { "word": "sweep the floor", "phonetic": "/swiːp ðə flɔː/", "meaning": "扫地", "example": "I can sweep the floor." },
+          { "word": "clean the room", "phonetic": "/kliːn ðə ruːm/", "meaning": "打扫房间", "example": "Let's clean the room together." },
+          { "word": "cook", "phonetic": "/kʊk/", "meaning": "做饭；烹饪", "example": "We can cook for Mum and Dad." },
+          { "word": "look after", "phonetic": "/lʊk ˈɑːftə/", "meaning": "照顾", "example": "I often look after my little sister." }
+        ]
+      },
+      {
+        "type": "concept",
+        "title": "实用表达",
+        "text": "— How can we help our family?\n— We can sweep the floor and cook together!"
+      }
+    ]
+  },
+  {
+    "id": "en_g4a_u2_kp01",
+    "edition_id": "pep_2026_en",
+    "node_id": "en_g4a_u2_l1",
+    "grade": 4,
+    "semester": "up",
+    "subject": "english",
+    "title": "Unit 2 · Describing friends（描述朋友）",
+    "summary": "学会使用形容词与 has/have 区分“是谁/怎么样”和“拥有什么外貌特征”。",
+    "difficulty": 2,
+    "tags": ["形容词", "have/has"],
+    "blocks": [
+      {
+        "type": "vocab",
+        "items": [
+          { "word": "strong", "phonetic": "/strɒŋ/", "meaning": "强壮的", "example": "He is tall and strong." },
+          { "word": "kind", "phonetic": "/kaɪnd/", "meaning": "友好的；体贴的", "example": "She is very kind." },
+          { "word": "quiet", "phonetic": "/ˈkwaɪət/", "meaning": "文静的；安静的", "example": "My best friend is quiet." },
+          { "word": "short hair", "phonetic": "/ʃɔːt heə/", "meaning": "短发", "example": "He has short hair." }
+        ]
+      },
+      {
+        "type": "tip",
+        "text": "is vs has 口诀：高矮胖瘦性格用 is（He is tall and kind）；头发五官眼睛用 has（She has long hair and big eyes）。"
+      }
+    ]
+  },
+  {
+    "id": "en_g4a_u5_kp01",
+    "edition_id": "pep_2026_en",
+    "node_id": "en_g4a_u5_l1",
+    "grade": 4,
+    "semester": "up",
+    "subject": "english",
+    "title": "Unit 5 · The weather and us（询问天气）",
+    "summary": "掌握五种基础天气词汇与“今天天气怎么样”的标准问答。",
+    "difficulty": 1,
+    "tags": ["天气", "情景交际"],
+    "blocks": [
+      {
+        "type": "vocab",
+        "items": [
+          { "word": "sunny", "phonetic": "/ˈsʌni/", "meaning": "晴朗的", "example": "It's warm and sunny today." },
+          { "word": "windy", "phonetic": "/ˈwɪndi/", "meaning": "多风的", "example": "It's windy. Let's fly a kite!" },
+          { "word": "cloudy", "phonetic": "/ˈklaʊdi/", "meaning": "多云的", "example": "It's cloudy in Beijing." },
+          { "word": "rainy", "phonetic": "/ˈreɪni/", "meaning": "下雨的", "example": "It's rainy. Take an umbrella." },
+          { "word": "snowy", "phonetic": "/ˈsnəʊi/", "meaning": "下雪的", "example": "It's cold and snowy." }
+        ]
+      },
+      {
+        "type": "concept",
+        "title": "询问天气句型",
+        "text": "— What's the weather like in Harbin?\n— It's cold and snowy. We can make a snowman!"
+      }
+    ]
+  },
+  {
+    "id": "en_g4a_u6_kp01",
+    "edition_id": "pep_2026_en",
+    "node_id": "en_g4a_u6_l1",
+    "grade": 4,
+    "semester": "up",
+    "subject": "english",
+    "title": "Unit 6 · Seasons & clothes（季节与穿衣）",
+    "summary": "根据季节变化合理表达衣着，区分单复数衣物（coat vs socks）。",
+    "difficulty": 2,
+    "tags": ["衣物", "名词单复数"],
+    "blocks": [
+      {
+        "type": "vocab",
+        "items": [
+          { "word": "coat", "phonetic": "/kəʊt/", "meaning": "外套", "example": "It's cold. Wear your coat." },
+          { "word": "sweater", "phonetic": "/ˈswetə/", "meaning": "毛衣", "example": "This sweater is warm." },
+          { "word": "shirt", "phonetic": "/ʃɜːt/", "meaning": "衬衫", "example": "It's a blue shirt." },
+          { "word": "socks", "phonetic": "/sɒks/", "meaning": "袜子（常用复数）", "example": "Whose socks are these?" }
+        ]
+      },
+      {
+        "type": "pitfall",
+        "text": "问单个衣物用 Whose coat is this? → It's mine.；问成双衣物用 Whose socks are these? → They're mine."
+      }
+    ]
+  }
+]

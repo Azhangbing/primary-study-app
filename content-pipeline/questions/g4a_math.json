@@ -1,0 +1,351 @@
+[
+  {
+    "id": "q_math_g4a_u1_001",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u1_l1",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "knowledge_point_ids": ["math_g4a_u1_kp01"],
+    "q_type": "single_choice",
+    "difficulty": 1,
+    "source_tag": "基础巩固·分级读数",
+    "stem": "下面各数中，只读一个“零”的是（  ）。",
+    "media": {},
+    "options": [
+      { "key": "A", "text": "4005000" },
+      { "key": "B", "text": "4050020" },
+      { "key": "C", "text": "4000520" },
+      { "key": "D", "text": "4520000" }
+    ],
+    "answer": "C",
+    "explanation": {
+      "steps": [
+        "A：400 | 5000 → 四百万五千（0 个零）",
+        "B：405 | 0020 → 四百零五万零二十（2 个零）",
+        "C：400 | 0520 → 四百万零五百二十（1 个零）",
+        "D：452 | 0000 → 四百五十二万（0 个零）"
+      ],
+      "key_point": "注意分级后每一级中间连续 0 只读一个零。"
+    },
+    "verified_by": "rule"
+  },
+  {
+    "id": "q_math_g4a_u1_002",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u1_l2",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "knowledge_point_ids": ["math_g4a_u1_kp02"],
+    "q_type": "single_choice",
+    "difficulty": 2,
+    "source_tag": "2026新课标·生活情境",
+    "stem": "某市图书馆全年借阅量达到 44890 册次，省略万位后面的尾数约是（  ）。",
+    "media": {},
+    "options": [
+      { "key": "A", "text": "4 万" },
+      { "key": "B", "text": "4.5 万" },
+      { "key": "C", "text": "5 万" },
+      { "key": "D", "text": "44 万" }
+    ],
+    "answer": "A",
+    "explanation": {
+      "steps": [
+        "省略万位后面的尾数，只需要看千位上的数字。",
+        "44890 的千位是 4，4 < 5，所以直接舍去尾数，得到约 4 万。"
+      ],
+      "key_point": "四舍五入求近似数只看省略部分的最高位，不能连环进位。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "round(44890 / 10000) == 4"
+  },
+  {
+    "id": "q_math_g4a_u2_001",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u2_l1",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "knowledge_point_ids": ["math_g4a_u2_kp01"],
+    "q_type": "single_choice",
+    "difficulty": 1,
+    "source_tag": "图形与几何",
+    "stem": "图中 ∠1 和 ∠2 拼成一个平角，已知 ∠1 = 62°，那么 ∠2 是（  ）度。",
+    "media": {
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 280 120' width='280' height='120'><rect width='280' height='120' rx='10' fill='#F8FAFC'/><line x1='20' y1='90' x2='260' y2='90' stroke='#1E293B' stroke-width='3'/><line x1='140' y1='90' x2='196' y2='22' stroke='#2563EB' stroke-width='3'/><circle cx='140' cy='90' r='4' fill='#1E293B'/><path d='M 168 90 A 28 28 0 0 0 158 68' fill='none' stroke='#F59E0B' stroke-width='2.5'/><path d='M 158 68 A 28 28 0 0 0 112 90' fill='none' stroke='#10B981' stroke-width='2.5'/><text x='172' y='80' font-size='13' fill='#B45309'>62°</text><text x='100' y='65' font-size='13' fill='#047857'>∠2 = ?</text></svg>"
+    },
+    "options": [
+      { "key": "A", "text": "28°" },
+      { "key": "B", "text": "118°" },
+      { "key": "C", "text": "128°" },
+      { "key": "D", "text": "122°" }
+    ],
+    "answer": "B",
+    "explanation": {
+      "steps": [
+        "平角等于 180°。",
+        "∠2 = 180° - ∠1 = 180° - 62° = 118°。"
+      ],
+      "key_point": "平角 = 180°，两个角拼成平角就用 180° 减去已知角。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "180 - 62 == 118"
+  },
+  {
+    "id": "q_math_g4a_u2_002",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u2_l1",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "knowledge_point_ids": ["math_g4a_u2_kp01"],
+    "q_type": "true_false",
+    "difficulty": 1,
+    "source_tag": "概念辨析",
+    "stem": "1 个周角等于 2 个平角，也等于 4 个直角。",
+    "media": {},
+    "options": [],
+    "answer": "T",
+    "explanation": {
+      "steps": [
+        "周角 = 360°，平角 = 180°，直角 = 90°。",
+        "360° ÷ 180° = 2，360° ÷ 90° = 4，说法正确。"
+      ],
+      "key_point": "牢记：1 周角 = 2 平角 = 4 直角。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "(360 // 180 == 2) and (360 // 90 == 4)"
+  },
+  {
+    "id": "q_math_g4a_u3_001",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l1",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "knowledge_point_ids": ["math_g4a_u3_kp01"],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "竖式计算",
+    "stem": "计算：235 × 42 = ________",
+    "media": {},
+    "options": [],
+    "answer": "9870",
+    "answer_aliases": ["9,870"],
+    "explanation": {
+      "steps": [
+        "先算 235 × 2 = 470。",
+        "再算 235 × 40 = 9400。",
+        "最后相加：470 + 9400 = 9870。"
+      ],
+      "key_point": "十位上的 4 乘得的积末位要对齐十位。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "235 * 42 == 9870"
+  },
+  {
+    "id": "q_math_g4a_u3_002",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l1",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "knowledge_point_ids": ["math_g4a_u3_kp01"],
+    "q_type": "single_choice",
+    "difficulty": 2,
+    "source_tag": "末尾有0的乘法",
+    "stem": "算式 360 × 50 的积的末尾一共有（  ）个 0。",
+    "media": {},
+    "options": [
+      { "key": "A", "text": "2" },
+      { "key": "B", "text": "3" },
+      { "key": "C", "text": "4" },
+      { "key": "D", "text": "1" }
+    ],
+    "answer": "B",
+    "explanation": {
+      "steps": [
+        "先算 36 × 5 = 180（这里自己就多出 1 个 0）。",
+        "两个因数末尾原有 2 个 0，合起来共 3 个 0，结果是 18000。"
+      ],
+      "key_point": "不要只数因数末尾的 0，还要检查前面相乘是否又产生了新的 0。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "360 * 50 == 18000"
+  },
+  {
+    "id": "q_math_g4a_u4_001",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u4_l2",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "knowledge_point_ids": ["math_g4a_u4_kp01"],
+    "q_type": "single_choice",
+    "difficulty": 2,
+    "source_tag": "2026新增单元·总价模型",
+    "stem": "超市里一盒牛奶卖 48 元（内有 12 瓶），买 5 瓶这样的牛奶需要多少钱？",
+    "media": {},
+    "options": [
+      { "key": "A", "text": "16 元" },
+      { "key": "B", "text": "20 元" },
+      { "key": "C", "text": "24 元" },
+      { "key": "D", "text": "240 元" }
+    ],
+    "answer": "B",
+    "explanation": {
+      "steps": [
+        "第一步（求单价）：48 ÷ 12 = 4（元/瓶）。",
+        "第二步（求总价）：4 × 5 = 20（元）。"
+      ],
+      "key_point": "遇到“一盒/一箱共多少钱”，先除以数量求出单价。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "(48 // 12) * 5 == 20"
+  },
+  {
+    "id": "q_math_g4a_u4_002",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u4_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "knowledge_point_ids": ["math_g4a_u4_kp02"],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "2026新增单元·路程模型",
+    "stem": "复兴号高铁以 300 千米/时的速度匀速行驶，2 小时可以行驶 ________ 千米。",
+    "media": {},
+    "options": [],
+    "answer": "600",
+    "answer_aliases": ["600千米"],
+    "explanation": {
+      "steps": [
+        "已知速度 = 300 千米/时，时间 = 2 时。",
+        "路程 = 速度 × 时间 = 300 × 2 = 600（千米）。"
+      ],
+      "key_point": "时间单位（时）与速度单位（千米/时）一致，直接相乘即可。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "300 * 2 == 600"
+  },
+  {
+    "id": "q_math_g4a_u4_003",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u4_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "knowledge_point_ids": ["math_g4a_u4_kp02"],
+    "q_type": "single_choice",
+    "difficulty": 2,
+    "source_tag": "2026新增单元·生活情境",
+    "stem": "小明从家步行去学校，速度是 65 米/分，走了 14 分钟正好到达，家到学校有多远？",
+    "media": {},
+    "options": [
+      { "key": "A", "text": "810 米" },
+      { "key": "B", "text": "910 米" },
+      { "key": "C", "text": "920 米" },
+      { "key": "D", "text": "790 米" }
+    ],
+    "answer": "B",
+    "explanation": {
+      "steps": [
+        "路程 = 速度 × 时间 = 65 × 14。",
+        "拆算：65 × 10 = 650，65 × 4 = 260，650 + 260 = 910（米）。"
+      ],
+      "key_point": "两位数乘法可拆成整十数和个位数分别相乘再相加。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "65 * 14 == 910"
+  },
+  {
+    "id": "q_math_g4a_u5_001",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u5_l2",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "knowledge_point_ids": ["math_g4a_u5_kp01"],
+    "q_type": "single_choice",
+    "difficulty": 1,
+    "source_tag": "图形特征",
+    "stem": "下列关于梯形的说法，正确的是（  ）。",
+    "media": {},
+    "options": [
+      { "key": "A", "text": "两组对边分别平行" },
+      { "key": "B", "text": "只有一组对边平行" },
+      { "key": "C", "text": "四个角都是直角" },
+      { "key": "D", "text": "梯形是特殊的平行四边形" }
+    ],
+    "answer": "B",
+    "explanation": {
+      "steps": [
+        "梯形的定义：只有一组对边平行的四边形叫梯形。",
+        "长方形和正方形才是特殊的平行四边形。"
+      ],
+      "key_point": "平行四边形 = 两组对边平行；梯形 = 只有一组对边平行。"
+    },
+    "verified_by": "manual"
+  },
+  {
+    "id": "q_math_g4a_u8_001",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u8_l1",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "knowledge_point_ids": ["math_g4a_u8_kp01"],
+    "q_type": "single_choice",
+    "difficulty": 3,
+    "source_tag": "2026新版总复习·鸡兔同笼",
+    "stem": "笼子里有鸡和兔共 12 个头，34 条腿，请问兔有多少只？",
+    "media": {},
+    "options": [
+      { "key": "A", "text": "4 只" },
+      { "key": "B", "text": "5 只" },
+      { "key": "C", "text": "6 只" },
+      { "key": "D", "text": "7 只" }
+    ],
+    "answer": "B",
+    "explanation": {
+      "steps": [
+        "假设全是鸡：12 × 2 = 24（条）腿。",
+        "少了腿数：34 - 24 = 10（条）。",
+        "每把一只鸡换成兔多 2 条腿，所以兔有 10 ÷ (4 - 2) = 5（只）。"
+      ],
+      "key_point": "假设全是鸡，差值除以 2 得兔的数量；检验：5×4 + 7×2 = 34 条腿。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "(34 - 12 * 2) // 2 == 5"
+  },
+  {
+    "id": "q_math_g4a_u8_002",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u8_l1",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "knowledge_point_ids": ["math_g4a_u8_kp01"],
+    "q_type": "short_answer",
+    "difficulty": 3,
+    "source_tag": "思维拓展",
+    "stem": "停车场有小轿车（4 个轮子）和自行车（2 个轮子）共 15 辆，数一数一共有 44 个轮子。小轿车和自行车各有多少辆？请写出假设法过程。",
+    "media": {},
+    "options": [],
+    "answer": "小轿车 7 辆，自行车 8 辆。",
+    "explanation": {
+      "steps": [
+        "假设全是自行车：15 × 2 = 30（个）轮子。",
+        "实际多出：44 - 30 = 14（个）轮子。",
+        "小轿车数量：14 ÷ (4 - 2) = 7（辆）。",
+        "自行车数量：15 - 7 = 8（辆）。",
+        "检验：7 × 4 + 8 × 2 = 28 + 16 = 44（个）。"
+      ],
+      "key_point": "“车轮问题”本质就是鸡兔同笼模型，学会迁移！"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "(44 - 15 * 2) // 2 == 7 and (7 * 4 + 8 * 2 == 44)"
+  }
+]

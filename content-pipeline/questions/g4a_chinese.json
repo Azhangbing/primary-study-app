@@ -1,0 +1,280 @@
+[
+  {
+    "id": "q_zh_g4a_u1_001",
+    "edition_id": "tongbian_2026_zh",
+    "node_id": "zh_g4a_u1_l1",
+    "grade": 4,
+    "semester": "up",
+    "subject": "chinese",
+    "knowledge_point_ids": ["zh_g4a_u1_kp01"],
+    "q_type": "single_choice",
+    "difficulty": 1,
+    "source_tag": "2026新课标·基础巩固",
+    "stem": "《观潮》一文描写钱塘江大潮时，是按照什么顺序展开的？",
+    "media": {},
+    "options": [
+      { "key": "A", "text": "潮来时 → 潮来前 → 潮去后" },
+      { "key": "B", "text": "潮来前 → 潮来时 → 潮去后" },
+      { "key": "C", "text": "总述 → 分述 → 倒叙" },
+      { "key": "D", "text": "江北 → 江南 → 江心" }
+    ],
+    "answer": "B",
+    "explanation": {
+      "steps": [
+        "第 2 自然段写潮来前风平浪静、薄雾笼罩的江面。",
+        "第 3—4 自然段按由远及近写出潮来时从“一条白线”到“山崩地裂”的壮观景象。",
+        "第 5 自然段写潮头西去后余波漫天卷地。"
+      ],
+      "key_point": "时间顺序：潮来前 → 潮来时 → 潮去后。"
+    },
+    "verified_by": "manual"
+  },
+  {
+    "id": "q_zh_g4a_u1_002",
+    "edition_id": "tongbian_2026_zh",
+    "node_id": "zh_g4a_u1_l1",
+    "grade": 4,
+    "semester": "up",
+    "subject": "chinese",
+    "knowledge_point_ids": ["zh_g4a_u1_kp01"],
+    "q_type": "single_choice",
+    "difficulty": 2,
+    "source_tag": "2026新课标·字音辨析",
+    "stem": "下列加点字读音完全正确的一项是（  ）。",
+    "media": {},
+    "options": [
+      { "key": "A", "text": "薄雾（báo）  屹立（yì）" },
+      { "key": "B", "text": "薄雾（bó）  人声鼎沸（fèi）" },
+      { "key": "C", "text": "闷雷（mēn）  横贯（guàn）" },
+      { "key": "D", "text": "号叫（hào）  匀称（chèng）" }
+    ],
+    "answer": "B",
+    "explanation": {
+      "steps": [
+        "A 项“薄雾”的“薄”应读 bó（不是 báo）。",
+        "C 项“闷雷”的“闷”应读 mèn（不是 mēn）。",
+        "D 项“号叫”应读 háo，“匀称”应读 chèn。"
+      ],
+      "key_point": "重点区分多音字：薄（bó/báo）、闷（mèn/mēn）、号（háo/hào）、称（chèn/chēng）。"
+    },
+    "verified_by": "manual"
+  },
+  {
+    "id": "q_zh_g4a_u1_003",
+    "edition_id": "tongbian_2026_zh",
+    "node_id": "zh_g4a_u1_l1",
+    "grade": 4,
+    "semester": "up",
+    "subject": "chinese",
+    "knowledge_point_ids": ["zh_g4a_u1_kp01"],
+    "q_type": "true_false",
+    "difficulty": 1,
+    "source_tag": "基础巩固",
+    "stem": "“浪潮越来越近，犹如千万匹白色战马齐头并进，浩浩荡荡地飞奔而来。”这句话运用了比喻的修辞手法。",
+    "media": {},
+    "options": [],
+    "answer": "T",
+    "explanation": {
+      "steps": [
+        "把翻滚而来的白浪比作“千万匹白色战马”，用“犹如”连接本体和喻体。",
+        "生动写出了潮水声势浩大、气势磅礴的画面。"
+      ],
+      "key_point": "有本体、喻体、比喻词（犹如/好像/仿佛）的形象对比属于比喻。"
+    },
+    "verified_by": "manual"
+  },
+  {
+    "id": "q_zh_g4a_u1_004",
+    "edition_id": "tongbian_2026_zh",
+    "node_id": "zh_g4a_u1_l2",
+    "grade": 4,
+    "semester": "up",
+    "subject": "chinese",
+    "knowledge_point_ids": ["zh_g4a_u1_kp02"],
+    "q_type": "single_choice",
+    "difficulty": 2,
+    "source_tag": "2026新版精读强化",
+    "stem": "在《繁星》中，作者第三次看繁星是在哪里，感受是什么？",
+    "media": {},
+    "options": [
+      { "key": "A", "text": "家乡庭院，觉得像朋友" },
+      { "key": "B", "text": "南京菜园，觉得星光明亮" },
+      { "key": "C", "text": "海上舱面，觉得仿佛睡在母亲怀里" },
+      { "key": "D", "text": "山顶草原，觉得星光遥远" }
+    ],
+    "answer": "C",
+    "explanation": {
+      "steps": [
+        "第一次：从前在家乡七八月晚上的庭院里。",
+        "第二次：三年前在南京的菜园里。",
+        "第三次：如今在海上舱面仰望星空，感觉仿佛回到母亲的怀里。"
+      ],
+      "key_point": "记住三次看星的时间、地点、情感递进。"
+    },
+    "verified_by": "manual"
+  },
+  {
+    "id": "q_zh_g4a_u1_005",
+    "edition_id": "tongbian_2026_zh",
+    "node_id": "zh_g4a_u1_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "chinese",
+    "knowledge_point_ids": ["zh_g4a_u1_kp03"],
+    "q_type": "single_choice",
+    "difficulty": 1,
+    "source_tag": "画面联想",
+    "stem": "《花牛歌》中，花牛在草地里依次做了哪几件事？",
+    "media": {},
+    "options": [
+      { "key": "A", "text": "坐 → 眠 → 走 → 做梦" },
+      { "key": "B", "text": "跑 → 跳 → 飞 → 睡" },
+      { "key": "C", "text": "吃草 → 饮水 → 奔跑 → 归巢" },
+      { "key": "D", "text": "眠 → 坐 → 飞 → 做梦" }
+    ],
+    "answer": "A",
+    "explanation": {
+      "steps": [
+        "对应诗句四小节：花牛在草地里坐 / 眠 / 走 / 做梦。"
+      ],
+      "key_point": "抓住每小节开头的动词即可理清全诗画面。"
+    },
+    "verified_by": "manual"
+  },
+  {
+    "id": "q_zh_g4a_u3_001",
+    "edition_id": "tongbian_2026_zh",
+    "node_id": "zh_g4a_u3_l8",
+    "grade": 4,
+    "semester": "up",
+    "subject": "chinese",
+    "knowledge_point_ids": ["zh_g4a_u3_kp01"],
+    "q_type": "fill_blank",
+    "difficulty": 1,
+    "source_tag": "古诗默写",
+    "stem": "不识庐山真面目，________________。（宋·苏轼《题西林壁》）",
+    "media": {},
+    "options": [],
+    "answer": "只缘身在此山中",
+    "answer_aliases": ["只缘身在此山中。"],
+    "explanation": {
+      "steps": [
+        "前两句写出不同角度看到庐山不同形态。",
+        "后两句点明哲理：只缘（因为）身在此山中。"
+      ],
+      "key_point": "注意“缘”字的字形与含义（因为）。"
+    },
+    "verified_by": "manual"
+  },
+  {
+    "id": "q_zh_g4a_u3_002",
+    "edition_id": "tongbian_2026_zh",
+    "node_id": "zh_g4a_u3_l8",
+    "grade": 4,
+    "semester": "up",
+    "subject": "chinese",
+    "knowledge_point_ids": ["zh_g4a_u3_kp01"],
+    "q_type": "single_choice",
+    "difficulty": 2,
+    "source_tag": "诗意理解",
+    "stem": "“可怜九月初三夜，露似真珠月似弓”中的“可怜”一词的意思是（  ）。",
+    "media": {},
+    "options": [
+      { "key": "A", "text": "值得同情" },
+      { "key": "B", "text": "可爱" },
+      { "key": "C", "text": "可惜" },
+      { "key": "D", "text": "害怕" }
+    ],
+    "answer": "B",
+    "explanation": {
+      "steps": [
+        "白居易赞美九月初三秋夜的露珠像珍珠、新月像弯弓，流露出喜爱之情。",
+        "在古诗语境中“可怜”常作“可爱”解。"
+      ],
+      "key_point": "古今异义词要放回诗句画面中理解。"
+    },
+    "verified_by": "manual"
+  },
+  {
+    "id": "q_zh_g4a_u6_001",
+    "edition_id": "tongbian_2026_zh",
+    "node_id": "zh_g4a_u6_l17",
+    "grade": 4,
+    "semester": "up",
+    "subject": "chinese",
+    "knowledge_point_ids": ["zh_g4a_u6_kp01"],
+    "q_type": "short_answer",
+    "difficulty": 2,
+    "source_tag": "2026新增单元·表达训练",
+    "stem": "假如你要向来北京旅游的小朋友介绍长城，你会用到哪两种说明方法？请写出一条介绍语。",
+    "media": {},
+    "options": [],
+    "answer": "可使用“打比方”和“列数字”，例如：长城远看像一条蜿蜒在崇山峻岭间的长龙，八达岭一带城墙高大坚固，足有好几辆马车并行那么宽。",
+    "explanation": {
+      "steps": [
+        "要点 1：点出至少两种方法（如打比方、列数字、作比较）。",
+        "要点 2：语言通顺，能体现长城“长、高大、坚固”的特点或蕴含民族自豪感。"
+      ],
+      "key_point": "推荐景点或文化遗产时，抓住最鲜明特点并用具体形象的方法表达。"
+    },
+    "verified_by": "manual"
+  },
+  {
+    "id": "q_zh_g4a_u7_001",
+    "edition_id": "tongbian_2026_zh",
+    "node_id": "zh_g4a_u7_l23",
+    "grade": 4,
+    "semester": "up",
+    "subject": "chinese",
+    "knowledge_point_ids": ["zh_g4a_u7_kp01"],
+    "q_type": "single_choice",
+    "difficulty": 2,
+    "source_tag": "文言文理解",
+    "stem": "“看道边李树多子折枝，诸儿竞走取之”中的“竞走”意思是（  ）。",
+    "media": {},
+    "options": [
+      { "key": "A", "text": "比赛散步" },
+      { "key": "B", "text": "争着跑过去" },
+      { "key": "C", "text": "慢慢走开" },
+      { "key": "D", "text": "田径比赛项目" }
+    ],
+    "answer": "B",
+    "explanation": {
+      "steps": [
+        "“竞”是争着，“走”在古代汉语里是“跑”的意思。",
+        "整句意思是：其他小孩都争着跑过去摘李子。"
+      ],
+      "key_point": "记住古汉语高频词：走 = 跑，尝 = 曾经，唯 = 只有。"
+    },
+    "verified_by": "manual"
+  },
+  {
+    "id": "q_zh_g4a_u7_002",
+    "edition_id": "tongbian_2026_zh",
+    "node_id": "zh_g4a_u7_l23",
+    "grade": 4,
+    "semester": "up",
+    "subject": "chinese",
+    "knowledge_point_ids": ["zh_g4a_u7_kp01"],
+    "q_type": "single_choice",
+    "difficulty": 1,
+    "source_tag": "文言文主旨",
+    "stem": "王戎判断道边李子是苦李的依据是什么？",
+    "media": {},
+    "options": [
+      { "key": "A", "text": "他提前尝过一口" },
+      { "key": "B", "text": "树长在路边却结满李子没人摘，说明一定是苦的" },
+      { "key": "C", "text": "李子的颜色发黑" },
+      { "key": "D", "text": "大人告诉他的" }
+    ],
+    "answer": "B",
+    "explanation": {
+      "steps": [
+        "王戎说：“树在道边而多子，此必苦李。”",
+        "如果李子甜，早就被路过的人摘光了。这体现了善于观察和推理的思维。"
+      ],
+      "key_point": "学会像王戎一样结合生活常识冷静推理。"
+    },
+    "verified_by": "manual"
+  }
+]

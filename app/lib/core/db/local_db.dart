@@ -1,0 +1,465 @@
+import 'dart:convert';
+
+import 'package:flutter/services.dart' show rootBundle;
+import 'package:path/path.dart' as p;
+import 'package:sqflite/sqflite.dart';
+
+import '../../models/study_models.dart';
+
+class LocalDb {
+  LocalDb._();
+  static final LocalDb instance = LocalDb._();
+
+  Database? _db;
+
+  Future<Database> get db async {
+    if (_db != null) return _db!;
+    final dir = await getDatabasesPath();
+    final path = p.join(dir, 'primary_study.db');
+    _db = await openDatabase(
+      path,
+      version: 1,
+      onCreate: (database, version) async {
+        await _createTables(database);
+      },
+    );
+    await _seedIfEmpty(_db!);
+    return _db!;
+  }
+
+  Future<void> _createTables(Database database) async {
+    await database.execute('''
+      CREATE TABLE curriculum_nodes (
+        id TEXT PRIMARY KEY,
+        edition_id TEXT NOT NULL,
+        grade INTEGER NOT NULL,
+        semester TEXT NOT NULL,
+        subject TEXT NOT NULL,
+        parent_id TEXT,
+        node_type TEXT NOT NULL,
+        title TEXT NOT NULL,
+        subtitle TEXT,
+        sort_order INTEGER NOT NULL DEFAULT 0
+      )
+    ''');
+    await database.execute('''
+      CREATE TABLE knowledge_points (
+        id TEXT PRIMARY KEY,
+        edition_id TEXT NOT NULL,
+        node_id TEXT NOT NULL,
+        grade INTEGER NOT NULL,
+        semester TEXT NOT NULL,
+        subject TEXT NOT NULL,
+        title TEXT NOT NULL,
+        summary TEXT,
+        difficulty INTEGER NOT NULL DEFAULT 1,
+        tags_json TEXT NOT NULL DEFAULT '[]',
+        blocks_json TEXT NOT NULL DEFAULT '[]'
+      )
+    ''');
+    await database.execute('''
+      CREATE TABLE questions (
+        id TEXT PRIMARY KEY,
+        edition_id TEXT NOT NULL,
+        node_id TEXT NOT NULL,
+        grade INTEGER NOT NULL,
+        semester TEXT NOT NULL,
+        subject TEXT NOT NULL,
+        kp_ids_json TEXT NOT NULL DEFAULT '[]',
+        q_type TEXT NOT NULL,
+        difficulty INTEGER NOT NULL DEFAULT 1,
+        source_tag TEXT,
+        stem TEXT NOT NULL,
+        media_json TEXT NOT NULL DEFAULT '{}',
+        options_json TEXT NOT NULL DEFAULT '[]',
+        answer TEXT NOT NULL,
+        aliases_json TEXT NOT NULL DEFAULT '[]',
+        explanation_json TEXT NOT NULL DEFAULT '{}',
+        verified_by TEXT
+      )
+    ''');
+    await database.execute('''
+      CREATE TABLE practice_sessions (
+        id TEXT PRIMARY KEY,
+        mode TEXT NOT NULL,
+        grade INTEGER NOT NULL,
+        semester TEXT NOT NULL,
+        subject TEXT NOT NULL,
+        title TEXT NOT NULL,
+        total_count INTEGER NOT NULL DEFAULT 0,
+        correct_count INTEGER NOT NULL DEFAULT 0,
+        duration_sec INTEGER NOT NULL DEFAULT 0,
+        started_at TEXT NOT NULL,
+        finished_at TEXT,
+        synced INTEGER NOT NULL DEFAULT 0
+      )
+    ''');
+    await database.execute('''
+      CREATE TABLE practice_attempts (
+        id TEXT PRIMARY KEY,
+        session_id TEXT NOT NULL,
+        question_id TEXT NOT NULL,
+        subject TEXT NOT NULL,
+        grade INTEGER NOT NULL,
+        user_answer TEXT NOT NULL,
+        is_correct INTEGER NOT NULL,
+        self_graded INTEGER NOT NULL DEFAULT 0,
+        snapshot_json TEXT NOT NULL,
+        answered_at TEXT NOT NULL,
+        synced INTEGER NOT NULL DEFAULT 0
+      )
+    ''');
+    await database.execute('''
+      CREATE TABLE wrong_book (
+        question_id TEXT PRIMARY KEY,
+        subject TEXT NOT NULL,
+        grade INTEGER NOT NULL,
+        wrong_count INTEGER NOT NULL DEFAULT 1,
+        consecutive_correct INTEGER NOT NULL DEFAULT 0,
+        mastered INTEGER NOT NULL DEFAULT 0,
+        last_wrong_at TEXT NOT NULL,
+        next_review_at TEXT,
+        snapshot_json TEXT NOT NULL,
+        synced INTEGER NOT NULL DEFAULT 0
+      )
+    ''');
+  }
+
+  Future<void> _seedIfEmpty(Database database) async {
+    final count = Sqflite.firstIntValue(
+          await database.rawQuery('SELECT COUNT(*) FROM curriculum_nodes'),
+        ) ??
+        0;
+    if (count > 0) return;
+
+    final raw = await rootBundle.loadString('assets/seed/seed_g4a.json');
+    final data = jsonDecode(raw) as Map<String, dynamic>;
+    final batch = database.batch();
+
+    for (final item in (data['curriculum_nodes'] as List)) {
+      batch.insert(
+        'curriculum_nodes',
+        CurriculumNode.fromMap(Map<String, dynamic>.from(item as Map)).toDbMap(),
+        conflictAlgorithm: ConflictAlgorithm.replace,
+      );
+    }
+    for (final item in (data['knowledge_points'] as List)) {
+      batch.insert(
+        'knowledge_points',
+        KnowledgePoint.fromJson(Map<String, dynamic>.from(item as Map)).toDbMap(),
+        conflictAlgorithm: ConflictAlgorithm.replace,
+      );
+    }
+    for (final item in (data['questions'] as List)) {
+      batch.insert(
+        'questions',
+        QuestionItem.fromJson(Map<String, dynamic>.from(item as Map)).toDbMap(),
+        conflictAlgorithm: ConflictAlgorithm.replace,
+      );
+    }
+    await batch.commit(noResult: true);
+  }
+
+  Future<void> upsertRemoteContent({
+    required List<CurriculumNode> nodes,
+    required List<KnowledgePoint> kps,
+    required List<QuestionItem> questions,
+  }) async {
+    final database = await db;
+    final batch = database.batch();
+    for (final n in nodes) {
+      batch.insert('curriculum_nodes', n.toDbMap(),
+          conflictAlgorithm: ConflictAlgorithm.replace);
+    }
+    for (final kp in kps) {
+      batch.insert('knowledge_points', kp.toDbMap(),
+          conflictAlgorithm: ConflictAlgorithm.replace);
+    }
+    for (final q in questions) {
+      batch.insert('questions', q.toDbMap(),
+          conflictAlgorithm: ConflictAlgorithm.replace);
+    }
+    await batch.commit(noResult: true);
+  }
+
+  Future<List<CurriculumNode>> getCurriculumNodes({
+    required int grade,
+    required String semester,
+    required String subject,
+  }) async {
+    final database = await db;
+    final rows = await database.query(
+      'curriculum_nodes',
+      where: 'grade = ? AND semester = ? AND subject = ?',
+      whereArgs: [grade, semester, subject],
+      orderBy: 'sort_order ASC, id ASC',
+    );
+    return rows.map(CurriculumNode.fromMap).toList();
+  }
+
+  Future<List<KnowledgePoint>> getKnowledgePointsByNode(String nodeId) async {
+    final database = await db;
+    final rows = await database.query(
+      'knowledge_points',
+      where: 'node_id = ?',
+      whereArgs: [nodeId],
+      orderBy: 'id ASC',
+    );
+    return rows.map(KnowledgePoint.fromDbMap).toList();
+  }
+
+  Future<List<KnowledgePoint>> getKnowledgePointsByUnit(String unitId) async {
+    final database = await db;
+    final rows = await database.rawQuery('''
+      SELECT kp.* FROM knowledge_points kp
+      LEFT JOIN curriculum_nodes cn ON kp.node_id = cn.id
+      WHERE kp.node_id = ? OR cn.parent_id = ?
+      ORDER BY cn.sort_order ASC, kp.id ASC
+    ''', [unitId, unitId]);
+    return rows.map(KnowledgePoint.fromDbMap).toList();
+  }
+
+  Future<List<QuestionItem>> getQuestions({
+    int? grade,
+    String? semester,
+    String? subject,
+    String? unitOrNodeId,
+    int? difficulty,
+    int? limit,
+    bool shuffle = true,
+  }) async {
+    final database = await db;
+    final where = <String>[];
+    final args = <Object?>[];
+
+    if (grade != null) {
+      where.add('q.grade = ?');
+      args.add(grade);
+    }
+    if (semester != null) {
+      where.add('q.semester = ?');
+      args.add(semester);
+    }
+    if (subject != null && subject != 'all') {
+      where.add('q.subject = ?');
+      args.add(subject);
+    }
+    if (difficulty != null && difficulty > 0) {
+      where.add('q.difficulty = ?');
+      args.add(difficulty);
+    }
+    if (unitOrNodeId != null) {
+      where.add('(q.node_id = ? OR cn.parent_id = ?)');
+      args.add(unitOrNodeId);
+      args.add(unitOrNodeId);
+    }
+
+    final whereClause = where.isEmpty ? '' : 'WHERE ${where.join(' AND ')}';
+    final rows = await database.rawQuery('''
+      SELECT q.* FROM questions q
+      LEFT JOIN curriculum_nodes cn ON q.node_id = cn.id
+      $whereClause
+      ORDER BY q.id ASC
+    ''', args);
+
+    final list = rows.map(QuestionItem.fromDbMap).toList();
+    if (shuffle) list.shuffle();
+    if (limit != null && list.length > limit) {
+      return list.sublist(0, limit);
+    }
+    return list;
+  }
+
+  Future<Map<String, int>> getQuestionCountByNode() async {
+    final database = await db;
+    final rows = await database.rawQuery('''
+      SELECT node_id, COUNT(*) AS cnt FROM questions GROUP BY node_id
+    ''');
+    return {
+      for (final r in rows)
+        r['node_id'] as String: (r['cnt'] as num).toInt(),
+    };
+  }
+
+  Future<Map<String, int>> getKpCountByNode() async {
+    final database = await db;
+    final rows = await database.rawQuery('''
+      SELECT node_id, COUNT(*) AS cnt FROM knowledge_points GROUP BY node_id
+    ''');
+    return {
+      for (final r in rows)
+        r['node_id'] as String: (r['cnt'] as num).toInt(),
+    };
+  }
+
+  Future<void> savePracticeResult({
+    required PracticeSession session,
+    required List<PracticeAttempt> attempts,
+  }) async {
+    final database = await db;
+    final batch = database.batch();
+    batch.insert(
+      'practice_sessions',
+      {
+        'id': session.id,
+        'mode': session.mode,
+        'grade': session.grade,
+        'semester': session.semester,
+        'subject': session.subject,
+        'title': session.title,
+        'total_count': session.totalCount,
+        'correct_count': session.correctCount,
+        'duration_sec': session.durationSec,
+        'started_at': session.startedAt.toIso8601String(),
+        'finished_at': session.finishedAt?.toIso8601String(),
+        'synced': 0,
+      },
+      conflictAlgorithm: ConflictAlgorithm.replace,
+    );
+
+    for (final a in attempts) {
+      batch.insert(
+        'practice_attempts',
+        {
+          'id': a.id,
+          'session_id': a.sessionId,
+          'question_id': a.questionId,
+          'subject': a.subject,
+          'grade': a.grade,
+          'user_answer': a.userAnswer,
+          'is_correct': a.isCorrect ? 1 : 0,
+          'self_graded': a.selfGraded ? 1 : 0,
+          'snapshot_json': jsonEncode(a.snapshot.toSnapshot()),
+          'answered_at': a.answeredAt.toIso8601String(),
+          'synced': 0,
+        },
+        conflictAlgorithm: ConflictAlgorithm.replace,
+      );
+    }
+    await batch.commit(noResult: true);
+
+    // 更新错题本（间隔复习节奏：1→2→4→7→15 天）
+    for (final a in attempts) {
+      final existing = await database.query(
+        'wrong_book',
+        where: 'question_id = ?',
+        whereArgs: [a.questionId],
+        limit: 1,
+      );
+      if (!a.isCorrect) {
+        final now = DateTime.now();
+        final wrongCount = existing.isEmpty
+            ? 1
+            : ((existing.first['wrong_count'] as num).toInt() + 1);
+        await database.insert(
+          'wrong_book',
+          {
+            'question_id': a.questionId,
+            'subject': a.subject,
+            'grade': a.grade,
+            'wrong_count': wrongCount,
+            'consecutive_correct': 0,
+            'mastered': 0,
+            'last_wrong_at': now.toIso8601String(),
+            'next_review_at': now.add(const Duration(days: 1)).toIso8601String(),
+            'snapshot_json': jsonEncode(a.snapshot.toSnapshot()),
+            'synced': 0,
+          },
+          conflictAlgorithm: ConflictAlgorithm.replace,
+        );
+      } else if (existing.isNotEmpty) {
+        final cc = ((existing.first['consecutive_correct'] as num).toInt()) + 1;
+        final mastered = cc >= 2 ? 1 : 0;
+        final nextDays = cc == 1 ? 2 : 7;
+        await database.update(
+          'wrong_book',
+          {
+            'consecutive_correct': cc,
+            'mastered': mastered,
+            'next_review_at':
+                DateTime.now().add(Duration(days: nextDays)).toIso8601String(),
+            'synced': 0,
+          },
+          where: 'question_id = ?',
+          whereArgs: [a.questionId],
+        );
+      }
+    }
+  }
+
+  Future<List<PracticeSession>> getSessions() async {
+    final database = await db;
+    final rows = await database.query(
+      'practice_sessions',
+      orderBy: 'started_at DESC',
+    );
+    return rows.map(PracticeSession.fromDbMap).toList();
+  }
+
+  Future<List<PracticeAttempt>> getAttemptsBySession(String sessionId) async {
+    final database = await db;
+    final rows = await database.query(
+      'practice_attempts',
+      where: 'session_id = ?',
+      whereArgs: [sessionId],
+      orderBy: 'answered_at ASC',
+    );
+    return rows.map(PracticeAttempt.fromDbMap).toList();
+  }
+
+  Future<List<WrongBookEntry>> getWrongBook({
+    String? subject,
+    bool includeMastered = false,
+  }) async {
+    final database = await db;
+    final where = <String>[];
+    final args = <Object?>[];
+    if (subject != null && subject != 'all') {
+      where.add('subject = ?');
+      args.add(subject);
+    }
+    if (!includeMastered) {
+      where.add('mastered = 0');
+    }
+    final rows = await database.query(
+      'wrong_book',
+      where: where.isEmpty ? null : where.join(' AND '),
+      whereArgs: args.isEmpty ? null : args,
+      orderBy: 'mastered ASC, last_wrong_at DESC',
+    );
+    return rows.map(WrongBookEntry.fromDbMap).toList();
+  }
+
+  Future<void> toggleWrongMastered(String questionId, bool mastered) async {
+    final database = await db;
+    await database.update(
+      'wrong_book',
+      {'mastered': mastered ? 1 : 0, 'synced': 0},
+      where: 'question_id = ?',
+      whereArgs: [questionId],
+    );
+  }
+
+  Future<Map<String, dynamic>> getStudyStats() async {
+    final database = await db;
+    final sRows = await database.rawQuery(
+      'SELECT COUNT(*) AS sessions, COALESCE(SUM(total_count),0) AS total, COALESCE(SUM(correct_count),0) AS correct FROM practice_sessions',
+    );
+    final wCount = Sqflite.firstIntValue(
+          await database.rawQuery(
+            'SELECT COUNT(*) FROM wrong_book WHERE mastered = 0',
+          ),
+        ) ??
+        0;
+    final r = sRows.first;
+    final total = (r['total'] as num).toInt();
+    final correct = (r['correct'] as num).toInt();
+    return {
+      'sessions': (r['sessions'] as num).toInt(),
+      'total': total,
+      'correct': correct,
+      'accuracy': total == 0 ? 0.0 : correct / total,
+      'active_wrong': wCount,
+    };
+  }
+}

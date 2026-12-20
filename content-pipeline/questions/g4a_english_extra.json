@@ -1,0 +1,59 @@
+[
+  {
+    "id": "q_en_g4a_u3_001",
+    "edition_id": "pep_2026_en",
+    "node_id": "en_g4a_u3_l1",
+    "grade": 4,
+    "semester": "up",
+    "subject": "english",
+    "knowledge_point_ids": ["en_g4a_u3_kp01"],
+    "q_type": "single_choice",
+    "difficulty": 1,
+    "source_tag": "PEP2026新版·场所词汇",
+    "stem": "We often go to the ______ to read quiet books after school.",
+    "media": { "audio_text": "We often go to the library to read quiet books after school." },
+    "options": [
+      { "key": "A", "text": "hospital" },
+      { "key": "B", "text": "library" },
+      { "key": "C", "text": "playground" },
+      { "key": "D", "text": "shop" }
+    ],
+    "answer": "B",
+    "explanation": {
+      "steps": [
+        "线索词是 read quiet books（安静看书），对应的场所是图书馆 library。"
+      ],
+      "key_point": "library 图书馆 / hospital 医院 / playground 操场。"
+    },
+    "verified_by": "manual"
+  },
+  {
+    "id": "q_en_g4a_u4_001",
+    "edition_id": "pep_2026_en",
+    "node_id": "en_g4a_u4_l2",
+    "grade": 4,
+    "semester": "up",
+    "subject": "english",
+    "knowledge_point_ids": ["en_g4a_u4_kp01"],
+    "q_type": "single_choice",
+    "difficulty": 2,
+    "source_tag": "PEP2026新版·现在进行时",
+    "stem": "Look! The cleaner ______ the street right now.",
+    "media": { "audio_text": "Look! The cleaner is sweeping the street right now." },
+    "options": [
+      { "key": "A", "text": "sweep" },
+      { "key": "B", "text": "sweeps" },
+      { "key": "C", "text": "is sweeping" },
+      { "key": "D", "text": "sweeping" }
+    ],
+    "answer": "C",
+    "explanation": {
+      "steps": [
+        "看到 Look! 和 right now（此刻），说明动作正在发生，要用现在进行时 be + 动词-ing。",
+        "The cleaner 是单数，所以用 is sweeping。"
+      ],
+      "key_point": "现在进行时不能漏掉 be 动词（am/is/are）。"
+    },
+    "verified_by": "manual"
+  }
+]

@@ -1,0 +1,34 @@
+{
+  "edition_id": "pep_2026_en",
+  "grade": 4,
+  "semester": "up",
+  "subject": "english",
+  "nodes": [
+    { "id": "en_g4a_u1", "parent_id": null, "node_type": "unit", "title": "Unit 1 Helping at home", "subtitle": "家庭劳动与家人职业表达", "sort_order": 1 },
+    { "id": "en_g4a_u1_l1", "parent_id": "en_g4a_u1", "node_type": "lesson", "title": "Part A · Family jobs", "subtitle": "What's your father's/mother's job?", "sort_order": 1 },
+    { "id": "en_g4a_u1_l2", "parent_id": "en_g4a_u1", "node_type": "lesson", "title": "Part B · Chores at home", "subtitle": "How can we help our family?", "sort_order": 2 },
+
+    { "id": "en_g4a_u2", "parent_id": null, "node_type": "unit", "title": "Unit 2 My friends", "subtitle": "描述朋友的外貌、性格与爱好", "sort_order": 2 },
+    { "id": "en_g4a_u2_l1", "parent_id": "en_g4a_u2", "node_type": "lesson", "title": "Part A · Describing friends", "subtitle": "He's/She's tall and kind.", "sort_order": 1 },
+    { "id": "en_g4a_u2_l2", "parent_id": "en_g4a_u2", "node_type": "lesson", "title": "Part B · Best friends together", "subtitle": "We often play / read together.", "sort_order": 2 },
+
+    { "id": "en_g4a_u3", "parent_id": null, "node_type": "unit", "title": "Unit 3 Places we live in", "subtitle": "介绍社区场所与设施", "sort_order": 3 },
+    { "id": "en_g4a_u3_l1", "parent_id": "en_g4a_u3", "node_type": "lesson", "title": "Part A · Around my home", "subtitle": "There is a park / library / hospital.", "sort_order": 1 },
+    { "id": "en_g4a_u3_l2", "parent_id": "en_g4a_u3", "node_type": "lesson", "title": "Part B · What we do there", "subtitle": "People go there to ...", "sort_order": 2 },
+
+    { "id": "en_g4a_u4", "parent_id": null, "node_type": "unit", "title": "Unit 4 Helping in the community", "subtitle": "社区服务与现在进行时感知", "sort_order": 4 },
+    { "id": "en_g4a_u4_l1", "parent_id": "en_g4a_u4", "node_type": "lesson", "title": "Part A · Community helpers", "subtitle": "firefighter, cleaner, driver, nurse", "sort_order": 1 },
+    { "id": "en_g4a_u4_l2", "parent_id": "en_g4a_u4", "node_type": "lesson", "title": "Part B · Helping now", "subtitle": "He is cleaning the park.", "sort_order": 2 },
+
+    { "id": "en_g4a_u5", "parent_id": null, "node_type": "unit", "title": "Unit 5 The weather and us", "subtitle": "询问天气与安排活动", "sort_order": 5 },
+    { "id": "en_g4a_u5_l1", "parent_id": "en_g4a_u5", "node_type": "lesson", "title": "Part A · What's the weather like?", "subtitle": "sunny, windy, cloudy, rainy, snowy", "sort_order": 1 },
+    { "id": "en_g4a_u5_l2", "parent_id": "en_g4a_u5", "node_type": "lesson", "title": "Part B · Weather & activities", "subtitle": "On sunny days, we can ...", "sort_order": 2 },
+
+    { "id": "en_g4a_u6", "parent_id": null, "node_type": "unit", "title": "Unit 6 Changing for the seasons", "subtitle": "四季变化与穿衣搭配", "sort_order": 6 },
+    { "id": "en_g4a_u6_l1", "parent_id": "en_g4a_u6", "node_type": "lesson", "title": "Part A · Clothes for seasons", "subtitle": "coat, sweater, shirt, dress, socks", "sort_order": 1 },
+    { "id": "en_g4a_u6_l2", "parent_id": "en_g4a_u6", "node_type": "lesson", "title": "Part B · My favourite season", "subtitle": "Which season do you like?", "sort_order": 2 },
+
+    { "id": "en_g4a_u7", "parent_id": null, "node_type": "unit", "title": "Revision · Let's help!", "subtitle": "四年级上册综合复习", "sort_order": 7 },
+    { "id": "en_g4a_u7_l1", "parent_id": "en_g4a_u7", "node_type": "lesson", "title": "Comprehensive Review", "subtitle": "综合对话与词汇回顾", "sort_order": 1 }
+  ]
+}

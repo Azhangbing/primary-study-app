@@ -1,0 +1,49 @@
+{
+  "edition_id": "tongbian_2026_zh",
+  "grade": 4,
+  "semester": "up",
+  "subject": "chinese",
+  "nodes": [
+    { "id": "zh_g4a_u1", "parent_id": null, "node_type": "unit", "title": "第一单元 自然之美", "subtitle": "边读边想象画面，感受自然之美", "sort_order": 1 },
+    { "id": "zh_g4a_u1_l1", "parent_id": "zh_g4a_u1", "node_type": "lesson", "title": "1 观潮", "subtitle": "精读 · 钱塘江大潮的壮观景象", "sort_order": 1 },
+    { "id": "zh_g4a_u1_l2", "parent_id": "zh_g4a_u1", "node_type": "lesson", "title": "2 繁星", "subtitle": "精读 · 不同时间地点的星空画面", "sort_order": 2 },
+    { "id": "zh_g4a_u1_l3", "parent_id": "zh_g4a_u1", "node_type": "lesson", "title": "3* 现代诗二首", "subtitle": "略读 · 秋晚的江上 / 花牛歌", "sort_order": 3 },
+
+    { "id": "zh_g4a_u2", "parent_id": null, "node_type": "unit", "title": "第二单元 阅读与思考", "subtitle": "从不同角度提出问题，学会思考", "sort_order": 2 },
+    { "id": "zh_g4a_u2_l4", "parent_id": "zh_g4a_u2", "node_type": "lesson", "title": "4 一个豆荚里的五粒豆", "subtitle": "精读 · 围绕课文内容提问", "sort_order": 1 },
+    { "id": "zh_g4a_u2_l5", "parent_id": "zh_g4a_u2", "node_type": "lesson", "title": "5 夜间飞行的秘密", "subtitle": "精读 · 蝙蝠与雷达的科学启示", "sort_order": 2 },
+    { "id": "zh_g4a_u2_l6", "parent_id": "zh_g4a_u2", "node_type": "lesson", "title": "6 方帽子店", "subtitle": "精读（新编） · 创新与改变", "sort_order": 3 },
+    { "id": "zh_g4a_u2_l7", "parent_id": "zh_g4a_u2", "node_type": "lesson", "title": "7* 田忌赛马", "subtitle": "略读（新编） · 观察与策略思维", "sort_order": 4 },
+
+    { "id": "zh_g4a_u3", "parent_id": null, "node_type": "unit", "title": "第三单元 处处留心皆学问", "subtitle": "连续细致的观察与准确表达", "sort_order": 3 },
+    { "id": "zh_g4a_u3_l8", "parent_id": "zh_g4a_u3", "node_type": "lesson", "title": "8 古诗三首", "subtitle": "精读 · 暮江吟 / 题西林壁 / 雪梅", "sort_order": 1 },
+    { "id": "zh_g4a_u3_l9", "parent_id": "zh_g4a_u3", "node_type": "lesson", "title": "9 爬山虎的脚", "subtitle": "精读 · 观察植物生长细节", "sort_order": 2 },
+    { "id": "zh_g4a_u3_l10", "parent_id": "zh_g4a_u3", "node_type": "lesson", "title": "10 蟋蟀的住宅", "subtitle": "精读 · 拟人化与严谨的观察", "sort_order": 3 },
+
+    { "id": "zh_g4a_u4", "parent_id": null, "node_type": "unit", "title": "第四单元 神话故事", "subtitle": "了解起因、经过、结果，感受神奇想象", "sort_order": 4 },
+    { "id": "zh_g4a_u4_l11", "parent_id": "zh_g4a_u4", "node_type": "lesson", "title": "11 盘古开天地", "subtitle": "精读 · 创世神话的神奇画面", "sort_order": 1 },
+    { "id": "zh_g4a_u4_l12", "parent_id": "zh_g4a_u4", "node_type": "lesson", "title": "12 精卫填海", "subtitle": "精读 · 文言神话与坚韧精神", "sort_order": 2 },
+    { "id": "zh_g4a_u4_l13", "parent_id": "zh_g4a_u4", "node_type": "lesson", "title": "13 普罗米修斯", "subtitle": "精读 · 英雄品质与故事脉络", "sort_order": 3 },
+    { "id": "zh_g4a_u4_l14", "parent_id": "zh_g4a_u4", "node_type": "lesson", "title": "14* 女娲补天", "subtitle": "略读 · 勇敢拯救人类", "sort_order": 4 },
+
+    { "id": "zh_g4a_u5", "parent_id": null, "node_type": "unit", "title": "第五单元 习作单元", "subtitle": "把一件事的过程写清楚", "sort_order": 5 },
+    { "id": "zh_g4a_u5_l15", "parent_id": "zh_g4a_u5", "node_type": "lesson", "title": "15 麻雀", "subtitle": "精读 · 写清看到的、听到的、想到的", "sort_order": 1 },
+    { "id": "zh_g4a_u5_l16", "parent_id": "zh_g4a_u5", "node_type": "lesson", "title": "16 爬天都峰", "subtitle": "精读 · 按顺序写清事情经过", "sort_order": 2 },
+
+    { "id": "zh_g4a_u6", "parent_id": null, "node_type": "unit", "title": "第六单元 中国世界文化遗产", "subtitle": "新增单元 · 读懂文化遗产的魅力", "sort_order": 6 },
+    { "id": "zh_g4a_u6_l17", "parent_id": "zh_g4a_u6", "node_type": "lesson", "title": "17 长城", "subtitle": "精读 · 气魄雄伟的古代防御工程", "sort_order": 1 },
+    { "id": "zh_g4a_u6_l18", "parent_id": "zh_g4a_u6", "node_type": "lesson", "title": "18 颐和园", "subtitle": "精读 · 移步换景的写景方法", "sort_order": 2 },
+    { "id": "zh_g4a_u6_l19", "parent_id": "zh_g4a_u6", "node_type": "lesson", "title": "19* 秦兵马俑", "subtitle": "略读 · 规模宏大与神态各异", "sort_order": 3 },
+
+    { "id": "zh_g4a_u7", "parent_id": null, "node_type": "unit", "title": "第七单元 童年成长与传统文化", "subtitle": "学会批注，理解人物心情与智慧", "sort_order": 7 },
+    { "id": "zh_g4a_u7_l20", "parent_id": "zh_g4a_u7", "node_type": "lesson", "title": "20 牛和鹅", "subtitle": "精读 · 用批注记录阅读体会", "sort_order": 1 },
+    { "id": "zh_g4a_u7_l21", "parent_id": "zh_g4a_u7", "node_type": "lesson", "title": "21 一只窝囊的大老虎", "subtitle": "精读 · 体会人物动作与心理", "sort_order": 2 },
+    { "id": "zh_g4a_u7_l22", "parent_id": "zh_g4a_u7", "node_type": "lesson", "title": "22* 陀螺", "subtitle": "略读 · 人不可貌相的童年感悟", "sort_order": 3 },
+    { "id": "zh_g4a_u7_l23", "parent_id": "zh_g4a_u7", "node_type": "lesson", "title": "23 王戎不取道旁李", "subtitle": "精读 · 文言小故事中的善于观察", "sort_order": 4 },
+
+    { "id": "zh_g4a_u8", "parent_id": null, "node_type": "unit", "title": "第八单元 家国情怀与历史人物", "subtitle": "把握主要内容，感受立志与担当", "sort_order": 8 },
+    { "id": "zh_g4a_u8_l24", "parent_id": "zh_g4a_u8", "node_type": "lesson", "title": "24 为中华之崛起而读书", "subtitle": "精读 · 少年周恩来的远大志向", "sort_order": 1 },
+    { "id": "zh_g4a_u8_l25", "parent_id": "zh_g4a_u8", "node_type": "lesson", "title": "25* 延安，我把你追寻", "subtitle": "略读 · 传承延安精神", "sort_order": 2 },
+    { "id": "zh_g4a_u8_l26", "parent_id": "zh_g4a_u8", "node_type": "lesson", "title": "26 古诗三首", "subtitle": "精读 · 凉州词 / 出塞 / 夏日绝句", "sort_order": 3 }
+  ]
+}

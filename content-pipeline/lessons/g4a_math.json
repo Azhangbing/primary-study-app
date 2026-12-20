@@ -1,0 +1,218 @@
+[
+  {
+    "id": "math_g4a_u1_kp01",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u1_l1",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "title": "万以上数的分级读写与“0”的读法",
+    "summary": "掌握个级、万级、亿级数位顺序表，用“先分级再读写”的方法做到不漏读、不多读。",
+    "difficulty": 1,
+    "tags": ["大数认识", "分级法"],
+    "blocks": [
+      {
+        "type": "concept",
+        "title": "四位分级原则",
+        "text": "从右边起每 4 位分一级：个级（个、十、百、千）、万级（万、十万、百万、千万）、亿级（亿、十亿、百亿、千亿）。每相邻两个计数单位之间的进率都是 10。"
+      },
+      {
+        "type": "tip",
+        "text": "读“0”口诀：每级末尾不管有几个 0，都不读；其他数位上有一个 0 或连续几个 0，都只读一个“零”。"
+      },
+      {
+        "type": "example",
+        "stem": "读出 30050400。",
+        "steps": [
+          "先分级：3005 | 0400（万级是 3005，个级是 0400）",
+          "万级 3005 读作“三千零五万”（连续两个 0 只读一个零）",
+          "个级 0400 读作“零四百”（开头有 0 要读，末尾两个 0 不读）"
+        ],
+        "answer": "三千零五万零四百"
+      }
+    ]
+  },
+  {
+    "id": "math_g4a_u1_kp02",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u1_l2",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "title": "大数的改写与“四舍五入”求近似数",
+    "summary": "区分精确改写（=）与四舍五入求近似数（≈），快速判断省略万位后的尾数。",
+    "difficulty": 2,
+    "tags": ["近似数", "改写"],
+    "blocks": [
+      {
+        "type": "concept",
+        "title": "精确改写 vs 近似数",
+        "text": "整万数去掉末尾 4 个 0 加“万”，大小不变，用“=”；非整万数省略万位后面的尾数时，只看千位数字：小于 5 舍去，大于或等于 5 向万位进 1，用“≈”。"
+      },
+      {
+        "type": "pitfall",
+        "text": "易错点：求“省略万位后面的尾数”只看千位！例如 44999 ≈ 4 万（千位是 4，不能连环进位看成 5 万）。"
+      }
+    ]
+  },
+  {
+    "id": "math_g4a_u2_kp01",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u2_l1",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "title": "角的分类：锐角、直角、钝角、平角、周角",
+    "summary": "建立角的度数范围直觉，掌握 1 周角 = 2 平角 = 4 直角的关系。",
+    "difficulty": 1,
+    "tags": ["角的度量", "图形与几何"],
+    "blocks": [
+      {
+        "type": "concept",
+        "title": "五类角大小排序",
+        "text": "锐角（<90°） < 直角（=90°） < 钝角（90°<角<180°） < 平角（=180°） < 周角（=360°）。"
+      },
+      {
+        "type": "svg",
+        "title": "角的大小关系示意图（锐角 50° 与直角 90°、平角 180°）",
+        "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 360 120' width='360' height='120'><rect width='360' height='120' rx='10' fill='#F8FAFC'/><line x1='25' y1='90' x2='105' y2='90' stroke='#2563EB' stroke-width='3'/><line x1='25' y1='90' x2='76' y2='29' stroke='#2563EB' stroke-width='3'/><path d='M 50 90 A 25 25 0 0 0 41 71' fill='none' stroke='#F59E0B' stroke-width='2.5'/><text x='46' y='108' font-size='12' fill='#334155'>锐角 50°</text><line x1='145' y1='90' x2='220' y2='90' stroke='#059669' stroke-width='3'/><line x1='145' y1='90' x2='145' y2='25' stroke='#059669' stroke-width='3'/><path d='M 145 75 L 160 75 L 160 90' fill='none' stroke='#F59E0B' stroke-width='2.5'/><text x='155' y='108' font-size='12' fill='#334155'>直角 90°</text><line x1='250' y1='75' x2='340' y2='75' stroke='#7C3AED' stroke-width='3'/><circle cx='295' cy='75' r='3.5' fill='#7C3AED'/><path d='M 275 75 A 20 20 0 0 1 315 75' fill='none' stroke='#F59E0B' stroke-width='2.5'/><text x='268' y='108' font-size='12' fill='#334155'>平角 180°</text></svg>"
+      },
+      {
+        "type": "pitfall",
+        "text": "平角不是一条直线，周角也不是一条射线——它们仍然有顶点和两条边！"
+      }
+    ]
+  },
+  {
+    "id": "math_g4a_u3_kp01",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l1",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "title": "三位数乘两位数笔算算理",
+    "summary": "理解分两步相乘并对齐数位，掌握因数末尾有 0 的简便竖式。",
+    "difficulty": 2,
+    "tags": ["计算", "竖式"],
+    "blocks": [
+      {
+        "type": "concept",
+        "title": "竖式计算两步法",
+        "text": "先用两位数个位上的数乘三位数，得数末位对齐个位；再用两位数十位上的数乘三位数，得数末位对齐十位；最后把两次的积相加。"
+      },
+      {
+        "type": "tip",
+        "text": "因数末尾有 0 时：先把 0 前面的数对齐相乘，再看两个因数末尾一共有几个 0，就在积的末尾添上几个 0。"
+      }
+    ]
+  },
+  {
+    "id": "math_g4a_u4_kp01",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u4_l2",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "title": "总价模型：单价 × 数量 = 总价",
+    "summary": "新版核心单元！理解单价含义，熟练运用三个基本公式互推解决购物情境题。",
+    "difficulty": 2,
+    "tags": ["2026新增单元", "乘法模型", "应用题"],
+    "blocks": [
+      {
+        "type": "concept",
+        "title": "总价模型三角公式",
+        "text": "• 总价 = 单价 × 数量\n• 单价 = 总价 ÷ 数量\n• 数量 = 总价 ÷ 单价\n注意：“单价”要写成复合单位，如 6 元/本、45 元/箱。"
+      },
+      {
+        "type": "example",
+        "stem": "每本笔记本 8 元，买 15 本需要多少钱？如果拿 160 元最多能买多少本？",
+        "steps": [
+          "求总价：8 × 15 = 120（元）",
+          "求数量：160 ÷ 8 = 20（本）"
+        ],
+        "answer": "买 15 本需要 120 元；160 元最多能买 20 本。"
+      },
+      {
+        "type": "pitfall",
+        "text": "常见陷阱：题目说“一盒（6瓶）卖 24 元”，问买 3 瓶多少钱，要先用 24 ÷ 6 = 4（元/瓶）算出单价，再乘 3。"
+      }
+    ]
+  },
+  {
+    "id": "math_g4a_u4_kp02",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u4_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "title": "路程模型：速度 × 时间 = 路程",
+    "summary": "读懂复合速度单位（如 60 千米/时），会用行程关系解决日常出行问题。",
+    "difficulty": 2,
+    "tags": ["2026新增单元", "乘法模型", "行程"],
+    "blocks": [
+      {
+        "type": "concept",
+        "title": "路程模型三角公式",
+        "text": "• 路程 = 速度 × 时间\n• 速度 = 路程 ÷ 时间\n• 时间 = 路程 ÷ 速度\n单位一定要匹配：速度是“米/分”，时间就必须换算成分钟。"
+      },
+      {
+        "type": "tip",
+        "text": "生活常见速度：步行约 65 米/分，骑车约 15 千米/时，高铁约 300 千米/时。"
+      }
+    ]
+  },
+  {
+    "id": "math_g4a_u5_kp01",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u5_l2",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "title": "平行四边形与梯形的特征",
+    "summary": "区分两组对边平行与只有一组对边平行，会找底和对应的高。",
+    "difficulty": 2,
+    "tags": ["几何", "尺规作图"],
+    "blocks": [
+      {
+        "type": "concept",
+        "title": "图形分类一目了然",
+        "text": "• 平行四边形：两组对边分别平行且相等，容易变形（具有不稳定性）。\n• 梯形：只有一组对边平行（平行的叫上底和下底，不平行的叫腰）。\n• 特殊四边形包含关系：长方形和正方形是特殊的平行四边形。"
+      },
+      {
+        "type": "svg",
+        "title": "平行四边形的底与高 / 梯形的上底、下底与高",
+        "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 360 120' width='360' height='120'><rect width='360' height='120' rx='10' fill='#F8FAFC'/><polygon points='45,25 145,25 120,90 20,90' fill='#DBEAFE' stroke='#2563EB' stroke-width='2.5'/><line x1='45' y1='25' x2='45' y2='90' stroke='#DC2626' stroke-width='2' stroke-dasharray='5,4'/><text x='50' y='62' font-size='12' fill='#DC2626'>高</text><text x='62' y='108' font-size='12' fill='#1E293B'>底（平行四边形）</text><polygon points='225,25 295,25 330,90 195,90' fill='#D1FAE5' stroke='#059669' stroke-width='2.5'/><line x1='225' y1='25' x2='225' y2='90' stroke='#DC2626' stroke-width='2' stroke-dasharray='5,4'/><text x='245' y='20' font-size='11' fill='#065F46'>上底</text><text x='230' y='62' font-size='12' fill='#DC2626'>高</text><text x='242' y='108' font-size='12' fill='#1E293B'>下底（梯形）</text></svg>"
+      }
+    ]
+  },
+  {
+    "id": "math_g4a_u8_kp01",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u8_l1",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "title": "鸡兔同笼（假设法入门）",
+    "summary": "2026 新版调入本册总复习！用“假设全是鸡”或“假设全是兔”快速求解。",
+    "difficulty": 3,
+    "tags": ["经典思维", "假设法"],
+    "blocks": [
+      {
+        "type": "concept",
+        "title": "假设法三步口诀",
+        "text": "1. 假设全是鸡：算出假设总脚数 = 头数 × 2\n2. 算脚数差：实际总脚数 - 假设总脚数\n3. 求兔数：脚数差 ÷ (4 - 2)，再求鸡数 = 头数 - 兔数。"
+      },
+      {
+        "type": "example",
+        "stem": "笼子里有鸡和兔共 10 个头，28 条腿，鸡和兔各有多少只？",
+        "steps": [
+          "假设全是鸡：10 × 2 = 20（条）",
+          "少了腿数：28 - 20 = 8（条）",
+          "兔的只数：8 ÷ (4 - 2) = 4（只）",
+          "鸡的只数：10 - 4 = 6（只）"
+        ],
+        "answer": "鸡有 6 只，兔有 4 只。"
+      }
+    ]
+  }
+]

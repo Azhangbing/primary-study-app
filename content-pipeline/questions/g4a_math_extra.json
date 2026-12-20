@@ -1,0 +1,33 @@
+[
+  {
+    "id": "q_math_g4a_u6_001",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u6_l2",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "knowledge_point_ids": ["math_g4a_u6_kp01"],
+    "q_type": "single_choice",
+    "difficulty": 2,
+    "source_tag": "2026新版调整·复式条形图",
+    "stem": "根据图中四(1)班和四(2)班借阅图书情况，哪一类图书是四(1)班借得比四(2)班多的？",
+    "media": {
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 360 155' width='360' height='155'><rect width='360' height='155' rx='10' fill='#F8FAFC'/><line x1='45' y1='25' x2='45' y2='120' stroke='#64748B' stroke-width='2'/><line x1='45' y1='120' x2='335' y2='120' stroke='#64748B' stroke-width='2'/><text x='18' y='124' font-size='10' fill='#475569'>0</text><text x='14' y='88' font-size='10' fill='#475569'>20</text><text x='14' y='52' font-size='10' fill='#475569'>40</text><line x1='45' y1='84' x2='335' y2='84' stroke='#E2E8F0' stroke-dasharray='3,3'/><line x1='45' y1='48' x2='335' y2='48' stroke='#E2E8F0' stroke-dasharray='3,3'/><rect x='75' y='66' width='22' height='54' fill='#2563EB'/><rect x='101' y='48' width='22' height='72' fill='#10B981'/><text x='80' y='136' font-size='11' fill='#334155'>科普类</text><rect x='165' y='84' width='22' height='36' fill='#2563EB'/><rect x='191' y='66' width='22' height='54' fill='#10B981'/><text x='170' y='136' font-size='11' fill='#334155'>文学类</text><rect x='255' y='57' width='22' height='63' fill='#2563EB'/><rect x='281' y='75' width='22' height='45' fill='#10B981'/><text x='260' y='136' font-size='11' fill='#334155'>历史类</text><rect x='230' y='10' width='12' height='12' fill='#2563EB'/><text x='246' y='20' font-size='10' fill='#334155'>四(1)班</text><rect x='285' y='10' width='12' height='12' fill='#10B981'/><text x='301' y='20' font-size='10' fill='#334155'>四(2)班</text></svg>"
+    },
+    "options": [
+      { "key": "A", "text": "科普类" },
+      { "key": "B", "text": "文学类" },
+      { "key": "C", "text": "历史类" },
+      { "key": "D", "text": "三类都一样多" }
+    ],
+    "answer": "C",
+    "explanation": {
+      "steps": [
+        "先看图例：蓝色为四(1)班，绿色为四(2)班。",
+        "科普类与文学类都是绿色直条更高；只有历史类蓝色直条高于绿色直条。"
+      ],
+      "key_point": "读复式条形统计图时，第一步一定要先看图例。"
+    },
+    "verified_by": "manual"
+  }
+]

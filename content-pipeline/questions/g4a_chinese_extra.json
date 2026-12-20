@@ -1,0 +1,60 @@
+[
+  {
+    "id": "q_zh_g4a_u2_001",
+    "edition_id": "tongbian_2026_zh",
+    "node_id": "zh_g4a_u2_l7",
+    "grade": 4,
+    "semester": "up",
+    "subject": "chinese",
+    "knowledge_point_ids": ["zh_g4a_u2_kp02"],
+    "q_type": "single_choice",
+    "difficulty": 1,
+    "source_tag": "2026新编·策略理解",
+    "stem": "《田忌赛马》中，孙膑建议田忌第一场先派哪匹马出战，才最终实现二胜一负？",
+    "media": {},
+    "options": [
+      { "key": "A", "text": "上等马对齐威王上等马" },
+      { "key": "B", "text": "下等马对齐威王上等马" },
+      { "key": "C", "text": "中等马对齐威王上等马" },
+      { "key": "D", "text": "上等马对齐威王下等马" }
+    ],
+    "answer": "B",
+    "explanation": {
+      "steps": [
+        "田忌每一等级的马都比齐威王略弱。",
+        "用下等马消耗齐威王的上等马，再用上等马对中等马、中等马对下等马，就能赢两场。"
+      ],
+      "key_point": "换个出场顺序、着眼全局，是典型的策略思维。"
+    },
+    "verified_by": "manual"
+  },
+  {
+    "id": "q_zh_g4a_u4_001",
+    "edition_id": "tongbian_2026_zh",
+    "node_id": "zh_g4a_u4_l12",
+    "grade": 4,
+    "semester": "up",
+    "subject": "chinese",
+    "knowledge_point_ids": ["zh_g4a_u4_kp01"],
+    "q_type": "single_choice",
+    "difficulty": 2,
+    "source_tag": "文言神话·字词",
+    "stem": "“常衔西山之木石，以堙于东海”中的“堙”读音和意思分别是（  ）。",
+    "media": {},
+    "options": [
+      { "key": "A", "text": "yān，淹没" },
+      { "key": "B", "text": "yīn，填塞" },
+      { "key": "C", "text": "yín，歌唱" },
+      { "key": "D", "text": "yān，冒烟" }
+    ],
+    "answer": "B",
+    "explanation": {
+      "steps": [
+        "精卫鸟叼来西山的树枝和石块，用来填塞东海。",
+        "“堙”读 yīn，意思是填塞。"
+      ],
+      "key_point": "重点字音：堙（yīn）、溺（nì）、衔（xián）。"
+    },
+    "verified_by": "manual"
+  }
+]
