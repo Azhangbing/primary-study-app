@@ -18,12 +18,21 @@ class LocalDb {
     final path = p.join(dir, 'primary_study.db');
     _db = await openDatabase(
       path,
-      version: 2,
+      version: 3,
       onCreate: (database, version) async {
         await _createTables(database);
       },
       onUpgrade: (database, oldVersion, newVersion) async {
-        // 升级时合并最新内置题库与知识点，保留用户历史记录和错题本
+        // v3 新增 questions.topic 专题分类字段；安全迁移并合并 3000+ 题库，保留全部历史与错题
+        if (oldVersion < 3) {
+          try {
+            await database.execute(
+              "ALTER TABLE questions ADD COLUMN topic TEXT NOT NULL DEFAULT '综合'",
+            );
+          } catch (_) {
+            // 列已存在时忽略
+          }
+        }
         await _syncSeedFromBundle(database);
       },
     );
@@ -69,6 +78,7 @@ class LocalDb {
         grade INTEGER NOT NULL,
         semester TEXT NOT NULL,
         subject TEXT NOT NULL,
+        topic TEXT NOT NULL DEFAULT '综合',
         kp_ids_json TEXT NOT NULL DEFAULT '[]',
         q_type TEXT NOT NULL,
         difficulty INTEGER NOT NULL DEFAULT 1,
@@ -230,6 +240,7 @@ class LocalDb {
     int? grade,
     String? semester,
     String? subject,
+    String? topic,
     String? unitOrNodeId,
     int? difficulty,
     int? limit,
@@ -250,6 +261,10 @@ class LocalDb {
     if (subject != null && subject != 'all') {
       where.add('q.subject = ?');
       args.add(subject);
+    }
+    if (topic != null && topic.isNotEmpty && topic != '全部专题') {
+      where.add('q.topic = ?');
+      args.add(topic);
     }
     if (difficulty != null && difficulty > 0) {
       where.add('q.difficulty = ?');
@@ -313,6 +328,34 @@ class LocalDb {
       for (final r in rows)
         r['subject'] as String: (r['cnt'] as num).toInt(),
     };
+  }
+
+  Future<List<({String topic, int count})>> getTopicsBySubject({
+    required int grade,
+    required String semester,
+    required String subject,
+  }) async {
+    final database = await db;
+    final rows = subject == 'all'
+        ? await database.rawQuery('''
+            SELECT topic, COUNT(*) AS cnt FROM questions
+            WHERE grade = ? AND semester = ?
+            GROUP BY topic
+            ORDER BY cnt DESC, topic ASC
+          ''', [grade, semester])
+        : await database.rawQuery('''
+            SELECT topic, COUNT(*) AS cnt FROM questions
+            WHERE grade = ? AND semester = ? AND subject = ?
+            GROUP BY topic
+            ORDER BY cnt DESC, topic ASC
+          ''', [grade, semester, subject]);
+    return [
+      for (final r in rows)
+        (
+          topic: (r['topic'] ?? '综合') as String,
+          count: (r['cnt'] as num).toInt(),
+        ),
+    ];
   }
 
   Future<void> savePracticeResult({

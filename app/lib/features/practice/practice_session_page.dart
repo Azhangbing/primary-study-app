@@ -258,7 +258,7 @@ class _PracticeSessionPageState extends State<PracticeSessionPage> {
                   border: Border.all(color: AppColors.divider),
                 ),
                 child: Text(
-                  _qTypeLabel(q.qType),
+                  '${q.topic} · ${_qTypeLabel(q.qType)}',
                   style: const TextStyle(
                     fontSize: 11,
                     fontWeight: FontWeight.w600,

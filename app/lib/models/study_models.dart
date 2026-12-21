@@ -164,6 +164,7 @@ class QuestionItem {
     required this.grade,
     required this.semester,
     required this.subject,
+    this.topic = '综合',
     required this.knowledgePointIds,
     required this.qType,
     required this.difficulty,
@@ -183,6 +184,7 @@ class QuestionItem {
   final int grade;
   final String semester;
   final String subject;
+  final String topic;
   final List<String> knowledgePointIds;
   final String qType; // single_choice / true_false / fill_blank / short_answer
   final int difficulty;
@@ -226,6 +228,7 @@ class QuestionItem {
         'grade': grade,
         'semester': semester,
         'subject': subject,
+        'topic': topic,
         'knowledge_point_ids': knowledgePointIds,
         'q_type': qType,
         'difficulty': difficulty,
@@ -246,6 +249,7 @@ class QuestionItem {
         grade: ((map['grade'] ?? 4) as num).toInt(),
         semester: (map['semester'] ?? 'up') as String,
         subject: map['subject'] as String,
+        topic: (map['topic'] ?? '综合') as String,
         knowledgePointIds: (map['knowledge_point_ids'] as List? ?? const [])
             .map((e) => '$e')
             .toList(),
@@ -273,6 +277,7 @@ class QuestionItem {
         grade: (map['grade'] as num).toInt(),
         semester: map['semester'] as String,
         subject: map['subject'] as String,
+        topic: (map['topic'] ?? '综合') as String,
         knowledgePointIds:
             (jsonDecode((map['kp_ids_json'] ?? '[]') as String) as List)
                 .map((e) => '$e')
@@ -305,6 +310,7 @@ class QuestionItem {
         'grade': grade,
         'semester': semester,
         'subject': subject,
+        'topic': topic,
         'kp_ids_json': jsonEncode(knowledgePointIds),
         'q_type': qType,
         'difficulty': difficulty,

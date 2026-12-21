@@ -18,10 +18,12 @@ class PracticeTabState extends State<PracticeTab> {
   static const int _grade = 4;
   static const String _semester = 'up';
 
-  String _subject = 'all';
+  String _subject = 'english';
+  String _selectedTopic = '全部专题';
   int _difficulty = 0; // 0 = 全部
   int _targetCount = 20; // 0 = 全部
   Map<String, int> _subjectQCounts = const {};
+  List<({String topic, int count})> _topics = const [];
   Map<String, dynamic> _stats = const {
     'sessions': 0,
     'total': 0,
@@ -42,26 +44,45 @@ class PracticeTabState extends State<PracticeTab> {
       grade: _grade,
       semester: _semester,
     );
+    final topics = await LocalDb.instance.getTopicsBySubject(
+      grade: _grade,
+      semester: _semester,
+      subject: _subject,
+    );
     if (mounted) {
       setState(() {
         _stats = s;
         _subjectQCounts = counts;
+        _topics = topics;
+        if (_selectedTopic != '全部专题' &&
+            !topics.any((t) => t.topic == _selectedTopic)) {
+          _selectedTopic = '全部专题';
+        }
       });
     }
+  }
+
+  Future<void> _selectSubject(String code) async {
+    setState(() {
+      _subject = code;
+      _selectedTopic = '全部专题';
+    });
+    await reload();
   }
 
   Future<void> _startBankPractice({
     required String title,
     required String mode,
-    String? subject,
-    int? difficulty,
+    required String subject,
+    required String topic,
+    required int difficulty,
     required int targetCount,
   }) async {
-    final effSubject = subject ?? 'all';
     final qs = await LocalDb.instance.getQuestions(
       grade: _grade,
       semester: _semester,
-      subject: effSubject,
+      subject: subject,
+      topic: topic,
       difficulty: difficulty,
       limit: targetCount == 0 ? null : targetCount,
       shuffle: true,
@@ -69,10 +90,10 @@ class PracticeTabState extends State<PracticeTab> {
 
     final finalList = List<QuestionItem>.from(qs);
 
-    // 数学专项或全科练习时，如果静态题库少于目标题数，自动用离线参数化出题器补足！
+    // 数学专项或全科（未限定特定非数学专题）题数不足时，自动用离线参数化出题器补齐
     if (targetCount > 0 &&
         finalList.length < targetCount &&
-        (effSubject == 'math' || effSubject == 'all')) {
+        (subject == 'math' || (subject == 'all' && topic == '全部专题'))) {
       final need = targetCount - finalList.length;
       final extra = MathGenerator.generateG4aSet(
         count: need,
@@ -84,7 +105,7 @@ class PracticeTabState extends State<PracticeTab> {
     if (!mounted) return;
     if (finalList.isEmpty) {
       ScaffoldMessenger.of(context).showSnackBar(
-        const SnackBar(content: Text('该筛选条件下暂无题目，请放宽难度或科目再试。')),
+        const SnackBar(content: Text('该筛选条件下暂无题目，请切换专题或难度再试。')),
       );
       return;
     }
@@ -96,26 +117,8 @@ class PracticeTabState extends State<PracticeTab> {
           mode: mode,
           grade: _grade,
           semester: _semester,
-          subject: effSubject,
+          subject: subject,
           questions: finalList,
-        ),
-      ),
-    );
-    await reload();
-    widget.onDataChanged();
-  }
-
-  Future<void> _startGeneratedMath(int count) async {
-    final qs = MathGenerator.generateG4aSet(count: count);
-    await Navigator.of(context).push(
-      MaterialPageRoute(
-        builder: (_) => PracticeSessionPage(
-          title: '数学计算特训（$count 题）',
-          mode: 'generated',
-          grade: _grade,
-          semester: _semester,
-          subject: 'math',
-          questions: qs,
         ),
       ),
     );
@@ -132,18 +135,18 @@ class PracticeTabState extends State<PracticeTab> {
     return ListView(
       padding: const EdgeInsets.fromLTRB(16, 12, 16, 28),
       children: [
-        // 顶部学习数据大卡片
+        // 顶部统计与年级卡片
         Container(
           padding: const EdgeInsets.all(18),
           decoration: BoxDecoration(
-            gradient: const LinearGradient(
-              colors: [Color(0xFF4F46E5), Color(0xFF2563EB)],
+            gradient: LinearGradient(
+              colors: selectedStyle.gradient,
               begin: Alignment.topLeft,
               end: Alignment.bottomRight,
             ),
             borderRadius: BorderRadius.circular(22),
             boxShadow: AppColors.softShadow(
-              color: const Color(0xFF2563EB),
+              color: selectedStyle.primary,
               opacity: 0.25,
             ),
           ),
@@ -165,7 +168,7 @@ class PracticeTabState extends State<PracticeTab> {
                         vertical: 4,
                       ),
                       decoration: BoxDecoration(
-                        color: Colors.white.withValues(alpha: 0.2),
+                        color: Colors.white.withValues(alpha: 0.22),
                         borderRadius: BorderRadius.circular(20),
                       ),
                       child: const Row(
@@ -190,10 +193,11 @@ class PracticeTabState extends State<PracticeTab> {
                   ),
                   const Spacer(),
                   Text(
-                    '静态题库 $totalBank 题 + 数学无限生成',
+                    '总题库 $totalBank 道',
                     style: TextStyle(
-                      fontSize: 11,
-                      color: Colors.white.withValues(alpha: 0.88),
+                      fontSize: 12,
+                      fontWeight: FontWeight.w600,
+                      color: Colors.white.withValues(alpha: 0.92),
                     ),
                   ),
                 ],
@@ -211,54 +215,8 @@ class PracticeTabState extends State<PracticeTab> {
             ],
           ),
         ),
-        const SizedBox(height: 20),
-        const Text(
-          '一键开始',
-          style: TextStyle(
-            fontSize: 16,
-            fontWeight: FontWeight.w800,
-            color: AppColors.textPrimary,
-          ),
-        ),
-        const SizedBox(height: 10),
-        Row(
-          children: [
-            Expanded(
-              child: _QuickCard(
-                icon: Icons.bolt_rounded,
-                gradient: const [Color(0xFF6366F1), Color(0xFF4F46E5)],
-                title: '每日综合 20 题',
-                subtitle: '语数英混合刷题',
-                onTap: () => _startBankPractice(
-                  title: '四上 · 每日综合 20 题',
-                  mode: 'daily',
-                  subject: 'all',
-                  targetCount: 20,
-                ),
-              ),
-            ),
-            const SizedBox(width: 12),
-            Expanded(
-              child: _QuickCard(
-                icon: Icons.calculate_rounded,
-                gradient: const [Color(0xFF10B981), Color(0xFF059669)],
-                title: '数学特训 20 题',
-                subtitle: '8 大题型无限生成',
-                onTap: () => _startGeneratedMath(20),
-              ),
-            ),
-          ],
-        ),
-        const SizedBox(height: 22),
-        const Text(
-          '自定义组卷练习',
-          style: TextStyle(
-            fontSize: 16,
-            fontWeight: FontWeight.w800,
-            color: AppColors.textPrimary,
-          ),
-        ),
-        const SizedBox(height: 10),
+        const SizedBox(height: 18),
+        // 分类筛选与组卷练习（已移除原“一键开始”栏）
         Container(
           padding: const EdgeInsets.all(16),
           decoration: BoxDecoration(
@@ -272,8 +230,8 @@ class PracticeTabState extends State<PracticeTab> {
               const Text(
                 '1. 选择科目',
                 style: TextStyle(
-                  fontSize: 14,
-                  fontWeight: FontWeight.w700,
+                  fontSize: 14.5,
+                  fontWeight: FontWeight.w800,
                   color: AppColors.textPrimary,
                 ),
               ),
@@ -284,13 +242,13 @@ class PracticeTabState extends State<PracticeTab> {
                 crossAxisCount: 2,
                 mainAxisSpacing: 8,
                 crossAxisSpacing: 8,
-                childAspectRatio: 2.6,
+                childAspectRatio: 2.55,
                 children: [
                   for (final s in const [
-                    SubjectStyle.all,
                     SubjectStyle.chinese,
                     SubjectStyle.math,
                     SubjectStyle.english,
+                    SubjectStyle.all,
                   ])
                     _MiniSubjectTile(
                       style: s,
@@ -298,16 +256,57 @@ class PracticeTabState extends State<PracticeTab> {
                           ? totalBank
                           : (_subjectQCounts[s.code] ?? 0),
                       selected: _subject == s.code,
-                      onTap: () => setState(() => _subject = s.code),
+                      onTap: () => _selectSubject(s.code),
                     ),
                 ],
               ),
-              const SizedBox(height: 16),
+              const SizedBox(height: 18),
+              Row(
+                children: [
+                  Text(
+                    '2. 选择专题分类（${selectedStyle.label}）',
+                    style: const TextStyle(
+                      fontSize: 14.5,
+                      fontWeight: FontWeight.w800,
+                      color: AppColors.textPrimary,
+                    ),
+                  ),
+                  const Spacer(),
+                  Text(
+                    '共 ${_topics.length} 类',
+                    style: const TextStyle(
+                      fontSize: 11.5,
+                      color: AppColors.textSecondary,
+                    ),
+                  ),
+                ],
+              ),
+              const SizedBox(height: 10),
+              Wrap(
+                spacing: 8,
+                runSpacing: 8,
+                children: [
+                  _PillChoice(
+                    label: '全部专题',
+                    selected: _selectedTopic == '全部专题',
+                    color: selectedStyle.primary,
+                    onTap: () => setState(() => _selectedTopic = '全部专题'),
+                  ),
+                  for (final t in _topics)
+                    _PillChoice(
+                      label: '${t.topic} (${t.count})',
+                      selected: _selectedTopic == t.topic,
+                      color: selectedStyle.primary,
+                      onTap: () => setState(() => _selectedTopic = t.topic),
+                    ),
+                ],
+              ),
+              const SizedBox(height: 18),
               const Text(
-                '2. 选择难度',
+                '3. 选择难度',
                 style: TextStyle(
-                  fontSize: 14,
-                  fontWeight: FontWeight.w700,
+                  fontSize: 14.5,
+                  fontWeight: FontWeight.w800,
                   color: AppColors.textPrimary,
                 ),
               ),
@@ -330,12 +329,12 @@ class PracticeTabState extends State<PracticeTab> {
                     ),
                 ],
               ),
-              const SizedBox(height: 16),
+              const SizedBox(height: 18),
               const Text(
-                '3. 每次练习题数',
+                '4. 每次练习题数',
                 style: TextStyle(
-                  fontSize: 14,
-                  fontWeight: FontWeight.w700,
+                  fontSize: 14.5,
+                  fontWeight: FontWeight.w800,
                   color: AppColors.textPrimary,
                 ),
               ),
@@ -346,9 +345,9 @@ class PracticeTabState extends State<PracticeTab> {
                 children: [
                   for (final entry in const [
                     (10, '10 题'),
-                    (15, '15 题'),
                     (20, '20 题'),
                     (30, '30 题'),
+                    (50, '50 题'),
                     (0, '全部'),
                   ])
                     _PillChoice(
@@ -359,47 +358,31 @@ class PracticeTabState extends State<PracticeTab> {
                     ),
                 ],
               ),
-              if (_subject == 'math' || _subject == 'all')
-                Padding(
-                  padding: const EdgeInsets.only(top: 10),
-                  child: Row(
-                    children: [
-                      Icon(Icons.auto_awesome_rounded,
-                          size: 15, color: selectedStyle.primary),
-                      const SizedBox(width: 6),
-                      const Expanded(
-                        child: Text(
-                          '题数不足时会自动用“离线数学出题器”补齐并保证答案准确',
-                          style: TextStyle(
-                            fontSize: 11.5,
-                            color: AppColors.textSecondary,
-                          ),
-                        ),
-                      ),
-                    ],
-                  ),
-                ),
-              const SizedBox(height: 18),
+              const SizedBox(height: 20),
               SizedBox(
                 width: double.infinity,
-                height: 50,
+                height: 52,
                 child: FilledButton.icon(
                   onPressed: () {
+                    final topicText =
+                        _selectedTopic == '全部专题' ? '综合' : _selectedTopic;
                     final countText =
                         _targetCount == 0 ? '全部' : '$_targetCount题';
                     _startBankPractice(
-                      title: '四上 · ${selectedStyle.label}（$countText）',
-                      mode: 'mixed',
+                      title: '四上·${selectedStyle.label}·$topicText（$countText）',
+                      mode: 'topic',
                       subject: _subject,
+                      topic: _selectedTopic,
                       difficulty: _difficulty,
                       targetCount: _targetCount,
                     );
                   },
-                  icon: const Icon(Icons.play_arrow_rounded, size: 22),
+                  icon: const Icon(Icons.play_arrow_rounded, size: 24),
                   label: Text(
-                    '开始 ${selectedStyle.label} 练习（${_targetCount == 0 ? '全部' : '$_targetCount 题'}）',
+                    '开始练习：${_selectedTopic == '全部专题' ? selectedStyle.label : _selectedTopic}（${_targetCount == 0 ? '全部' : '$_targetCount 题'}）',
+                    overflow: TextOverflow.ellipsis,
                     style: const TextStyle(
-                      fontSize: 15.5,
+                      fontSize: 15,
                       fontWeight: FontWeight.w700,
                     ),
                   ),
@@ -445,72 +428,6 @@ class _StatMetric extends StatelessWidget {
           ),
         ),
       ],
-    );
-  }
-}
-
-class _QuickCard extends StatelessWidget {
-  const _QuickCard({
-    required this.icon,
-    required this.gradient,
-    required this.title,
-    required this.subtitle,
-    required this.onTap,
-  });
-
-  final IconData icon;
-  final List<Color> gradient;
-  final String title;
-  final String subtitle;
-  final VoidCallback onTap;
-
-  @override
-  Widget build(BuildContext context) {
-    return InkWell(
-      borderRadius: BorderRadius.circular(20),
-      onTap: onTap,
-      child: Container(
-        padding: const EdgeInsets.all(16),
-        decoration: BoxDecoration(
-          gradient: LinearGradient(
-            colors: gradient,
-            begin: Alignment.topLeft,
-            end: Alignment.bottomRight,
-          ),
-          borderRadius: BorderRadius.circular(20),
-          boxShadow: AppColors.softShadow(color: gradient.last, opacity: 0.24),
-        ),
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            Container(
-              padding: const EdgeInsets.all(8),
-              decoration: BoxDecoration(
-                color: Colors.white.withValues(alpha: 0.22),
-                borderRadius: BorderRadius.circular(12),
-              ),
-              child: Icon(icon, color: Colors.white, size: 22),
-            ),
-            const SizedBox(height: 12),
-            Text(
-              title,
-              style: const TextStyle(
-                fontSize: 15,
-                fontWeight: FontWeight.w800,
-                color: Colors.white,
-              ),
-            ),
-            const SizedBox(height: 2),
-            Text(
-              subtitle,
-              style: TextStyle(
-                fontSize: 11.5,
-                color: Colors.white.withValues(alpha: 0.88),
-              ),
-            ),
-          ],
-        ),
-      ),
     );
   }
 }
@@ -600,7 +517,7 @@ class _PillChoice extends StatelessWidget {
       onTap: onTap,
       child: AnimatedContainer(
         duration: const Duration(milliseconds: 140),
-        padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 8),
+        padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 7),
         decoration: BoxDecoration(
           color: selected ? color : const Color(0xFFF1F5F9),
           borderRadius: BorderRadius.circular(20),
@@ -608,7 +525,7 @@ class _PillChoice extends StatelessWidget {
         child: Text(
           label,
           style: TextStyle(
-            fontSize: 13,
+            fontSize: 12.5,
             fontWeight: FontWeight.w700,
             color: selected ? Colors.white : AppColors.textPrimary,
           ),
