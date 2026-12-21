@@ -1,0 +1,444 @@
+[
+  {
+    "id": "q_zh_g4a_u1_006",
+    "edition_id": "tongbian_2026_zh",
+    "node_id": "zh_g4a_u1_l1",
+    "grade": 4,
+    "semester": "up",
+    "subject": "chinese",
+    "knowledge_point_ids": ["zh_g4a_u1_kp01"],
+    "q_type": "single_choice",
+    "difficulty": 1,
+    "source_tag": "基础巩固",
+    "stem": "《观潮》中描写“潮头西去”后江面的词语是（  ）。",
+    "media": {},
+    "options": [
+      { "key": "A", "text": "风平浪静" },
+      { "key": "B", "text": "漫天卷地、风号浪吼" },
+      { "key": "C", "text": "水平如镜" },
+      { "key": "D", "text": "悄无声息" }
+    ],
+    "answer": "B",
+    "explanation": {
+      "steps": ["课文最后一段描写潮去后余波还在漫天卷地般涌来，江面上依旧风号浪吼。"],
+      "key_point": "潮去后不是立刻平静，反衬大潮余威震撼。"
+    },
+    "verified_by": "manual"
+  },
+  {
+    "id": "q_zh_g4a_u1_007",
+    "edition_id": "tongbian_2026_zh",
+    "node_id": "zh_g4a_u1_l2",
+    "grade": 4,
+    "semester": "up",
+    "subject": "chinese",
+    "knowledge_point_ids": ["zh_g4a_u1_kp02"],
+    "q_type": "single_choice",
+    "difficulty": 1,
+    "source_tag": "文学常识",
+    "stem": "《繁星》的作者是谁？",
+    "media": {},
+    "options": [
+      { "key": "A", "text": "老舍" },
+      { "key": "B", "text": "巴金" },
+      { "key": "C", "text": "冰心" },
+      { "key": "D", "text": "朱自清" }
+    ],
+    "answer": "B",
+    "explanation": {
+      "steps": ["《繁星》选自巴金的散文集《海行杂记》。"],
+      "key_point": "牢记课文作者：《繁星》——巴金。"
+    },
+    "verified_by": "manual"
+  },
+  {
+    "id": "q_zh_g4a_u1_008",
+    "edition_id": "tongbian_2026_zh",
+    "node_id": "zh_g4a_u1_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "chinese",
+    "knowledge_point_ids": ["zh_g4a_u1_kp03"],
+    "q_type": "true_false",
+    "difficulty": 1,
+    "source_tag": "画面理解",
+    "stem": "《秋晚的江上》中“头白的芦苇，也妆成一瞬的红颜了”运用了拟人的修辞手法。",
+    "media": {},
+    "options": [],
+    "answer": "T",
+    "explanation": {
+      "steps": ["“妆成红颜”把芦苇当成爱打扮的人来写，形象写出夕阳余晖洒在芦苇上的色彩美。"],
+      "key_point": "赋予景物人的动作和情态即为拟人。"
+    },
+    "verified_by": "manual"
+  },
+  {
+    "id": "q_zh_g4a_u2_002",
+    "edition_id": "tongbian_2026_zh",
+    "node_id": "zh_g4a_u2_l5",
+    "grade": 4,
+    "semester": "up",
+    "subject": "chinese",
+    "knowledge_point_ids": ["zh_g4a_u2_kp01"],
+    "q_type": "single_choice",
+    "difficulty": 1,
+    "source_tag": "科普阅读",
+    "stem": "飞机雷达的“荧光屏”相当于蝙蝠身体上的哪个部分？",
+    "media": {},
+    "options": [
+      { "key": "A", "text": "嘴" },
+      { "key": "B", "text": "耳朵" },
+      { "key": "C", "text": "大脑" },
+      { "key": "D", "text": "翅膀" }
+    ],
+    "answer": "C",
+    "explanation": {
+      "steps": ["天线对应嘴（发波），接收装置对应耳朵（收波），荧光屏对应大脑（判断并显示障碍物）。"],
+      "key_point": "仿生学三组对应关系要记牢。"
+    },
+    "verified_by": "manual"
+  },
+  {
+    "id": "q_zh_g4a_u2_003",
+    "edition_id": "tongbian_2026_zh",
+    "node_id": "zh_g4a_u2_l5",
+    "grade": 4,
+    "semester": "up",
+    "subject": "chinese",
+    "knowledge_point_ids": ["zh_g4a_u2_kp01"],
+    "q_type": "single_choice",
+    "difficulty": 2,
+    "source_tag": "阅读策略·提问",
+    "stem": "下面哪个问题是从“联系生活经验”的角度提出来的？",
+    "media": {},
+    "options": [
+      { "key": "A", "text": "蝙蝠是用什么探路的？" },
+      { "key": "B", "text": "课文为什么要三次写实验过程？" },
+      { "key": "C", "text": "生活中还有哪些发明受到了动物的启发？" },
+      { "key": "D", "text": "超声波人耳能听到吗？" }
+    ],
+    "answer": "C",
+    "explanation": {
+      "steps": ["A、D 是针对内容提问，B 是针对写法提问，C 把课本知识迁移到了日常生活。"],
+      "key_point": "学会从内容、写法、生活启示三个角度提问。"
+    },
+    "verified_by": "manual"
+  },
+  {
+    "id": "q_zh_g4a_u2_004",
+    "edition_id": "tongbian_2026_zh",
+    "node_id": "zh_g4a_u2_l7",
+    "grade": 4,
+    "semester": "up",
+    "subject": "chinese",
+    "knowledge_point_ids": ["zh_g4a_u2_kp02"],
+    "q_type": "true_false",
+    "difficulty": 1,
+    "source_tag": "2026新编",
+    "stem": "在《田忌赛马》中，田忌赢是因为后来换了更强壮的马。",
+    "media": {},
+    "options": [],
+    "answer": "F",
+    "explanation": {
+      "steps": ["还是原来的三匹马，只是孙膑帮助调整了出场顺序，实现了二胜一负。"],
+      "key_point": "实力不变，策略改变结果。"
+    },
+    "verified_by": "manual"
+  },
+  {
+    "id": "q_zh_g4a_u3_003",
+    "edition_id": "tongbian_2026_zh",
+    "node_id": "zh_g4a_u3_l8",
+    "grade": 4,
+    "semester": "up",
+    "subject": "chinese",
+    "knowledge_point_ids": ["zh_g4a_u3_kp01"],
+    "q_type": "fill_blank",
+    "difficulty": 1,
+    "source_tag": "古诗默写",
+    "stem": "横看成岭侧成峰，________________。（宋·苏轼《题西林壁》）",
+    "media": {},
+    "options": [],
+    "answer": "远近高低各不同",
+    "answer_aliases": ["远近高低各不同。"],
+    "explanation": {
+      "steps": ["从横看、侧看、远近、高低不同角度看庐山，形态各不相同。"],
+      "key_point": "背诵《题西林壁》并理解多角度观察的哲理。"
+    },
+    "verified_by": "manual"
+  },
+  {
+    "id": "q_zh_g4a_u3_004",
+    "edition_id": "tongbian_2026_zh",
+    "node_id": "zh_g4a_u3_l8",
+    "grade": 4,
+    "semester": "up",
+    "subject": "chinese",
+    "knowledge_point_ids": ["zh_g4a_u3_kp01"],
+    "q_type": "single_choice",
+    "difficulty": 1,
+    "source_tag": "古诗理解",
+    "stem": "《暮江吟》中“一道残阳铺水中，半江瑟瑟半江红”的“瑟瑟”形容江水呈什么颜色？",
+    "media": {},
+    "options": [
+      { "key": "A", "text": "青绿色" },
+      { "key": "B", "text": "金黄色" },
+      { "key": "C", "text": "雪白色" },
+      { "key": "D", "text": "乌黑色" }
+    ],
+    "answer": "A",
+    "explanation": {
+      "steps": ["未受夕阳照射的那一半江面呈青绿色，受照射的呈红色，色彩对比鲜明。"],
+      "key_point": "瑟瑟：形容未受残阳照射的江水呈青绿色。"
+    },
+    "verified_by": "manual"
+  },
+  {
+    "id": "q_zh_g4a_u3_005",
+    "edition_id": "tongbian_2026_zh",
+    "node_id": "zh_g4a_u3_l8",
+    "grade": 4,
+    "semester": "up",
+    "subject": "chinese",
+    "knowledge_point_ids": ["zh_g4a_u3_kp01"],
+    "q_type": "single_choice",
+    "difficulty": 2,
+    "source_tag": "古诗字词",
+    "stem": "《题西林壁》“只缘身在此山中”的“缘”意思是（  ）。",
+    "media": {},
+    "options": [
+      { "key": "A", "text": "边缘" },
+      { "key": "B", "text": "因为" },
+      { "key": "C", "text": "缘分" },
+      { "key": "D", "text": "攀爬" }
+    ],
+    "answer": "B",
+    "explanation": {
+      "steps": ["整句意思是：只因为我自己就站在这座山里面，所以看不清它的全貌。"],
+      "key_point": "古诗高频词：缘 = 因为。"
+    },
+    "verified_by": "manual"
+  },
+  {
+    "id": "q_zh_g4a_u4_002",
+    "edition_id": "tongbian_2026_zh",
+    "node_id": "zh_g4a_u4_l12",
+    "grade": 4,
+    "semester": "up",
+    "subject": "chinese",
+    "knowledge_point_ids": ["zh_g4a_u4_kp01"],
+    "q_type": "single_choice",
+    "difficulty": 1,
+    "source_tag": "文言神话",
+    "stem": "《精卫填海》中“炎帝之少女，名曰女娃”的“少女”指的是（  ）。",
+    "media": {},
+    "options": [
+      { "key": "A", "text": "年轻漂亮的姑娘" },
+      { "key": "B", "text": "小女儿" },
+      { "key": "C", "text": "大女儿" },
+      { "key": "D", "text": "小女孩的朋友" }
+    ],
+    "answer": "B",
+    "explanation": {
+      "steps": ["古代汉语中“少女”指排行最小或年幼的女儿。"],
+      "key_point": "古今异义词重点记忆：少女 = 小女儿。"
+    },
+    "verified_by": "manual"
+  },
+  {
+    "id": "q_zh_g4a_u4_003",
+    "edition_id": "tongbian_2026_zh",
+    "node_id": "zh_g4a_u4_l12",
+    "grade": 4,
+    "semester": "up",
+    "subject": "chinese",
+    "knowledge_point_ids": ["zh_g4a_u4_kp01"],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "文言默写",
+    "stem": "女娃游于东海，溺而不返，故为精卫，常衔西山之木石，________________。",
+    "media": {},
+    "options": [],
+    "answer": "以堙于东海",
+    "answer_aliases": ["以堙于东海。"],
+    "explanation": {
+      "steps": ["原文：常衔西山之木石，以堙于东海。"],
+      "key_point": "注意“堙（yīn）”的写法：左土右西加土。"
+    },
+    "verified_by": "manual"
+  },
+  {
+    "id": "q_zh_g4a_u5_001",
+    "edition_id": "tongbian_2026_zh",
+    "node_id": "zh_g4a_u5_l15",
+    "grade": 4,
+    "semester": "up",
+    "subject": "chinese",
+    "knowledge_point_ids": ["zh_g4a_u5_kp01"],
+    "q_type": "single_choice",
+    "difficulty": 1,
+    "source_tag": "习作单元",
+    "stem": "《麻雀》一文把事情写清楚，作者在经过部分重点写了哪三方面？",
+    "media": {},
+    "options": [
+      { "key": "A", "text": "时间、地点、天气" },
+      { "key": "B", "text": "看到的、听到的、想到的" },
+      { "key": "C", "text": "比喻、排比、夸张" },
+      { "key": "D", "text": "开头、中间、结尾" }
+    ],
+    "answer": "B",
+    "explanation": {
+      "steps": ["把看到的动作、听到的叫声和想到的内心力量结合起来，画面就格外打动人。"],
+      "key_point": "写事锦囊：看到的 + 听到的 + 想到的。"
+    },
+    "verified_by": "manual"
+  },
+  {
+    "id": "q_zh_g4a_u6_002",
+    "edition_id": "tongbian_2026_zh",
+    "node_id": "zh_g4a_u6_l17",
+    "grade": 4,
+    "semester": "up",
+    "subject": "chinese",
+    "knowledge_point_ids": ["zh_g4a_u6_kp01"],
+    "q_type": "single_choice",
+    "difficulty": 1,
+    "source_tag": "2026新增单元",
+    "stem": "在2026新版四年级上册第六单元中，下列哪篇课文不属于“中国世界文化遗产”主题？",
+    "media": {},
+    "options": [
+      { "key": "A", "text": "《长城》" },
+      { "key": "B", "text": "《颐和园》" },
+      { "key": "C", "text": "《秦兵马俑》" },
+      { "key": "D", "text": "《盘古开天地》" }
+    ],
+    "answer": "D",
+    "explanation": {
+      "steps": ["第六单元三篇课文是《长城》《颐和园》《秦兵马俑》；《盘古开天地》在第四单元神话故事。"],
+      "key_point": "熟悉新版单元主题归类。"
+    },
+    "verified_by": "manual"
+  },
+  {
+    "id": "q_zh_g4a_u7_003",
+    "edition_id": "tongbian_2026_zh",
+    "node_id": "zh_g4a_u7_l23",
+    "grade": 4,
+    "semester": "up",
+    "subject": "chinese",
+    "knowledge_point_ids": ["zh_g4a_u7_kp01"],
+    "q_type": "single_choice",
+    "difficulty": 1,
+    "source_tag": "文言字词",
+    "stem": "“王戎七岁，尝与诸小儿游”中的“尝”意思是（  ）。",
+    "media": {},
+    "options": [
+      { "key": "A", "text": "品尝" },
+      { "key": "B", "text": "曾经" },
+      { "key": "C", "text": "常常" },
+      { "key": "D", "text": "尝试" }
+    ],
+    "answer": "B",
+    "explanation": {
+      "steps": ["整句意思：王戎七岁的时候，曾经和许多小朋友一起出去玩。"],
+      "key_point": "文言高频词：尝 = 曾经。"
+    },
+    "verified_by": "manual"
+  },
+  {
+    "id": "q_zh_g4a_u7_004",
+    "edition_id": "tongbian_2026_zh",
+    "node_id": "zh_g4a_u7_l23",
+    "grade": 4,
+    "semester": "up",
+    "subject": "chinese",
+    "knowledge_point_ids": ["zh_g4a_u7_kp01"],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "文言默写",
+    "stem": "树在道边而多子，________________。取之，信然。",
+    "media": {},
+    "options": [],
+    "answer": "此必苦李",
+    "answer_aliases": ["此必苦李。"],
+    "explanation": {
+      "steps": ["这是王戎根据常识推理得出的判断。"],
+      "key_point": "信然：的确如此。"
+    },
+    "verified_by": "manual"
+  },
+  {
+    "id": "q_zh_g4a_u8_001",
+    "edition_id": "tongbian_2026_zh",
+    "node_id": "zh_g4a_u8_l26",
+    "grade": 4,
+    "semester": "up",
+    "subject": "chinese",
+    "knowledge_point_ids": ["zh_g4a_u8_kp01"],
+    "q_type": "fill_blank",
+    "difficulty": 1,
+    "source_tag": "古诗默写",
+    "stem": "但使龙城飞将在，________________。（唐·王昌龄《出塞》）",
+    "media": {},
+    "options": [],
+    "answer": "不教胡马度阴山",
+    "answer_aliases": ["不教胡马度阴山。"],
+    "explanation": {
+      "steps": ["只要有飞将李广那样的名将镇守，就绝不会让敌军骑兵越过阴山。"],
+      "key_point": "注意“教”读 jiào（让、使），“度”不要写成“渡”。"
+    },
+    "verified_by": "manual"
+  },
+  {
+    "id": "q_zh_g4a_u8_002",
+    "edition_id": "tongbian_2026_zh",
+    "node_id": "zh_g4a_u8_l26",
+    "grade": 4,
+    "semester": "up",
+    "subject": "chinese",
+    "knowledge_point_ids": ["zh_g4a_u8_kp01"],
+    "q_type": "single_choice",
+    "difficulty": 1,
+    "source_tag": "古诗常识",
+    "stem": "《夏日绝句》中“生当作人杰，死亦为鬼雄”赞颂的历史人物是谁？",
+    "media": {},
+    "options": [
+      { "key": "A", "text": "刘邦" },
+      { "key": "B", "text": "项羽" },
+      { "key": "C", "text": "李广" },
+      { "key": "D", "text": "岳飞" }
+    ],
+    "answer": "B",
+    "explanation": {
+      "steps": ["后两句点明“至今思项羽，不肯过江东”。"],
+      "key_point": "记住作者李清照（宋代）与典故人物项羽。"
+    },
+    "verified_by": "manual"
+  },
+  {
+    "id": "q_zh_g4a_u8_003",
+    "edition_id": "tongbian_2026_zh",
+    "node_id": "zh_g4a_u8_l26",
+    "grade": 4,
+    "semester": "up",
+    "subject": "chinese",
+    "knowledge_point_ids": ["zh_g4a_u8_kp01"],
+    "q_type": "single_choice",
+    "difficulty": 2,
+    "source_tag": "古诗理解",
+    "stem": "“但使龙城飞将在”中的“但使”意思是（  ）。",
+    "media": {},
+    "options": [
+      { "key": "A", "text": "但是" },
+      { "key": "B", "text": "只要" },
+      { "key": "C", "text": "即使" },
+      { "key": "D", "text": "难道" }
+    ],
+    "answer": "B",
+    "explanation": {
+      "steps": ["但使 = 只要，表达诗人盼望有良将镇守边塞的强烈愿望。"],
+      "key_point": "古诗常见虚词：但使 = 只要。"
+    },
+    "verified_by": "manual"
+  }
+]

@@ -18,9 +18,13 @@ class LocalDb {
     final path = p.join(dir, 'primary_study.db');
     _db = await openDatabase(
       path,
-      version: 1,
+      version: 2,
       onCreate: (database, version) async {
         await _createTables(database);
+      },
+      onUpgrade: (database, oldVersion, newVersion) async {
+        // 升级时合并最新内置题库与知识点，保留用户历史记录和错题本
+        await _syncSeedFromBundle(database);
       },
     );
     await _seedIfEmpty(_db!);
@@ -131,7 +135,10 @@ class LocalDb {
         ) ??
         0;
     if (count > 0) return;
+    await _syncSeedFromBundle(database);
+  }
 
+  Future<void> _syncSeedFromBundle(Database database) async {
     final raw = await rootBundle.loadString('assets/seed/seed_g4a.json');
     final data = jsonDecode(raw) as Map<String, dynamic>;
     final batch = database.batch();
@@ -289,6 +296,22 @@ class LocalDb {
     return {
       for (final r in rows)
         r['node_id'] as String: (r['cnt'] as num).toInt(),
+    };
+  }
+
+  Future<Map<String, int>> getQuestionCountBySubject({
+    required int grade,
+    required String semester,
+  }) async {
+    final database = await db;
+    final rows = await database.rawQuery('''
+      SELECT subject, COUNT(*) AS cnt FROM questions
+      WHERE grade = ? AND semester = ?
+      GROUP BY subject
+    ''', [grade, semester]);
+    return {
+      for (final r in rows)
+        r['subject'] as String: (r['cnt'] as num).toInt(),
     };
   }
 

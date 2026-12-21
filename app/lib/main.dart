@@ -1,7 +1,9 @@
 import 'package:flutter/material.dart';
 
 import 'core/config/app_config.dart';
+import 'core/db/local_db.dart';
 import 'core/services/update_service.dart';
+import 'core/theme/app_theme.dart';
 import 'features/history/history_tab.dart';
 import 'features/practice/practice_tab.dart';
 import 'features/settings/settings_page.dart';
@@ -22,11 +24,7 @@ class PrimaryStudyApp extends StatelessWidget {
     return MaterialApp(
       title: AppConfig.appName,
       debugShowCheckedModeBanner: false,
-      theme: ThemeData(
-        useMaterial3: true,
-        colorSchemeSeed: const Color(0xFF3B82F6),
-        brightness: Brightness.light,
-      ),
+      theme: AppTheme.light(),
       home: const HomeShell(),
     );
   }
@@ -41,6 +39,7 @@ class HomeShell extends StatefulWidget {
 
 class _HomeShellState extends State<HomeShell> {
   int _tabIndex = 0;
+  int _activeWrongCount = 0;
 
   final GlobalKey<StudyTabState> _studyKey = GlobalKey<StudyTabState>();
   final GlobalKey<PracticeTabState> _practiceKey = GlobalKey<PracticeTabState>();
@@ -50,7 +49,8 @@ class _HomeShellState extends State<HomeShell> {
   @override
   void initState() {
     super.initState();
-    // 启动后自动静默检查更新，如有新版本则弹窗提示
+    _refreshBadge();
+    // 启动后自动静默检查 Supabase 新版本，如有新版本则弹窗提示
     WidgetsBinding.instance.addPostFrameCallback((_) {
       _autoCheckUpdate();
     });
@@ -68,11 +68,19 @@ class _HomeShellState extends State<HomeShell> {
     }
   }
 
+  Future<void> _refreshBadge() async {
+    final stats = await LocalDb.instance.getStudyStats();
+    if (mounted) {
+      setState(() => _activeWrongCount = (stats['active_wrong'] as int?) ?? 0);
+    }
+  }
+
   void _refreshAll() {
     _studyKey.currentState?.reload();
     _practiceKey.currentState?.reload();
     _historyKey.currentState?.reload();
     _reviewKey.currentState?.reload();
+    _refreshBadge();
   }
 
   @override
@@ -81,10 +89,7 @@ class _HomeShellState extends State<HomeShell> {
 
     return Scaffold(
       appBar: AppBar(
-        title: Text(
-          titles[_tabIndex],
-          style: const TextStyle(fontWeight: FontWeight.bold),
-        ),
+        title: Text(titles[_tabIndex]),
         actions: [
           IconButton(
             tooltip: '设置与更新',
@@ -115,26 +120,35 @@ class _HomeShellState extends State<HomeShell> {
           if (idx == 1) _practiceKey.currentState?.reload();
           if (idx == 2) _historyKey.currentState?.reload();
           if (idx == 3) _reviewKey.currentState?.reload();
+          _refreshBadge();
         },
-        destinations: const [
-          NavigationDestination(
+        destinations: [
+          const NavigationDestination(
             icon: Icon(Icons.menu_book_outlined),
             selectedIcon: Icon(Icons.menu_book_rounded),
             label: '学习',
           ),
-          NavigationDestination(
+          const NavigationDestination(
             icon: Icon(Icons.edit_note_outlined),
             selectedIcon: Icon(Icons.edit_note_rounded),
             label: '练习',
           ),
-          NavigationDestination(
+          const NavigationDestination(
             icon: Icon(Icons.history_outlined),
             selectedIcon: Icon(Icons.history_rounded),
             label: '历史',
           ),
           NavigationDestination(
-            icon: Icon(Icons.bookmark_border_rounded),
-            selectedIcon: Icon(Icons.bookmark_rounded),
+            icon: Badge(
+              isLabelVisible: _activeWrongCount > 0,
+              label: Text('$_activeWrongCount'),
+              child: const Icon(Icons.bookmark_border_rounded),
+            ),
+            selectedIcon: Badge(
+              isLabelVisible: _activeWrongCount > 0,
+              label: Text('$_activeWrongCount'),
+              child: const Icon(Icons.bookmark_rounded),
+            ),
             label: '错题本',
           ),
         ],

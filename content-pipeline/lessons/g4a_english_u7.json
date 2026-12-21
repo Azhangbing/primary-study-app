@@ -1,0 +1,21 @@
+[
+  {
+    "id": "en_g4a_u7_kp01",
+    "edition_id": "pep_2026_en",
+    "node_id": "en_g4a_u7_l1",
+    "grade": 4,
+    "semester": "up",
+    "subject": "english",
+    "title": "Revision · 四年级上册核心句型总复习",
+    "summary": "串起 U1–U6 六大主题：职业家务、朋友特征、社区场所、社区助人、天气与四季衣着。",
+    "difficulty": 2,
+    "tags": ["综合复习", "PEP2026新版"],
+    "blocks": [
+      {
+        "type": "concept",
+        "title": "高频核心问答清单",
+        "text": "1. What's your father's job? → He's a doctor.\n2. How can we help our family? → We can sweep the floor.\n3. What does she look like? → She has long hair and big eyes.\n4. What's the weather like? → It's sunny and warm.\n5. Whose socks are these? → They're mine."
+      }
+    ]
+  }
+]

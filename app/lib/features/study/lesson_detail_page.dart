@@ -3,6 +3,7 @@ import 'package:flutter_svg/flutter_svg.dart';
 
 import '../../core/db/local_db.dart';
 import '../../core/services/tts_service.dart';
+import '../../core/theme/app_theme.dart';
 import '../../models/study_models.dart';
 import '../practice/practice_session_page.dart';
 
@@ -55,7 +56,7 @@ class _LessonDetailPageState extends State<LessonDetailPage> {
   @override
   Widget build(BuildContext context) {
     final cs = Theme.of(context).colorScheme;
-    final subject = SubjectType.fromCode(widget.node.subject);
+    final style = SubjectStyle.of(widget.node.subject);
 
     return Scaffold(
       appBar: AppBar(
@@ -77,7 +78,7 @@ class _LessonDetailPageState extends State<LessonDetailPage> {
                           style: TextStyle(fontSize: 16, color: cs.onSurfaceVariant),
                         ),
                         const SizedBox(height: 8),
-                        const Text('后续可通过云端同步直接拉取最新讲解与题目。'),
+                        const Text('后续可通过“设置 → 更新云端题库”直接拉取最新讲解与题目。'),
                       ],
                     ),
                   ),
@@ -85,14 +86,29 @@ class _LessonDetailPageState extends State<LessonDetailPage> {
               : ListView(
                   padding: const EdgeInsets.fromLTRB(16, 12, 16, 96),
                   children: [
-                    if (widget.node.subtitle.isNotEmpty)
-                      Padding(
-                        padding: const EdgeInsets.only(bottom: 12),
-                        child: Text(
-                          '${subject.label} · ${widget.node.subtitle}',
-                          style: TextStyle(color: cs.onSurfaceVariant, fontSize: 13),
-                        ),
+                    Padding(
+                      padding: const EdgeInsets.only(bottom: 12),
+                      child: Wrap(
+                        spacing: 8,
+                        runSpacing: 6,
+                        crossAxisAlignment: WrapCrossAlignment.center,
+                        children: [
+                          GradeSubjectBadge(
+                            grade: widget.node.grade,
+                            semester: widget.node.semester,
+                            subject: widget.node.subject,
+                          ),
+                          if (widget.node.subtitle.isNotEmpty)
+                            Text(
+                              widget.node.subtitle,
+                              style: TextStyle(
+                                color: cs.onSurfaceVariant,
+                                fontSize: 13,
+                              ),
+                            ),
+                        ],
                       ),
+                    ),
                     for (final kp in _kps) _KnowledgePointCard(kp: kp),
                   ],
                 ),
@@ -119,7 +135,11 @@ class _LessonDetailPageState extends State<LessonDetailPage> {
                   icon: const Icon(Icons.edit_note_rounded),
                   label: Text('练一练本课题目（${_lessonQuestions.length} 道）'),
                   style: FilledButton.styleFrom(
+                    backgroundColor: style.primary,
                     minimumSize: const Size.fromHeight(48),
+                    shape: RoundedRectangleBorder(
+                      borderRadius: BorderRadius.circular(14),
+                    ),
                   ),
                 ),
               ),

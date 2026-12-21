@@ -1,0 +1,455 @@
+[
+  {
+    "id": "q_math_g4a_u1_003",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u1_l1",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "knowledge_point_ids": ["math_g4a_u1_kp01"],
+    "q_type": "single_choice",
+    "difficulty": 1,
+    "source_tag": "数位顺序表",
+    "stem": "在数位顺序表中，从右向左数，第（  ）位是万位。",
+    "media": {},
+    "options": [
+      { "key": "A", "text": "四" },
+      { "key": "B", "text": "五" },
+      { "key": "C", "text": "六" },
+      { "key": "D", "text": "八" }
+    ],
+    "answer": "B",
+    "explanation": {
+      "steps": ["从右向左依次是：第1位个位、第2位十位、第3位百位、第4位千位、第5位万位。"],
+      "key_point": "记牢：第5位万位，第9位亿位。"
+    },
+    "verified_by": "rule"
+  },
+  {
+    "id": "q_math_g4a_u1_004",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u1_l1",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "knowledge_point_ids": ["math_g4a_u1_kp01"],
+    "q_type": "single_choice",
+    "difficulty": 1,
+    "source_tag": "计数单位进率",
+    "stem": "10 个十万是（  ）。",
+    "media": {},
+    "options": [
+      { "key": "A", "text": "一万" },
+      { "key": "B", "text": "一百万" },
+      { "key": "C", "text": "一千万" },
+      { "key": "D", "text": "一亿" }
+    ],
+    "answer": "B",
+    "explanation": {
+      "steps": ["相邻两个计数单位之间的进率是 10，十万的上一级相邻单位是百万。"],
+      "key_point": "十进制计数法：满十进一。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "10 * 100000 == 1000000"
+  },
+  {
+    "id": "q_math_g4a_u1_005",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u1_l2",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "knowledge_point_ids": ["math_g4a_u1_kp02"],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "四舍五入求近似数",
+    "stem": "68500 省略万位后面的尾数约是 ________ 万。",
+    "media": {},
+    "options": [],
+    "answer": "7",
+    "answer_aliases": ["7万"],
+    "explanation": {
+      "steps": ["千位上是 8，8 ≥ 5，向万位进 1，6 + 1 = 7（万）。"],
+      "key_point": "省略万位尾数只看千位数字。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "round(68500 / 10000) == 7"
+  },
+  {
+    "id": "q_math_g4a_u1_006",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u1_l2",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "knowledge_point_ids": ["math_g4a_u1_kp02"],
+    "q_type": "single_choice",
+    "difficulty": 2,
+    "source_tag": "大数比较",
+    "stem": "下面四个数中，最大的是（  ）。",
+    "media": {},
+    "options": [
+      { "key": "A", "text": "98765" },
+      { "key": "B", "text": "102340" },
+      { "key": "C", "text": "102430" },
+      { "key": "D", "text": "100999" }
+    ],
+    "answer": "C",
+    "explanation": {
+      "steps": ["先比位数：A 是 5 位数最小；B、C、D 都是 6 位数，再从最高位依次比较，102430 最大。"],
+      "key_point": "比大小先看位数，位数相同从高位比起。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "max(98765, 102340, 102430, 100999) == 102430"
+  },
+  {
+    "id": "q_math_g4a_u2_003",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u2_l1",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "knowledge_point_ids": ["math_g4a_u2_kp01"],
+    "q_type": "single_choice",
+    "difficulty": 1,
+    "source_tag": "角的分类",
+    "stem": "一个 135° 的角是（  ）。",
+    "media": {},
+    "options": [
+      { "key": "A", "text": "锐角" },
+      { "key": "B", "text": "直角" },
+      { "key": "C", "text": "钝角" },
+      { "key": "D", "text": "平角" }
+    ],
+    "answer": "C",
+    "explanation": {
+      "steps": ["90° < 135° < 180°，所以是钝角。"],
+      "key_point": "大于 90° 且小于 180° 的角叫做钝角。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "90 < 135 < 180"
+  },
+  {
+    "id": "q_math_g4a_u2_004",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u2_l1",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "knowledge_point_ids": ["math_g4a_u2_kp01"],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "钟面夹角",
+    "stem": "上午 9:00 时，钟面上时针和分针所夹的较小角是 ________ 度。",
+    "media": {},
+    "options": [],
+    "answer": "90",
+    "answer_aliases": ["90°", "90度"],
+    "explanation": {
+      "steps": ["钟面一圈 360°，共 12 大格，每大格 30°。", "9:00 时分针指 12，时针指 9，相差 3 大格：3 × 30° = 90°。"],
+      "key_point": "钟面每 1 大格 = 30°。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "(360 // 12) * 3 == 90"
+  },
+  {
+    "id": "q_math_g4a_u2_005",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u2_l1",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "knowledge_point_ids": ["math_g4a_u2_kp01"],
+    "q_type": "single_choice",
+    "difficulty": 2,
+    "source_tag": "直角互余",
+    "stem": "∠1 和 ∠2 拼成一个直角，已知 ∠1 = 37°，∠2 是（  ）度。",
+    "media": {},
+    "options": [
+      { "key": "A", "text": "43°" },
+      { "key": "B", "text": "53°" },
+      { "key": "C", "text": "63°" },
+      { "key": "D", "text": "143°" }
+    ],
+    "answer": "B",
+    "explanation": {
+      "steps": ["直角是 90°，所以 ∠2 = 90° - 37° = 53°。"],
+      "key_point": "拼成直角用 90° 减，拼成平角用 180° 减。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "90 - 37 == 53"
+  },
+  {
+    "id": "q_math_g4a_u3_003",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l1",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "knowledge_point_ids": ["math_g4a_u3_kp01"],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "竖式计算",
+    "stem": "计算：145 × 24 = ________",
+    "media": {},
+    "options": [],
+    "answer": "3480",
+    "answer_aliases": ["3,480"],
+    "explanation": {
+      "steps": ["145 × 4 = 580", "145 × 20 = 2900", "580 + 2900 = 3480"],
+      "key_point": "注意进位与数位对齐。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "145 * 24 == 3480"
+  },
+  {
+    "id": "q_math_g4a_u3_004",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l1",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "knowledge_point_ids": ["math_g4a_u3_kp01"],
+    "q_type": "single_choice",
+    "difficulty": 2,
+    "source_tag": "积的变化规律",
+    "stem": "已知 18 × 25 = 450，那么 18 × 50 =（  ）。",
+    "media": {},
+    "options": [
+      { "key": "A", "text": "225" },
+      { "key": "B", "text": "675" },
+      { "key": "C", "text": "900" },
+      { "key": "D", "text": "4500" }
+    ],
+    "answer": "C",
+    "explanation": {
+      "steps": ["一个因数 18 不变，另一个因数从 25 乘 2 变成 50，积也乘 2：450 × 2 = 900。"],
+      "key_point": "一个因数不变，另一个因数乘几，积也乘几。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "18 * 50 == 900 and 18 * 25 * 2 == 900"
+  },
+  {
+    "id": "q_math_g4a_u3_005",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l1",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "knowledge_point_ids": ["math_g4a_u3_kp01"],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "末尾有0的乘法",
+    "stem": "计算：280 × 30 = ________",
+    "media": {},
+    "options": [],
+    "answer": "8400",
+    "answer_aliases": ["8,400"],
+    "explanation": {
+      "steps": ["先算 28 × 3 = 84，再在末尾添上 2 个 0，得到 8400。"],
+      "key_point": "简便计算：去掉末尾 0 相乘，最后补回总个数 0。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "280 * 30 == 8400"
+  },
+  {
+    "id": "q_math_g4a_u4_004",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u4_l2",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "knowledge_point_ids": ["math_g4a_u4_kp01"],
+    "q_type": "fill_blank",
+    "difficulty": 1,
+    "source_tag": "2026新增单元·总价模型",
+    "stem": "每本故事书 15 元，学校图书馆买了 20 本，一共要付 ________ 元。",
+    "media": {},
+    "options": [],
+    "answer": "300",
+    "answer_aliases": ["300元"],
+    "explanation": {
+      "steps": ["总价 = 单价 × 数量 = 15 × 20 = 300（元）。"],
+      "key_point": "单价 × 数量 = 总价。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "15 * 20 == 300"
+  },
+  {
+    "id": "q_math_g4a_u4_005",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u4_l2",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "knowledge_point_ids": ["math_g4a_u4_kp01"],
+    "q_type": "single_choice",
+    "difficulty": 2,
+    "source_tag": "2026新增单元·求数量",
+    "stem": "一支钢笔 12 元，妈妈带了 96 元，最多能买（  ）支这样的钢笔。",
+    "media": {},
+    "options": [
+      { "key": "A", "text": "6 支" },
+      { "key": "B", "text": "7 支" },
+      { "key": "C", "text": "8 支" },
+      { "key": "D", "text": "9 支" }
+    ],
+    "answer": "C",
+    "explanation": {
+      "steps": ["数量 = 总价 ÷ 单价 = 96 ÷ 12 = 8（支）。"],
+      "key_point": "已知总价和单价求数量用除法。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "96 // 12 == 8"
+  },
+  {
+    "id": "q_math_g4a_u4_006",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u4_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "knowledge_point_ids": ["math_g4a_u4_kp02"],
+    "q_type": "single_choice",
+    "difficulty": 2,
+    "source_tag": "2026新增单元·求速度",
+    "stem": "一辆小汽车 4 小时行驶了 280 千米，它的平均速度是（  ）。",
+    "media": {},
+    "options": [
+      { "key": "A", "text": "60 千米/时" },
+      { "key": "B", "text": "70 千米/时" },
+      { "key": "C", "text": "80 千米/时" },
+      { "key": "D", "text": "1120 千米/时" }
+    ],
+    "answer": "B",
+    "explanation": {
+      "steps": ["速度 = 路程 ÷ 时间 = 280 ÷ 4 = 70（千米/时）。"],
+      "key_point": "速度单位要写成复合单位“千米/时”。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "280 // 4 == 70"
+  },
+  {
+    "id": "q_math_g4a_u5_002",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u5_l2",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "knowledge_point_ids": ["math_g4a_u5_kp01"],
+    "q_type": "true_false",
+    "difficulty": 1,
+    "source_tag": "图形特征",
+    "stem": "长方形和正方形都是特殊的平行四边形。",
+    "media": {},
+    "options": [],
+    "answer": "T",
+    "explanation": {
+      "steps": ["长方形和正方形的两组对边都分别平行且相等，满足平行四边形定义。"],
+      "key_point": "正方形是特殊的长方形，两者都是特殊的平行四边形。"
+    },
+    "verified_by": "manual"
+  },
+  {
+    "id": "q_math_g4a_u5_003",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u5_l2",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "knowledge_point_ids": ["math_g4a_u5_kp01"],
+    "q_type": "single_choice",
+    "difficulty": 1,
+    "source_tag": "生活应用",
+    "stem": "学校门口的电动伸缩门利用了平行四边形的什么特性？",
+    "media": {},
+    "options": [
+      { "key": "A", "text": "稳定性" },
+      { "key": "B", "text": "容易变形（不稳定性）" },
+      { "key": "C", "text": "四个角都是直角" },
+      { "key": "D", "text": "只有一组对边平行" }
+    ],
+    "answer": "B",
+    "explanation": {
+      "steps": ["平行四边形容易变形，因此常用于伸缩门、升降机等需要伸缩折叠的地方。"],
+      "key_point": "三角形稳定，平行四边形易变形。"
+    },
+    "verified_by": "manual"
+  },
+  {
+    "id": "q_math_g4a_u6_002",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u6_l2",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "knowledge_point_ids": ["math_g4a_u6_kp01"],
+    "q_type": "single_choice",
+    "difficulty": 2,
+    "source_tag": "2026新版调整·统计图",
+    "stem": "在条形统计图中，如果用 1 格表示 5 人，那么表示 35 人需要画（  ）格。",
+    "media": {},
+    "options": [
+      { "key": "A", "text": "5 格" },
+      { "key": "B", "text": "6 格" },
+      { "key": "C", "text": "7 格" },
+      { "key": "D", "text": "8 格" }
+    ],
+    "answer": "C",
+    "explanation": {
+      "steps": ["35 ÷ 5 = 7（格）。"],
+      "key_point": "格数 = 总数量 ÷ 每格表示的数量。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "35 // 5 == 7"
+  },
+  {
+    "id": "q_math_g4a_u7_001",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u7_l1",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "knowledge_point_ids": ["math_g4a_u7_kp01"],
+    "q_type": "single_choice",
+    "difficulty": 1,
+    "source_tag": "综合与实践·寻找宝藏",
+    "stem": "小华从营地出发向“东北”方向走了 200 米找到线索，沿原路返回营地应该向（  ）方向走 200 米。",
+    "media": {},
+    "options": [
+      { "key": "A", "text": "西北" },
+      { "key": "B", "text": "东南" },
+      { "key": "C", "text": "西南" },
+      { "key": "D", "text": "正南" }
+    ],
+    "answer": "C",
+    "explanation": {
+      "steps": ["原路返回时距离不变，方向正好相反，“东北”的相反方向是“西南”。"],
+      "key_point": "记住：东北 ↔ 西南，西北 ↔ 东南。"
+    },
+    "verified_by": "manual"
+  },
+  {
+    "id": "q_math_g4a_u8_003",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u8_l1",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "knowledge_point_ids": ["math_g4a_u8_kp01"],
+    "q_type": "fill_blank",
+    "difficulty": 3,
+    "source_tag": "2026新版总复习·鸡兔同笼",
+    "stem": "笼子里有鸡和兔共 8 个头，26 条腿，兔有 ________ 只。",
+    "media": {},
+    "options": [],
+    "answer": "5",
+    "answer_aliases": ["5只"],
+    "explanation": {
+      "steps": ["假设全是鸡：8 × 2 = 16 条腿。", "相差：26 - 16 = 10 条腿。", "兔：10 ÷ (4 - 2) = 5 只。"],
+      "key_point": "检验：5×4 + 3×2 = 26 条腿。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "(26 - 8 * 2) // 2 == 5"
+  }
+]

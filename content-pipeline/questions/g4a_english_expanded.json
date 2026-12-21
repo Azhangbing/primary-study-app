@@ -1,0 +1,310 @@
+[
+  {
+    "id": "q_en_g4a_u1_004",
+    "edition_id": "pep_2026_en",
+    "node_id": "en_g4a_u1_l1",
+    "grade": 4,
+    "semester": "up",
+    "subject": "english",
+    "knowledge_point_ids": ["en_g4a_u1_kp01"],
+    "q_type": "single_choice",
+    "difficulty": 1,
+    "source_tag": "PEP2026新版·职业词汇",
+    "stem": "My grandpa works on a farm. He is a ______.",
+    "media": { "audio_text": "My grandpa works on a farm. He is a farmer." },
+    "options": [
+      { "key": "A", "text": "nurse" },
+      { "key": "B", "text": "farmer" },
+      { "key": "C", "text": "doctor" },
+      { "key": "D", "text": "driver" }
+    ],
+    "answer": "B",
+    "explanation": {
+      "steps": ["farm（农场）对应的职业是 farmer（农民）。"],
+      "key_point": "farm → farmer。"
+    },
+    "verified_by": "manual"
+  },
+  {
+    "id": "q_en_g4a_u1_005",
+    "edition_id": "pep_2026_en",
+    "node_id": "en_g4a_u1_l2",
+    "grade": 4,
+    "semester": "up",
+    "subject": "english",
+    "knowledge_point_ids": ["en_g4a_u1_kp02"],
+    "q_type": "single_choice",
+    "difficulty": 1,
+    "source_tag": "PEP2026新版·家务表达",
+    "stem": "I can ______ my baby brother when Mum is busy.",
+    "media": { "audio_text": "I can look after my baby brother when Mum is busy." },
+    "options": [
+      { "key": "A", "text": "look after" },
+      { "key": "B", "text": "sweep" },
+      { "key": "C", "text": "fly" },
+      { "key": "D", "text": "snow" }
+    ],
+    "answer": "A",
+    "explanation": {
+      "steps": ["look after 表示“照顾”，符合照顾小弟弟的语境。"],
+      "key_point": "短语记忆：look after 照顾。"
+    },
+    "verified_by": "manual"
+  },
+  {
+    "id": "q_en_g4a_u1_006",
+    "edition_id": "pep_2026_en",
+    "node_id": "en_g4a_u1_l2",
+    "grade": 4,
+    "semester": "up",
+    "subject": "english",
+    "knowledge_point_ids": ["en_g4a_u1_kp02"],
+    "q_type": "fill_blank",
+    "difficulty": 1,
+    "source_tag": "单词拼写",
+    "stem": "I often c______ (做饭) with my parents on Sunday.",
+    "media": { "audio_text": "I often cook with my parents on Sunday." },
+    "options": [],
+    "answer": "cook",
+    "answer_aliases": ["Cook", "ook"],
+    "explanation": {
+      "steps": ["做饭的英文单词是 cook。"],
+      "key_point": "cook /kʊk/ 做饭。"
+    },
+    "verified_by": "manual"
+  },
+  {
+    "id": "q_en_g4a_u2_002",
+    "edition_id": "pep_2026_en",
+    "node_id": "en_g4a_u2_l1",
+    "grade": 4,
+    "semester": "up",
+    "subject": "english",
+    "knowledge_point_ids": ["en_g4a_u2_kp01"],
+    "q_type": "single_choice",
+    "difficulty": 1,
+    "source_tag": "形容词辨析",
+    "stem": "Tom helps everyone in our class. He is very ______.",
+    "media": { "audio_text": "Tom helps everyone in our class. He is very kind." },
+    "options": [
+      { "key": "A", "text": "kind" },
+      { "key": "B", "text": "short" },
+      { "key": "C", "text": "rainy" },
+      { "key": "D", "text": "old" }
+    ],
+    "answer": "A",
+    "explanation": {
+      "steps": ["乐于助人说明他很友好体贴（kind）。"],
+      "key_point": "kind 友好的、体贴的。"
+    },
+    "verified_by": "manual"
+  },
+  {
+    "id": "q_en_g4a_u2_003",
+    "edition_id": "pep_2026_en",
+    "node_id": "en_g4a_u2_l1",
+    "grade": 4,
+    "semester": "up",
+    "subject": "english",
+    "knowledge_point_ids": ["en_g4a_u2_kp01"],
+    "q_type": "single_choice",
+    "difficulty": 2,
+    "source_tag": "语法·is 与 has",
+    "stem": "My brother ______ tall and strong, and he ______ short hair.",
+    "media": { "audio_text": "My brother is tall and strong, and he has short hair." },
+    "options": [
+      { "key": "A", "text": "is; is" },
+      { "key": "B", "text": "has; is" },
+      { "key": "C", "text": "is; has" },
+      { "key": "D", "text": "have; is" }
+    ],
+    "answer": "C",
+    "explanation": {
+      "steps": ["tall and strong 是形容词用 is；short hair 是拥有的外貌特征用 has。"],
+      "key_point": "高矮性格用 is，头发五官用 has。"
+    },
+    "verified_by": "manual"
+  },
+  {
+    "id": "q_en_g4a_u3_002",
+    "edition_id": "pep_2026_en",
+    "node_id": "en_g4a_u3_l1",
+    "grade": 4,
+    "semester": "up",
+    "subject": "english",
+    "knowledge_point_ids": ["en_g4a_u3_kp01"],
+    "q_type": "single_choice",
+    "difficulty": 1,
+    "source_tag": "There be 句型",
+    "stem": "There ______ a big park near my home.",
+    "media": { "audio_text": "There is a big park near my home." },
+    "options": [
+      { "key": "A", "text": "is" },
+      { "key": "B", "text": "are" },
+      { "key": "C", "text": "am" },
+      { "key": "D", "text": "be" }
+    ],
+    "answer": "A",
+    "explanation": {
+      "steps": ["后面的名词 a big park 是单数，所以用 There is。"],
+      "key_point": "There is + 单数名词。"
+    },
+    "verified_by": "manual"
+  },
+  {
+    "id": "q_en_g4a_u3_003",
+    "edition_id": "pep_2026_en",
+    "node_id": "en_g4a_u3_l1",
+    "grade": 4,
+    "semester": "up",
+    "subject": "english",
+    "knowledge_point_ids": ["en_g4a_u3_kp01"],
+    "q_type": "single_choice",
+    "difficulty": 1,
+    "source_tag": "场所词汇",
+    "stem": "Doctors and nurses work in a ______.",
+    "media": { "audio_text": "Doctors and nurses work in a hospital." },
+    "options": [
+      { "key": "A", "text": "park" },
+      { "key": "B", "text": "hospital" },
+      { "key": "C", "text": "library" },
+      { "key": "D", "text": "playground" }
+    ],
+    "answer": "B",
+    "explanation": {
+      "steps": ["医生和护士工作的地方是医院 hospital。"],
+      "key_point": "doctor/nurse ↔ hospital。"
+    },
+    "verified_by": "manual"
+  },
+  {
+    "id": "q_en_g4a_u4_002",
+    "edition_id": "pep_2026_en",
+    "node_id": "en_g4a_u4_l2",
+    "grade": 4,
+    "semester": "up",
+    "subject": "english",
+    "knowledge_point_ids": ["en_g4a_u4_kp01"],
+    "q_type": "single_choice",
+    "difficulty": 1,
+    "source_tag": "社区工作者",
+    "stem": "A ______ puts out fires (灭火) and keeps us safe.",
+    "media": { "audio_text": "A firefighter puts out fires and keeps us safe." },
+    "options": [
+      { "key": "A", "text": "cleaner" },
+      { "key": "B", "text": "driver" },
+      { "key": "C", "text": "firefighter" },
+      { "key": "D", "text": "farmer" }
+    ],
+    "answer": "C",
+    "explanation": {
+      "steps": ["fire（火）+ fighter（战士）= firefighter（消防员）。"],
+      "key_point": "合成词记忆法非常高效。"
+    },
+    "verified_by": "manual"
+  },
+  {
+    "id": "q_en_g4a_u5_002",
+    "edition_id": "pep_2026_en",
+    "node_id": "en_g4a_u5_l1",
+    "grade": 4,
+    "semester": "up",
+    "subject": "english",
+    "knowledge_point_ids": ["en_g4a_u5_kp01"],
+    "q_type": "single_choice",
+    "difficulty": 1,
+    "source_tag": "天气问答",
+    "stem": "— What's the weather like today?\n— It's ______. Let's fly a kite!",
+    "media": { "audio_text": "What's the weather like today? It's windy. Let's fly a kite." },
+    "options": [
+      { "key": "A", "text": "windy" },
+      { "key": "B", "text": "rainy" },
+      { "key": "C", "text": "snowy" },
+      { "key": "D", "text": "hot" }
+    ],
+    "answer": "A",
+    "explanation": {
+      "steps": ["fly a kite（放风筝）需要有风的天气 windy。"],
+      "key_point": "windy ↔ fly a kite。"
+    },
+    "verified_by": "manual"
+  },
+  {
+    "id": "q_en_g4a_u5_003",
+    "edition_id": "pep_2026_en",
+    "node_id": "en_g4a_u5_l1",
+    "grade": 4,
+    "semester": "up",
+    "subject": "english",
+    "knowledge_point_ids": ["en_g4a_u5_kp01"],
+    "q_type": "single_choice",
+    "difficulty": 1,
+    "source_tag": "天气与活动",
+    "stem": "In winter, it is cold and ______ in Harbin. We can make a snowman!",
+    "media": { "audio_text": "In winter, it is cold and snowy in Harbin. We can make a snowman." },
+    "options": [
+      { "key": "A", "text": "sunny" },
+      { "key": "B", "text": "warm" },
+      { "key": "C", "text": "snowy" },
+      { "key": "D", "text": "cloudy" }
+    ],
+    "answer": "C",
+    "explanation": {
+      "steps": ["make a snowman（堆雪人）对应下雪天 snowy。"],
+      "key_point": "snowy ↔ make a snowman。"
+    },
+    "verified_by": "manual"
+  },
+  {
+    "id": "q_en_g4a_u6_003",
+    "edition_id": "pep_2026_en",
+    "node_id": "en_g4a_u6_l1",
+    "grade": 4,
+    "semester": "up",
+    "subject": "english",
+    "knowledge_point_ids": ["en_g4a_u6_kp01"],
+    "q_type": "single_choice",
+    "difficulty": 2,
+    "source_tag": "名词单复数",
+    "stem": "— Whose ______ is this?\n— It's Sarah's.",
+    "media": { "audio_text": "Whose sweater is this? It's Sarah's." },
+    "options": [
+      { "key": "A", "text": "socks" },
+      { "key": "B", "text": "shoes" },
+      { "key": "C", "text": "sweater" },
+      { "key": "D", "text": "gloves" }
+    ],
+    "answer": "C",
+    "explanation": {
+      "steps": ["问句是 is this，答句是 It's，需要填单数衣物 sweater（毛衣）。"],
+      "key_point": "is this → 单数；are these → 复数。"
+    },
+    "verified_by": "manual"
+  },
+  {
+    "id": "q_en_g4a_u7_001",
+    "edition_id": "pep_2026_en",
+    "node_id": "en_g4a_u7_l1",
+    "grade": 4,
+    "semester": "up",
+    "subject": "english",
+    "knowledge_point_ids": ["en_g4a_u7_kp01"],
+    "q_type": "single_choice",
+    "difficulty": 2,
+    "source_tag": "综合复习·情景交际",
+    "stem": "— How can we help our family?\n— ______",
+    "media": { "audio_text": "How can we help our family? We can clean the room." },
+    "options": [
+      { "key": "A", "text": "We can clean the room." },
+      { "key": "B", "text": "It's sunny and warm." },
+      { "key": "C", "text": "He's a doctor." },
+      { "key": "D", "text": "They're my socks." }
+    ],
+    "answer": "A",
+    "explanation": {
+      "steps": ["问句询问“我们可以如何帮家人”，只有 A 项“我们可以打扫房间”对题。"],
+      "key_point": "情景问答先看疑问词（How / What / Whose）。"
+    },
+    "verified_by": "manual"
+  }
+]

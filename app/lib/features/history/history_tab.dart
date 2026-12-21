@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../../core/db/local_db.dart';
+import '../../core/theme/app_theme.dart';
 import '../../models/study_models.dart';
 
 class HistoryTab extends StatefulWidget {
@@ -37,25 +38,45 @@ class HistoryTabState extends State<HistoryTab> {
 
   @override
   Widget build(BuildContext context) {
-    final cs = Theme.of(context).colorScheme;
-
     if (_loading) {
       return const Center(child: CircularProgressIndicator());
     }
     if (_sessions.isEmpty) {
       return Center(
-        child: Column(
-          mainAxisSize: MainAxisSize.min,
-          children: [
-            Icon(Icons.history_rounded, size: 56, color: cs.outline),
-            const SizedBox(height: 10),
-            Text(
-              '还没有练习记录',
-              style: TextStyle(fontSize: 16, color: cs.onSurfaceVariant),
-            ),
-            const SizedBox(height: 6),
-            const Text('去“练习”页面完成一组题目，记录会保存在这里。'),
-          ],
+        child: Padding(
+          padding: const EdgeInsets.all(28),
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              Container(
+                padding: const EdgeInsets.all(20),
+                decoration: const BoxDecoration(
+                  color: Color(0xFFEEF4FF),
+                  shape: BoxShape.circle,
+                ),
+                child: const Icon(
+                  Icons.history_rounded,
+                  size: 48,
+                  color: Color(0xFF2563EB),
+                ),
+              ),
+              const SizedBox(height: 14),
+              const Text(
+                '还没有练习记录',
+                style: TextStyle(
+                  fontSize: 17,
+                  fontWeight: FontWeight.w700,
+                  color: AppColors.textPrimary,
+                ),
+              ),
+              const SizedBox(height: 6),
+              const Text(
+                '去“练习”页面完成一组题目，每次得分和解析都会留在这里。',
+                textAlign: TextAlign.center,
+                style: TextStyle(color: AppColors.textSecondary, fontSize: 13),
+              ),
+            ],
+          ),
         ),
       );
     }
@@ -63,39 +84,74 @@ class HistoryTabState extends State<HistoryTab> {
     return RefreshIndicator(
       onRefresh: reload,
       child: ListView.builder(
-        padding: const EdgeInsets.all(14),
+        padding: const EdgeInsets.fromLTRB(16, 12, 16, 28),
         itemCount: _sessions.length,
         itemBuilder: (context, idx) {
           final s = _sessions[idx];
           final acc = (s.accuracy * 100).round();
-          return Card(
-            margin: const EdgeInsets.only(bottom: 10),
-            elevation: 0,
-            shape: RoundedRectangleBorder(
-              borderRadius: BorderRadius.circular(14),
-              side: BorderSide(color: cs.outlineVariant.withValues(alpha: 0.6)),
+          final accColor = acc >= 80
+              ? const Color(0xFF059669)
+              : (acc >= 60 ? const Color(0xFFD97706) : const Color(0xFFDC2626));
+
+          return Container(
+            margin: const EdgeInsets.only(bottom: 12),
+            decoration: BoxDecoration(
+              color: Colors.white,
+              borderRadius: BorderRadius.circular(18),
+              boxShadow: AppColors.softShadow(opacity: 0.045),
             ),
             child: ListTile(
-              leading: CircleAvatar(
-                backgroundColor: acc >= 80
-                    ? Colors.green.withValues(alpha: 0.14)
-                    : Colors.orange.withValues(alpha: 0.14),
-                child: Text(
-                  '$acc%',
-                  style: TextStyle(
-                    fontSize: 12,
-                    fontWeight: FontWeight.bold,
-                    color: acc >= 80 ? Colors.green.shade800 : Colors.orange.shade800,
+              contentPadding: const EdgeInsets.symmetric(
+                horizontal: 14,
+                vertical: 6,
+              ),
+              leading: Container(
+                width: 48,
+                height: 48,
+                decoration: BoxDecoration(
+                  color: accColor.withValues(alpha: 0.12),
+                  borderRadius: BorderRadius.circular(14),
+                ),
+                child: Center(
+                  child: Text(
+                    '$acc%',
+                    style: TextStyle(
+                      fontSize: 14,
+                      fontWeight: FontWeight.w800,
+                      color: accColor,
+                    ),
                   ),
                 ),
               ),
               title: Text(
                 s.title,
-                style: const TextStyle(fontWeight: FontWeight.w600),
+                style: const TextStyle(
+                  fontWeight: FontWeight.w700,
+                  fontSize: 14.5,
+                  color: AppColors.textPrimary,
+                ),
               ),
-              subtitle: Text(
-                '${_fmtDate(s.startedAt)} · 对 ${s.correctCount}/${s.totalCount} · 用时 ${s.durationSec}s',
-                style: const TextStyle(fontSize: 12),
+              subtitle: Padding(
+                padding: const EdgeInsets.only(top: 5),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    GradeSubjectBadge(
+                      grade: s.grade,
+                      semester: s.semester,
+                      subject: s.subject,
+                      compact: true,
+                    ),
+                    const SizedBox(height: 4),
+                    Text(
+                      '${_fmtDate(s.startedAt)} · 对 ${s.correctCount}/${s.totalCount} · 用时 ${s.durationSec}s',
+                      style: const TextStyle(
+                        fontSize: 11.5,
+                        color: AppColors.textSecondary,
+                      ),
+                    ),
+                  ],
+                ),
               ),
               trailing: const Icon(Icons.chevron_right_rounded),
               onTap: () {
@@ -143,69 +199,81 @@ class _HistoryDetailPageState extends State<_HistoryDetailPage> {
 
   @override
   Widget build(BuildContext context) {
-    final cs = Theme.of(context).colorScheme;
     return Scaffold(
       appBar: AppBar(title: Text(widget.session.title)),
       body: _loading
           ? const Center(child: CircularProgressIndicator())
           : ListView.builder(
-              padding: const EdgeInsets.all(14),
+              padding: const EdgeInsets.all(16),
               itemCount: _attempts.length,
               itemBuilder: (context, idx) {
                 final a = _attempts[idx];
                 final q = a.snapshot;
-                return Card(
+                return Container(
                   margin: const EdgeInsets.only(bottom: 12),
-                  elevation: 0,
-                  shape: RoundedRectangleBorder(
-                    borderRadius: BorderRadius.circular(14),
-                    side: BorderSide(
-                      color: (a.isCorrect ? Colors.green : Colors.red)
-                          .withValues(alpha: 0.35),
+                  padding: const EdgeInsets.all(15),
+                  decoration: BoxDecoration(
+                    color: Colors.white,
+                    borderRadius: BorderRadius.circular(18),
+                    boxShadow: AppColors.softShadow(opacity: 0.045),
+                    border: Border.all(
+                      color: (a.isCorrect
+                              ? const Color(0xFF059669)
+                              : const Color(0xFFDC2626))
+                          .withValues(alpha: 0.3),
                     ),
                   ),
-                  child: Padding(
-                    padding: const EdgeInsets.all(14),
-                    child: Column(
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      children: [
-                        Row(
-                          children: [
-                            Icon(
-                              a.isCorrect
-                                  ? Icons.check_circle_rounded
-                                  : Icons.cancel_rounded,
-                              size: 18,
-                              color: a.isCorrect ? Colors.green : Colors.red,
-                            ),
-                            const SizedBox(width: 6),
-                            Text(
-                              '第 ${idx + 1} 题 · ${SubjectType.fromCode(q.subject).label}',
-                              style: const TextStyle(fontWeight: FontWeight.bold),
-                            ),
-                          ],
-                        ),
-                        const SizedBox(height: 6),
-                        Text(q.stem, style: const TextStyle(height: 1.5)),
-                        const SizedBox(height: 6),
-                        Text(
-                          '你的作答：${a.userAnswer}    |    参考答案：${q.answer}',
-                          style: TextStyle(
-                            fontSize: 12.5,
-                            color: cs.onSurfaceVariant,
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Row(
+                        children: [
+                          Icon(
+                            a.isCorrect
+                                ? Icons.check_circle_rounded
+                                : Icons.cancel_rounded,
+                            size: 19,
+                            color: a.isCorrect
+                                ? const Color(0xFF059669)
+                                : const Color(0xFFDC2626),
                           ),
-                        ),
-                        if (q.explanationSteps.isNotEmpty) ...[
-                          const Divider(height: 16),
-                          for (final step in q.explanationSteps)
-                            Padding(
-                              padding: const EdgeInsets.only(bottom: 2),
-                              child: Text('• $step',
-                                  style: const TextStyle(fontSize: 12.5)),
-                            ),
+                          const SizedBox(width: 6),
+                          Text(
+                            '第 ${idx + 1} 题',
+                            style: const TextStyle(fontWeight: FontWeight.w800),
+                          ),
+                          const SizedBox(width: 8),
+                          GradeSubjectBadge(
+                            grade: q.grade,
+                            semester: q.semester,
+                            subject: q.subject,
+                            compact: true,
+                          ),
                         ],
+                      ),
+                      const SizedBox(height: 8),
+                      Text(q.stem, style: const TextStyle(height: 1.5)),
+                      const SizedBox(height: 6),
+                      Text(
+                        '你的作答：${a.userAnswer}   |   参考答案：${q.answer}',
+                        style: const TextStyle(
+                          fontSize: 12.5,
+                          fontWeight: FontWeight.w600,
+                          color: AppColors.textSecondary,
+                        ),
+                      ),
+                      if (q.explanationSteps.isNotEmpty) ...[
+                        const Divider(height: 16, color: AppColors.divider),
+                        for (final step in q.explanationSteps)
+                          Padding(
+                            padding: const EdgeInsets.only(bottom: 2),
+                            child: Text(
+                              '• $step',
+                              style: const TextStyle(fontSize: 12.5),
+                            ),
+                          ),
                       ],
-                    ),
+                    ],
                   ),
                 );
               },
