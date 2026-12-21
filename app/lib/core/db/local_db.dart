@@ -18,12 +18,12 @@ class LocalDb {
     final path = p.join(dir, 'primary_study.db');
     _db = await openDatabase(
       path,
-      version: 3,
+      version: 4,
       onCreate: (database, version) async {
         await _createTables(database);
       },
       onUpgrade: (database, oldVersion, newVersion) async {
-        // v3 新增 questions.topic 专题分类字段；安全迁移并合并 3000+ 题库，保留全部历史与错题
+        // v3 新增 questions.topic 专题分类字段；安全迁移并保留全部历史与错题
         if (oldVersion < 3) {
           try {
             await database.execute(
@@ -32,6 +32,18 @@ class LocalDb {
           } catch (_) {
             // 列已存在时忽略
           }
+        }
+        // v4 新增 lesson_progress 表（记录已学课时与最近学习节点）
+        if (oldVersion < 4) {
+          await database.execute('''
+            CREATE TABLE IF NOT EXISTS lesson_progress (
+              node_id TEXT PRIMARY KEY,
+              subject TEXT NOT NULL,
+              status TEXT NOT NULL DEFAULT 'doing',
+              stars INTEGER NOT NULL DEFAULT 0,
+              last_viewed_at TEXT NOT NULL
+            )
+          ''');
         }
         await _syncSeedFromBundle(database);
       },
@@ -135,6 +147,15 @@ class LocalDb {
         next_review_at TEXT,
         snapshot_json TEXT NOT NULL,
         synced INTEGER NOT NULL DEFAULT 0
+      )
+    ''');
+    await database.execute('''
+      CREATE TABLE IF NOT EXISTS lesson_progress (
+        node_id TEXT PRIMARY KEY,
+        subject TEXT NOT NULL,
+        status TEXT NOT NULL DEFAULT 'doing',
+        stars INTEGER NOT NULL DEFAULT 0,
+        last_viewed_at TEXT NOT NULL
       )
     ''');
   }
@@ -526,6 +547,248 @@ class LocalDb {
       'correct': correct,
       'accuracy': total == 0 ? 0.0 : correct / total,
       'active_wrong': wCount,
+    };
+  }
+
+  /// 记录课时开始查看（保留已完成状态，仅刷新 last_viewed_at）
+  Future<void> markLessonViewed({
+    required String nodeId,
+    required String subject,
+  }) async {
+    final database = await db;
+    final existing = await database.query(
+      'lesson_progress',
+      where: 'node_id = ?',
+      whereArgs: [nodeId],
+      limit: 1,
+    );
+    final now = DateTime.now().toIso8601String();
+    if (existing.isEmpty) {
+      await database.insert('lesson_progress', {
+        'node_id': nodeId,
+        'subject': subject,
+        'status': 'doing',
+        'stars': 0,
+        'last_viewed_at': now,
+      });
+    } else {
+      await database.update(
+        'lesson_progress',
+        {'last_viewed_at': now},
+        where: 'node_id = ?',
+        whereArgs: [nodeId],
+      );
+    }
+  }
+
+  /// 标记课时学习完成并记录获得星级
+  Future<void> markLessonCompleted({
+    required String nodeId,
+    required String subject,
+    int stars = 2,
+  }) async {
+    final database = await db;
+    final now = DateTime.now().toIso8601String();
+    await database.insert(
+      'lesson_progress',
+      {
+        'node_id': nodeId,
+        'subject': subject,
+        'status': 'done',
+        'stars': stars,
+        'last_viewed_at': now,
+      },
+      conflictAlgorithm: ConflictAlgorithm.replace,
+    );
+  }
+
+  Future<Map<String, ({String status, int stars, String lastViewedAt})>>
+      getLessonProgressMap() async {
+    final database = await db;
+    final rows = await database.query('lesson_progress');
+    return {
+      for (final r in rows)
+        r['node_id'] as String: (
+          status: (r['status'] ?? 'doing') as String,
+          stars: ((r['stars'] ?? 0) as num).toInt(),
+          lastViewedAt: (r['last_viewed_at'] ?? '') as String,
+        ),
+    };
+  }
+
+  Future<CurriculumNode?> getLastViewedLesson({
+    required int grade,
+    required String semester,
+    required String subject,
+  }) async {
+    final database = await db;
+    final rows = await database.rawQuery('''
+      SELECT cn.* FROM lesson_progress lp
+      INNER JOIN curriculum_nodes cn ON lp.node_id = cn.id
+      WHERE cn.grade = ? AND cn.semester = ? AND cn.subject = ? AND cn.node_type = 'lesson'
+      ORDER BY lp.last_viewed_at DESC
+      LIMIT 1
+    ''', [grade, semester, subject]);
+    if (rows.isEmpty) return null;
+    return CurriculumNode.fromMap(rows.first);
+  }
+
+  /// 按专题统计真实掌握度（来自本地 practice_attempts）
+  Future<Map<String, ({int attempts, int correct})>> getTopicStatsBySubject({
+    required int grade,
+    required String semester,
+    required String subject,
+  }) async {
+    final database = await db;
+    final rows = await database.rawQuery('''
+      SELECT q.topic AS topic, COUNT(*) AS total, SUM(pa.is_correct) AS ok
+      FROM practice_attempts pa
+      INNER JOIN questions q ON pa.question_id = q.id
+      WHERE q.grade = ? AND q.semester = ? AND q.subject = ?
+      GROUP BY q.topic
+    ''', [grade, semester, subject]);
+    return {
+      for (final r in rows)
+        (r['topic'] ?? '综合') as String: (
+          attempts: ((r['total'] ?? 0) as num).toInt(),
+          correct: ((r['ok'] ?? 0) as num).toInt(),
+        ),
+    };
+  }
+
+  /// 按科目统计真实掌握率与已学课时数（用于「我的学情」）
+  Future<Map<String, ({int qTotal, int attempts, int correct, int doneLessons, int totalLessons})>>
+      getSubjectOverview({
+    required int grade,
+    required String semester,
+  }) async {
+    final qCounts = await getQuestionCountBySubject(grade: grade, semester: semester);
+    final database = await db;
+
+    final attRows = await database.rawQuery('''
+      SELECT subject, COUNT(*) AS total, SUM(is_correct) AS ok
+      FROM practice_attempts
+      WHERE grade = ?
+      GROUP BY subject
+    ''', [grade]);
+    final attMap = {
+      for (final r in attRows)
+        r['subject'] as String: (
+          attempts: ((r['total'] ?? 0) as num).toInt(),
+          correct: ((r['ok'] ?? 0) as num).toInt(),
+        ),
+    };
+
+    final lessonRows = await database.rawQuery('''
+      SELECT subject, COUNT(*) AS total FROM curriculum_nodes
+      WHERE grade = ? AND semester = ? AND node_type = 'lesson'
+      GROUP BY subject
+    ''', [grade, semester]);
+    final lessonMap = {
+      for (final r in lessonRows)
+        r['subject'] as String: ((r['total'] ?? 0) as num).toInt(),
+    };
+
+    final doneRows = await database.rawQuery('''
+      SELECT lp.subject AS subject, COUNT(*) AS done
+      FROM lesson_progress lp
+      INNER JOIN curriculum_nodes cn ON lp.node_id = cn.id
+      WHERE cn.grade = ? AND cn.semester = ? AND lp.status = 'done'
+      GROUP BY lp.subject
+    ''', [grade, semester]);
+    final doneMap = {
+      for (final r in doneRows)
+        r['subject'] as String: ((r['done'] ?? 0) as num).toInt(),
+    };
+
+    final result = <String, ({int qTotal, int attempts, int correct, int doneLessons, int totalLessons})>{};
+    for (final s in const ['chinese', 'math', 'english']) {
+      final a = attMap[s] ?? (attempts: 0, correct: 0);
+      result[s] = (
+        qTotal: qCounts[s] ?? 0,
+        attempts: a.attempts,
+        correct: a.correct,
+        doneLessons: doneMap[s] ?? 0,
+        totalLessons: lessonMap[s] ?? 0,
+      );
+    }
+    return result;
+  }
+
+  /// 支持多专题 + 精选题优先分层查询（_b_ 开头后缀为批量速练池）
+  Future<List<QuestionItem>> getQuestionsSmart({
+    required int grade,
+    required String semester,
+    required String subject,
+    List<String>? topics,
+    String? unitOrNodeId,
+    int? difficulty,
+    bool curatedFirst = true,
+    bool bulkOnly = false,
+    int? limit,
+  }) async {
+    final database = await db;
+    final where = <String>['q.grade = ?', 'q.semester = ?', 'q.subject = ?'];
+    final args = <Object?>[grade, semester, subject];
+
+    if (topics != null && topics.isNotEmpty) {
+      final ph = List.filled(topics.length, '?').join(',');
+      where.add('q.topic IN ($ph)');
+      args.addAll(topics);
+    }
+    if (difficulty != null && difficulty > 0) {
+      where.add('q.difficulty = ?');
+      args.add(difficulty);
+    }
+    if (unitOrNodeId != null) {
+      where.add('(q.node_id = ? OR cn.parent_id = ?)');
+      args.add(unitOrNodeId);
+      args.add(unitOrNodeId);
+    }
+
+    final rows = await database.rawQuery('''
+      SELECT q.* FROM questions q
+      LEFT JOIN curriculum_nodes cn ON q.node_id = cn.id
+      WHERE ${where.join(' AND ')}
+      ORDER BY q.id ASC
+    ''', args);
+
+    final all = rows.map(QuestionItem.fromDbMap).toList();
+    bool isBulk(QuestionItem q) => q.id.contains('_b_');
+
+    List<QuestionItem> pool;
+    if (bulkOnly) {
+      final bulk = all.where(isBulk).toList()..shuffle();
+      pool = bulk.isNotEmpty ? bulk : (List.of(all)..shuffle());
+    } else if (curatedFirst) {
+      final curated = all.where((q) => !isBulk(q)).toList()..shuffle();
+      final bulk = all.where(isBulk).toList()..shuffle();
+      pool = [...curated, ...bulk];
+    } else {
+      pool = List.of(all)..shuffle();
+    }
+
+    if (limit != null && pool.length > limit) {
+      return pool.sublist(0, limit);
+    }
+    return pool;
+  }
+
+  /// 获取各专题中“精选题”数量
+  Future<Map<String, int>> getCuratedCountByTopic({
+    required int grade,
+    required String semester,
+    required String subject,
+  }) async {
+    final database = await db;
+    final rows = await database.rawQuery('''
+      SELECT topic, COUNT(*) AS cnt FROM questions
+      WHERE grade = ? AND semester = ? AND subject = ? AND id NOT LIKE '%_b_%'
+      GROUP BY topic
+    ''', [grade, semester, subject]);
+    return {
+      for (final r in rows)
+        (r['topic'] ?? '综合') as String: ((r['cnt'] ?? 0) as num).toInt(),
     };
   }
 }

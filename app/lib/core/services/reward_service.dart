@@ -26,65 +26,57 @@ class RewardService {
   static final RewardService instance = RewardService._();
 
   static const _starsKey = 'reward_total_stars';
-  static const _taskDateKey = 'reward_task_date';
-  static const _doneIdsKey = 'reward_task_done_ids';
+  static const _streakKey = 'reward_streak_days';
+  static const _streakDateKey = 'reward_streak_last_date';
 
-  static const List<DailyTaskItem> defaultTasks = [
-    DailyTaskItem(id: 'lesson', title: '学完一节核心知识点', reward: 10, done: false),
-    DailyTaskItem(id: 'practice', title: '完成 20 道专项练习', reward: 15, done: false),
-    DailyTaskItem(id: 'read', title: '朗读课文或单词 5 分钟', reward: 5, done: false),
-  ];
+  String _fmtDate(DateTime dt) =>
+      '${dt.year}-${dt.month.toString().padLeft(2, '0')}-${dt.day.toString().padLeft(2, '0')}';
 
-  String _today() {
-    final now = DateTime.now();
-    return '${now.year}-${now.month.toString().padLeft(2, '0')}-${now.day.toString().padLeft(2, '0')}';
-  }
-
-  Future<({int stars, List<DailyTaskItem> tasks})> load() async {
+  Future<({int stars, int streak})> loadSummary() async {
     final prefs = await SharedPreferences.getInstance();
     final stars = prefs.getInt(_starsKey) ?? 0;
-    final savedDate = prefs.getString(_taskDateKey);
-    List<String> doneIds = const [];
-    if (savedDate == _today()) {
-      doneIds = prefs.getStringList(_doneIdsKey) ?? const [];
-    } else {
-      await prefs.setString(_taskDateKey, _today());
-      await prefs.setStringList(_doneIdsKey, const []);
+    final lastDate = prefs.getString(_streakDateKey);
+    int streak = prefs.getInt(_streakKey) ?? 0;
+    if (lastDate != null && streak > 0) {
+      final today = _fmtDate(DateTime.now());
+      final yesterday =
+          _fmtDate(DateTime.now().subtract(const Duration(days: 1)));
+      if (lastDate != today && lastDate != yesterday) {
+        streak = 0;
+      }
     }
-    return (
-      stars: stars,
-      tasks: defaultTasks
-          .map((t) => t.copyWith(done: doneIds.contains(t.id)))
-          .toList(),
-    );
+    return (stars: stars, streak: streak);
   }
 
-  Future<({int stars, List<DailyTaskItem> tasks})> toggleTask(String id) async {
+  /// 仅在真实完成课程学习或一组练习后调用，记录星星与连续学习天数。
+  Future<({int stars, int streak})> recordLearningAction({
+    required int starsEarned,
+  }) async {
     final prefs = await SharedPreferences.getInstance();
-    final cur = await load();
-    final target = cur.tasks.firstWhere((t) => t.id == id);
-    final newDone = !target.done;
-    final updatedDoneIds = cur.tasks
-        .where((t) => t.id == id ? newDone : t.done)
-        .map((t) => t.id)
-        .toList();
-    final newStars = (cur.stars + (newDone ? target.reward : -target.reward))
-        .clamp(0, 999999);
-    await prefs.setString(_taskDateKey, _today());
-    await prefs.setStringList(_doneIdsKey, updatedDoneIds);
+    final curStars = prefs.getInt(_starsKey) ?? 0;
+    final newStars = (curStars + starsEarned).clamp(0, 999999);
     await prefs.setInt(_starsKey, newStars);
-    return (
-      stars: newStars,
-      tasks: cur.tasks
-          .map((t) => t.copyWith(done: updatedDoneIds.contains(t.id)))
-          .toList(),
-    );
+
+    final today = _fmtDate(DateTime.now());
+    final yesterday =
+        _fmtDate(DateTime.now().subtract(const Duration(days: 1)));
+    final lastDate = prefs.getString(_streakDateKey);
+    int streak = prefs.getInt(_streakKey) ?? 0;
+
+    if (lastDate != today) {
+      if (lastDate == yesterday && streak > 0) {
+        streak += 1;
+      } else {
+        streak = 1;
+      }
+      await prefs.setString(_streakDateKey, today);
+      await prefs.setInt(_streakKey, streak);
+    }
+    return (stars: newStars, streak: streak);
   }
 
   Future<void> addStars(int amount) async {
     if (amount <= 0) return;
-    final prefs = await SharedPreferences.getInstance();
-    final cur = prefs.getInt(_starsKey) ?? 0;
-    await prefs.setInt(_starsKey, cur + amount);
+    await recordLearningAction(starsEarned: amount);
   }
 }

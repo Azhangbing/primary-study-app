@@ -1,12 +1,13 @@
 import 'package:flutter/material.dart';
 
 import 'core/config/app_config.dart';
+import 'core/db/local_db.dart';
 import 'core/services/update_service.dart';
 import 'core/theme/app_theme.dart';
-import 'features/growth/growth_tab.dart';
-import 'features/home/home_tab.dart';
+import 'features/learn/learn_tab.dart';
 import 'features/practice/practice_tab.dart';
-import 'features/study/study_tab.dart';
+import 'features/profile/profile_tab.dart';
+import 'features/wrong_book/wrong_tab.dart';
 import 'widgets/update_dialog.dart';
 
 void main() {
@@ -37,19 +38,31 @@ class HomeShell extends StatefulWidget {
 
 class _HomeShellState extends State<HomeShell> {
   int _tabIndex = 0;
+  /// 全局默认学科严格从「语文」开始（语 → 数 → 英）
+  String _selectedSubject = 'chinese';
+  int _activeWrongCount = 0;
 
-  final GlobalKey<HomeTabState> _homeKey = GlobalKey<HomeTabState>();
-  final GlobalKey<StudyTabState> _studyKey = GlobalKey<StudyTabState>();
+  final GlobalKey<LearnTabState> _learnKey = GlobalKey<LearnTabState>();
   final GlobalKey<PracticeTabState> _practiceKey = GlobalKey<PracticeTabState>();
-  final GlobalKey<GrowthTabState> _growthKey = GlobalKey<GrowthTabState>();
+  final GlobalKey<WrongTabState> _wrongKey = GlobalKey<WrongTabState>();
+  final GlobalKey<ProfileTabState> _profileKey = GlobalKey<ProfileTabState>();
 
   @override
   void initState() {
     super.initState();
-    // 启动后自动静默检查 Supabase 新版本
+    _loadWrongBadge();
     WidgetsBinding.instance.addPostFrameCallback((_) {
       _autoCheckUpdate();
     });
+  }
+
+  Future<void> _loadWrongBadge() async {
+    final stats = await LocalDb.instance.getStudyStats();
+    if (mounted) {
+      setState(() {
+        _activeWrongCount = (stats['active_wrong'] as int?) ?? 0;
+      });
+    }
   }
 
   Future<void> _autoCheckUpdate() async {
@@ -65,123 +78,128 @@ class _HomeShellState extends State<HomeShell> {
   }
 
   void _refreshAll() {
-    _homeKey.currentState?.reload();
-    _studyKey.currentState?.reload();
+    _loadWrongBadge();
+    _learnKey.currentState?.reload();
     _practiceKey.currentState?.reload();
-    _growthKey.currentState?.reload();
+    _wrongKey.currentState?.reload();
+    _profileKey.currentState?.reload();
   }
 
-  void _openCourseSubject(String subjectCode) {
-    setState(() => _tabIndex = 1);
-    _studyKey.currentState?.selectSubject(subjectCode);
+  void _onSubjectChanged(String code) {
+    if (_selectedSubject != code) {
+      setState(() => _selectedSubject = code);
+    }
   }
 
-  void _openPracticeSpecial(String subjectCode, String topic) {
-    setState(() => _tabIndex = 2);
-    _practiceKey.currentState?.openSpecial(subjectCode, topic);
-  }
-
-  void _openWrongBook() {
-    setState(() => _tabIndex = 3);
-    _growthKey.currentState?.openMode(1);
+  void _openPracticeForSubject(String code) {
+    setState(() {
+      _selectedSubject = code;
+      _tabIndex = 1;
+    });
   }
 
   @override
   Widget build(BuildContext context) {
-    const titles = ['', '课程', '练习', '成长'];
+    final style = SubjectStyle.of(_selectedSubject);
 
     return Scaffold(
-      appBar: _tabIndex == 0
-          ? null
-          : AppBar(
-              title: Text(titles[_tabIndex]),
-              actions: [
-                Padding(
-                  padding: const EdgeInsets.only(right: 14),
-                  child: Center(
-                    child: InkWell(
-                      borderRadius: BorderRadius.circular(20),
-                      onTap: () => GradePickerSheet.show(
-                        context,
-                        currentGrade: 4,
-                        currentSemester: 'up',
-                      ),
-                      child: Container(
-                        padding: const EdgeInsets.symmetric(
-                          horizontal: 10,
-                          vertical: 5,
-                        ),
-                        decoration: BoxDecoration(
-                          color: AppColors.indigoSoft,
-                          borderRadius: BorderRadius.circular(20),
-                        ),
-                        child: const Text(
-                          '四年级上册 ▾',
-                          style: TextStyle(
-                            fontSize: 11.5,
-                            fontWeight: FontWeight.w700,
-                            color: AppColors.indigo,
-                          ),
-                        ),
-                      ),
-                    ),
-                  ),
-                ),
-              ],
-            ),
       body: IndexedStack(
         index: _tabIndex,
         children: [
-          HomeTab(
-            key: _homeKey,
-            onOpenCourseSubject: _openCourseSubject,
-            onOpenPracticeSpecial: _openPracticeSpecial,
-            onOpenWrongBook: _openWrongBook,
+          LearnTab(
+            key: _learnKey,
+            selectedSubject: _selectedSubject,
+            onSubjectChanged: _onSubjectChanged,
+            onOpenPracticeForSubject: _openPracticeForSubject,
             onDataChanged: _refreshAll,
           ),
-          StudyTab(key: _studyKey, onDataChanged: _refreshAll),
-          PracticeTab(key: _practiceKey, onDataChanged: _refreshAll),
-          GrowthTab(key: _growthKey, onDataChanged: _refreshAll),
+          PracticeTab(
+            key: _practiceKey,
+            selectedSubject: _selectedSubject,
+            onSubjectChanged: _onSubjectChanged,
+            onDataChanged: _refreshAll,
+          ),
+          WrongTab(
+            key: _wrongKey,
+            onDataChanged: _refreshAll,
+          ),
+          ProfileTab(
+            key: _profileKey,
+            onDataChanged: _refreshAll,
+          ),
         ],
       ),
       bottomNavigationBar: Container(
         decoration: const BoxDecoration(
-          border: Border(top: BorderSide(color: Color(0xFFEAE4D8))),
+          border: Border(top: BorderSide(color: AppColors.border)),
         ),
         child: NavigationBar(
+          backgroundColor: AppColors.surface,
+          indicatorColor: style.softBg,
           selectedIndex: _tabIndex,
           onDestinationSelected: (idx) {
             setState(() => _tabIndex = idx);
-            if (idx == 0) _homeKey.currentState?.reload();
-            if (idx == 1) _studyKey.currentState?.reload();
-            if (idx == 2) _practiceKey.currentState?.reload();
-            if (idx == 3) _growthKey.currentState?.reload();
+            _refreshAll();
           },
-          destinations: const [
+          destinations: [
             NavigationDestination(
-              icon: Icon(Icons.home_outlined),
-              selectedIcon: Icon(Icons.home_rounded, color: AppColors.indigo),
-              label: '首页',
+              icon: const Icon(Icons.menu_book_outlined),
+              selectedIcon: Icon(Icons.menu_book_rounded, color: style.primary),
+              label: '学习',
             ),
             NavigationDestination(
-              icon: Icon(Icons.play_circle_outline_rounded),
+              icon: const Icon(Icons.track_changes_outlined),
               selectedIcon:
-                  Icon(Icons.play_circle_rounded, color: AppColors.indigo),
-              label: '课程',
-            ),
-            NavigationDestination(
-              icon: Icon(Icons.edit_outlined),
-              selectedIcon: Icon(Icons.edit_rounded, color: AppColors.indigo),
+                  Icon(Icons.track_changes_rounded, color: style.primary),
               label: '练习',
             ),
             NavigationDestination(
-              icon: Icon(Icons.star_border_rounded),
-              selectedIcon: Icon(Icons.star_rounded, color: AppColors.indigo),
-              label: '成长',
+              icon: _WrongIcon(
+                icon: Icons.bookmark_border_rounded,
+                count: _activeWrongCount,
+              ),
+              selectedIcon: _WrongIcon(
+                icon: Icons.bookmark_rounded,
+                color: style.primary,
+                count: _activeWrongCount,
+              ),
+              label: '错题',
+            ),
+            NavigationDestination(
+              icon: const Icon(Icons.person_outline_rounded),
+              selectedIcon: Icon(Icons.person_rounded, color: style.primary),
+              label: '我的',
             ),
           ],
         ),
       ),
+    );
+  }
+}
+
+class _WrongIcon extends StatelessWidget {
+  const _WrongIcon({
+    required this.icon,
+    required this.count,
+    this.color,
+  });
+
+  final IconData icon;
+  final int count;
+  final Color? color;
+
+  @override
+  Widget build(BuildContext context) {
+    if (count <= 0) {
+      return Icon(icon, color: color);
+    }
+    return Badge(
+      backgroundColor: AppColors.bad,
+      label: Text(
+        count > 99 ? '99+' : '$count',
+        style: const TextStyle(fontSize: 10, fontWeight: FontWeight.w800),
+      ),
+      child: Icon(icon, color: color),
     );
   }
 }
