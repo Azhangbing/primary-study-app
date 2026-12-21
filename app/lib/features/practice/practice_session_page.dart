@@ -6,6 +6,7 @@ import '../../core/services/reward_service.dart';
 import '../../core/services/tts_service.dart';
 import '../../core/theme/app_theme.dart';
 import '../../models/study_models.dart';
+import '../../widgets/vertical_calc_box.dart';
 
 class PracticeSessionPage extends StatefulWidget {
   const PracticeSessionPage({
@@ -616,6 +617,8 @@ class _PracticeSessionPageState extends State<PracticeSessionPage> {
               color: AppColors.textPrimary,
             ),
           ),
+          if (q.verticalCalc.isNotEmpty)
+            VerticalCalcBox(verticalText: q.verticalCalc),
           if (q.explanationSteps.isNotEmpty) ...[
             const SizedBox(height: 10),
             const Text(

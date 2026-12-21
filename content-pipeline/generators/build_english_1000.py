@@ -242,20 +242,20 @@ def main() -> int:
         if i % 3 == 0:
             opts, ans = make_opts(v3, [base, ving, f"is {ving}"], rng)
             add("一般现在时", "en_g4a_u2_l2", "en_g4a_u2_kp02", "single_choice", 2, "三单动词变化",
-                f"{subj} {freq} ______ ({vcn}) {day}.", opts, ans,
-                [f"时间标志 {freq} / {day} 表示一般现在时。", f"主语 {subj} 是第三人称单数，动词 {base} 变为 {v3}。"],
+                f"{subj} {freq} ______ {day}.", opts, ans,
+                [f"时间标志 {freq} / {day} 表示一般现在时。", f"主语 {subj} 是第三人称单数，动词 {base}（{vcn}）变为 {v3}。"],
                 "一般现在时遇到 he/she/单个人名，动词要变三单！", audio_text=f"{subj} {freq} {v3} {day}.")
         elif i % 3 == 1:
             add("一般现在时", "en_g4a_u2_l2", "en_g4a_u2_kp02", "fill_blank", 2, "三单拼写",
                 f"用一般现在时填空：{subj} ______ ({base}) {day}.", [], v3,
-                [f"{subj} 为第三人称单数，{base} 的三单形式是 {v3}。"],
+                [f"{subj} 为第三人称单数，{base}（{vcn}）的三单形式是 {v3}。"],
                 "注意 s/x/ch/sh/o 加 es，辅音+y 变 i 加 es。", audio_text=f"{subj} {v3} {day}.")
         else:
             # 否定句 doesn't + 原形
             opts, ans = make_opts(base, [v3, ving, f"don't {base}"], rng)
             add("一般现在时", "en_g4a_u2_l2", "en_g4a_u2_kp02", "single_choice", 3, "三单否定还原",
-                f"{subj} doesn't ______ ({vcn}) {day}.", opts, ans,
-                ["句子中已经出现了助动词 doesn't，后面的实义动词必须还原成原形！"],
+                f"{subj} doesn't ______ {day}.", opts, ans,
+                [f"句子中已经出现了助动词 doesn't，后面的实义动词 {base}（{vcn}）必须还原成原形！"],
                 "口诀：助动词 does/doesn't 后面跟动词原形。", audio_text=f"{subj} doesn't {base} {day}.")
 
     for i in range(110):
@@ -264,8 +264,8 @@ def main() -> int:
         day = DAY_PHRASES[i % len(DAY_PHRASES)]
         opts, ans = make_opts(base, [v3, ving, f"is {ving}"], rng)
         add("一般现在时", "en_g4a_u2_l2", "en_g4a_u2_kp02", "single_choice", 1, "非三单原形",
-            f"{subj} often ______ ({vcn}) {day}.", opts, ans,
-            [f"主语 {subj} 不是第三人称单数，一般现在时动词用原形 {base}。"],
+            f"{subj} often ______ {day}.", opts, ans,
+            [f"主语 {subj} 不是第三人称单数，一般现在时动词 {base}（{vcn}）用原形 {base}。"],
             "I/we/you/they/复数主语 + 动词原形。", audio_text=f"{subj} often {base} {day}.")
 
     # 4. 现在进行时（220题）
@@ -277,15 +277,15 @@ def main() -> int:
         if i % 3 == 0:
             good = f"{be} {ving}"
             opts, ans = make_opts(good, [base, v3, ving], rng)
-            stem = f"{mark} {subj} ______ ({vcn})!" if mark in ("Look!", "Listen!") else f"{subj} ______ ({vcn}) {mark}."
+            stem = f"{mark} {subj} ______!" if mark in ("Look!", "Listen!") else f"{subj} ______ {mark}."
             add("现在进行时", "en_g4a_u4_l1", "en_g4a_u4_kp02", "single_choice", 2, "be+doing 结构",
                 stem, opts, ans,
-                [f"看到 {mark} 说明动作正在发生，要用现在进行时 be + 动词-ing。", f"主语 {subj} 搭配 be 动词 {be}，{base} → {ving}。"],
+                [f"看到 {mark} 说明动作正在发生，要用现在进行时 be + 动词-ing。", f"主语 {subj} 搭配 be 动词 {be}，{base}（{vcn}）→ {ving}。"],
                 "现在进行时公式：am/is/are + 动词-ing，不能漏 be！", audio_text=f"{mark} {subj} {be} {ving}.")
         elif i % 3 == 1:
             add("现在进行时", "en_g4a_u4_l1", "en_g4a_u4_kp02", "fill_blank", 2, "动词-ing变形",
-                f"写出动词 {base}（{vcn}）的 -ing 形式：________", [], ving,
-                [f"{base} 的现在分词形式是 {ving}。"],
+                f"写出动词 {base} 的 -ing 形式：________", [], ving,
+                [f"{base}（{vcn}）的现在分词形式是 {ving}。"],
                 "一般直接加 ing；去 e 加 ing；重读闭音节双写尾字母加 ing。", audio_text=ving)
         else:
             # 对比干扰：一般现在时 vs 现在进行时 判断
@@ -334,23 +334,26 @@ def main() -> int:
                 "三单主语拥有某特征用 has。", audio_text=f"{subj} has {feat}.")
 
     # 6. 物主代词与名词单复数（110题）
+    # 同人称四选一，既不需要中文提示，也确保只有唯一正确答案
+    poss_obj = {"I": "me", "you": "yourself", "he": "him", "she": "herself", "we": "us", "they": "them"}
     clothes = ["coat", "sweater", "shirt", "dress", "cap", "book", "bag", "pen"]
     for i in range(60):
         subj, adj_p, noun_p, cn = POSSESSIVES[i % len(POSSESSIVES)]
+        obj_p = poss_obj[subj]
         item = clothes[i % len(clothes)]
         if i % 2 == 0:
-            other_adj = [x[1] for x in POSSESSIVES if x[1] != adj_p]
-            opts, key = make_opts(adj_p, [noun_p, subj, rng.choice(other_adj), "me" if subj == "I" else "it"], rng)
+            distractors = [obj_p, subj, "myself" if subj == "he" else noun_p, "it"]
+            opts, key = make_opts(adj_p, distractors, rng)
             add("物主代词与单复数", "en_g4a_u6_l2", "en_g4a_u6_kp02", "single_choice", 2, "形容词性物主代词",
-                f"This is ______ ({cn}) {item}.", opts, key,
-                [f"后面有名词 {item}，要用形容词性物主代词 {adj_p}。"],
-                "有名词用 my/your/his/her；没名词用 mine/yours/his/hers。")
+                f"This is ______ {item}.", opts, key,
+                [f"后面有名词 {item}，要用形容词性物主代词 {adj_p}（{cn}）。"],
+                "有名词用 my/your/his/her/our/their；没名词用 mine/yours/his/hers/ours/theirs。")
         else:
-            other_np = [x[2] for x in POSSESSIVES if x[2] != noun_p]
-            opts, key = make_opts(noun_p, [adj_p, rng.choice(other_np), subj, "its"], rng)
+            distractors = [obj_p, subj, "himself" if subj == "he" else adj_p, "it"]
+            opts, key = make_opts(noun_p, distractors, rng)
             add("物主代词与单复数", "en_g4a_u6_l2", "en_g4a_u6_kp02", "single_choice", 2, "名词性物主代词",
-                f"This {item} is ______ ({cn}).", opts, key,
-                [f"横线后面没有名词，要用名词性物主代词 {noun_p}。"],
+                f"This {item} is ______.", opts, key,
+                [f"横线后面没有名词，要用名词性物主代词 {noun_p}（{cn}）。"],
                 "mine = my + 名词，单独放句末。")
 
     for i in range(50):

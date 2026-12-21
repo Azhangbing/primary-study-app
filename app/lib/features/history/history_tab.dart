@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import '../../core/db/local_db.dart';
 import '../../core/theme/app_theme.dart';
 import '../../models/study_models.dart';
+import '../../widgets/vertical_calc_box.dart';
 
 class HistoryTab extends StatefulWidget {
   const HistoryTab({super.key});
@@ -262,6 +263,8 @@ class _HistoryDetailPageState extends State<_HistoryDetailPage> {
                           color: AppColors.textSecondary,
                         ),
                       ),
+                      if (q.verticalCalc.isNotEmpty)
+                        VerticalCalcBox(verticalText: q.verticalCalc),
                       if (q.explanationSteps.isNotEmpty) ...[
                         const Divider(height: 16, color: AppColors.divider),
                         for (final step in q.explanationSteps)

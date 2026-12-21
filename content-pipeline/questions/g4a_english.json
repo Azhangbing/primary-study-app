@@ -126,7 +126,7 @@
     "q_type": "single_choice",
     "difficulty": 1,
     "source_tag": "生活情境·天气",
-    "stem": "It's ______ outside. Please take your umbrella (雨伞).",
+    "stem": "It's ______ outside. Please take your umbrella.",
     "media": { "audio_text": "It's rainy outside. Please take your umbrella." },
     "options": [
       { "key": "A", "text": "sunny" },

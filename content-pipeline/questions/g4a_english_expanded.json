@@ -188,7 +188,7 @@
     "q_type": "single_choice",
     "difficulty": 1,
     "source_tag": "社区工作者",
-    "stem": "A ______ puts out fires (灭火) and keeps us safe.",
+    "stem": "A ______ puts out fires and keeps us safe.",
     "media": { "audio_text": "A firefighter puts out fires and keeps us safe." },
     "options": [
       { "key": "A", "text": "cleaner" },
@@ -198,7 +198,7 @@
     ],
     "answer": "C",
     "explanation": {
-      "steps": ["fire（火）+ fighter（战士）= firefighter（消防员）。"],
+      "steps": ["puts out fires 意思是“灭火”。", "fire（火）+ fighter（战士）= firefighter（消防员）。"],
       "key_point": "合成词记忆法非常高效。"
     },
     "verified_by": "manual"

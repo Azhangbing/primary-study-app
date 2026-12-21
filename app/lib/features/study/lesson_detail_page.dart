@@ -6,6 +6,7 @@ import '../../core/services/reward_service.dart';
 import '../../core/services/tts_service.dart';
 import '../../core/theme/app_theme.dart';
 import '../../models/study_models.dart';
+import '../../widgets/vertical_calc_box.dart';
 import '../practice/practice_session_page.dart';
 
 class _LessonStep {
@@ -797,6 +798,8 @@ class _LessonDetailPageState extends State<LessonDetailPage> {
                       color: AppColors.textPrimary,
                     ),
                   ),
+                if (q.verticalCalc.isNotEmpty)
+                  VerticalCalcBox(verticalText: q.verticalCalc),
               ],
             ),
           ),

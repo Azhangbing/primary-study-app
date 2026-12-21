@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import '../../core/db/local_db.dart';
 import '../../core/theme/app_theme.dart';
 import '../../models/study_models.dart';
+import '../../widgets/vertical_calc_box.dart';
 import '../practice/practice_session_page.dart';
 
 class WrongTab extends StatefulWidget {
@@ -343,6 +344,10 @@ class WrongTabState extends State<WrongTab> {
                                             fontWeight: FontWeight.w800,
                                           ),
                                         ),
+                                        if (q.verticalCalc.isNotEmpty)
+                                          VerticalCalcBox(
+                                            verticalText: q.verticalCalc,
+                                          ),
                                         const SizedBox(height: 4),
                                         for (final s in q.explanationSteps)
                                           Text(
