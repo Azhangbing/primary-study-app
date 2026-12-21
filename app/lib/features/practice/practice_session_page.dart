@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 
 import '../../core/db/local_db.dart';
+import '../../core/services/reward_service.dart';
 import '../../core/services/tts_service.dart';
 import '../../core/theme/app_theme.dart';
 import '../../models/study_models.dart';
@@ -110,6 +111,7 @@ class _PracticeSessionPageState extends State<PracticeSessionPage> {
         session: session,
         attempts: _attempts,
       );
+      await RewardService.instance.addStars(correctCount);
       if (mounted) {
         setState(() => _finished = true);
       }
@@ -142,7 +144,7 @@ class _PracticeSessionPageState extends State<PracticeSessionPage> {
               decoration: BoxDecoration(
                 color: Colors.white,
                 borderRadius: BorderRadius.circular(26),
-                boxShadow: AppColors.softShadow(opacity: 0.08),
+                boxShadow: AppColors.paperShadow(opacity: 0.08),
               ),
               child: Column(
                 mainAxisSize: MainAxisSize.min,
@@ -283,7 +285,7 @@ class _PracticeSessionPageState extends State<PracticeSessionPage> {
             decoration: BoxDecoration(
               color: Colors.white,
               borderRadius: BorderRadius.circular(20),
-              boxShadow: AppColors.softShadow(opacity: 0.05),
+              boxShadow: AppColors.paperShadow(opacity: 0.05),
             ),
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
@@ -514,7 +516,7 @@ class _PracticeSessionPageState extends State<PracticeSessionPage> {
             decoration: BoxDecoration(
               color: Colors.white,
               borderRadius: BorderRadius.circular(14),
-              boxShadow: AppColors.softShadow(opacity: 0.04),
+              boxShadow: AppColors.paperShadow(opacity: 0.04),
             ),
             child: const Text(
               '本题为主观表达/应用题，请先在草稿纸上或口头作答，再对照参考答案自评。',
@@ -715,7 +717,7 @@ class _OptionTile extends StatelessWidget {
               color: border,
               width: submitted && (isCorrectAnswer || isSelected) ? 1.8 : 1,
             ),
-            boxShadow: submitted ? null : AppColors.softShadow(opacity: 0.03),
+            boxShadow: submitted ? null : AppColors.paperShadow(opacity: 0.03),
           ),
           child: Row(
             children: [

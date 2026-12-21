@@ -216,7 +216,7 @@ class ReviewTabState extends State<ReviewTab> {
                           decoration: BoxDecoration(
                             color: Colors.white,
                             borderRadius: BorderRadius.circular(18),
-                            boxShadow: AppColors.softShadow(opacity: 0.045),
+                            boxShadow: AppColors.paperShadow(opacity: 0.045),
                           ),
                           child: Theme(
                             data: Theme.of(context)

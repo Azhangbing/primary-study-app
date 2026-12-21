@@ -98,7 +98,7 @@ class HistoryTabState extends State<HistoryTab> {
             decoration: BoxDecoration(
               color: Colors.white,
               borderRadius: BorderRadius.circular(18),
-              boxShadow: AppColors.softShadow(opacity: 0.045),
+              boxShadow: AppColors.paperShadow(opacity: 0.045),
             ),
             child: ListTile(
               contentPadding: const EdgeInsets.symmetric(
@@ -215,7 +215,7 @@ class _HistoryDetailPageState extends State<_HistoryDetailPage> {
                   decoration: BoxDecoration(
                     color: Colors.white,
                     borderRadius: BorderRadius.circular(18),
-                    boxShadow: AppColors.softShadow(opacity: 0.045),
+                    boxShadow: AppColors.paperShadow(opacity: 0.045),
                     border: Border.all(
                       color: (a.isCorrect
                               ? const Color(0xFF059669)

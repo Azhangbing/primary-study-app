@@ -7,6 +7,7 @@ class SubjectStyle {
     required this.shortLabel,
     required this.primary,
     required this.softBg,
+    required this.deep,
     required this.gradient,
     required this.icon,
     required this.editionLabel,
@@ -17,6 +18,7 @@ class SubjectStyle {
   final String shortLabel;
   final Color primary;
   final Color softBg;
+  final Color deep;
   final List<Color> gradient;
   final IconData icon;
   final String editionLabel;
@@ -25,9 +27,10 @@ class SubjectStyle {
     code: 'chinese',
     label: '语文',
     shortLabel: '语',
-    primary: Color(0xFFE05A2B),
-    softBg: Color(0xFFFFF1EB),
-    gradient: [Color(0xFFF27D42), Color(0xFFD94A22)],
+    primary: Color(0xFFC45334),
+    softBg: Color(0xFFF4DBD0),
+    deep: Color(0xFF8B321C),
+    gradient: [Color(0xFFD66A48), Color(0xFFC45334)],
     icon: Icons.auto_stories_rounded,
     editionLabel: '统编版 · 2026新版',
   );
@@ -36,9 +39,10 @@ class SubjectStyle {
     code: 'math',
     label: '数学',
     shortLabel: '数',
-    primary: Color(0xFF2563EB),
-    softBg: Color(0xFFEEF4FF),
-    gradient: [Color(0xFF3B82F6), Color(0xFF1D4ED8)],
+    primary: Color(0xFF355FA8),
+    softBg: Color(0xFFD5E2F1),
+    deep: Color(0xFF244175),
+    gradient: [Color(0xFF4B77C2), Color(0xFF355FA8)],
     icon: Icons.calculate_rounded,
     editionLabel: '人教版 · 2026新版',
   );
@@ -47,20 +51,22 @@ class SubjectStyle {
     code: 'english',
     label: '英语',
     shortLabel: '英',
-    primary: Color(0xFF059669),
-    softBg: Color(0xFFECFDF5),
-    gradient: [Color(0xFF10B981), Color(0xFF047857)],
+    primary: Color(0xFF3A7D5C),
+    softBg: Color(0xFFD4E8DC),
+    deep: Color(0xFF23523B),
+    gradient: [Color(0xFF4F9471), Color(0xFF3A7D5C)],
     icon: Icons.translate_rounded,
     editionLabel: '人教PEP · 2026新版',
   );
 
   static const all = SubjectStyle(
     code: 'all',
-    label: '全科综合',
+    label: '全科',
     shortLabel: '全',
-    primary: Color(0xFF4F46E5),
-    softBg: Color(0xFFEEF2FF),
-    gradient: [Color(0xFF6366F1), Color(0xFF4338CA)],
+    primary: Color(0xFF3B2D86),
+    softBg: Color(0xFFE2D9F0),
+    deep: Color(0xFF2A1F64),
+    gradient: [Color(0xFF433297), Color(0xFF332578)],
     icon: Icons.dashboard_rounded,
     editionLabel: '语数英 · 2026新版',
   );
@@ -80,25 +86,46 @@ class SubjectStyle {
 }
 
 class AppColors {
-  static const Color canvas = Color(0xFFF4F6FB);
-  static const Color surface = Colors.white;
-  static const Color textPrimary = Color(0xFF1E293B);
-  static const Color textSecondary = Color(0xFF64748B);
-  static const Color divider = Color(0xFFE8ECF4);
+  static const Color canvas = Color(0xFFF6F2E9);
+  static const Color surface = Color(0xFFFFFCF6);
+  static const Color surfaceAlt = Color(0xFFECE6DA);
+  static const Color chipIdle = Color(0xFFF2ECE0);
+  static const Color indigo = Color(0xFF3B2D86);
+  static const Color indigoLight = Color(0xFF433297);
+  static const Color indigoDeep = Color(0xFF332578);
+  static const Color indigoSoft = Color(0xFFEAE4F6);
+  static const Color gold = Color(0xFFE8B84B);
+  static const Color goldPill = Color(0xFFF2CB63);
+  static const Color goldSoft = Color(0xFFF7ECD0);
+  static const Color goldInk = Color(0xFF27203A);
+  static const Color sage = Color(0xFF3E7A56);
+  static const Color terracotta = Color(0xFFC45334);
+  static const Color textPrimary = Color(0xFF1F1B2E);
+  static const Color textSecondary = Color(0xFF6B6577);
+  static const Color border = Color(0xFFEFE9DC);
+  static const Color divider = Color(0xFFEAE3D5);
 
-  static List<BoxShadow> softShadow({Color? color, double opacity = 0.06}) => [
+  static List<BoxShadow> paperShadow({Color? color, double opacity = 0.06}) => [
         BoxShadow(
-          color: (color ?? const Color(0xFF0F172A)).withValues(alpha: opacity),
-          blurRadius: 16,
+          color: (color ?? indigo).withValues(alpha: opacity),
+          blurRadius: 18,
           offset: const Offset(0, 6),
         ),
       ];
+
+  static BoxDecoration paperCard({Border? border, double radius = 22}) =>
+      BoxDecoration(
+        color: surface,
+        borderRadius: BorderRadius.circular(radius),
+        border: border ?? Border.all(color: AppColors.border),
+        boxShadow: paperShadow(opacity: 0.055),
+      );
 }
 
 class AppTheme {
   static ThemeData light() {
     final scheme = ColorScheme.fromSeed(
-      seedColor: const Color(0xFF2563EB),
+      seedColor: AppColors.indigo,
       brightness: Brightness.light,
       surface: AppColors.canvas,
     );
@@ -108,34 +135,34 @@ class AppTheme {
       colorScheme: scheme,
       scaffoldBackgroundColor: AppColors.canvas,
       appBarTheme: const AppBarTheme(
-        backgroundColor: Colors.white,
+        backgroundColor: AppColors.canvas,
         foregroundColor: AppColors.textPrimary,
         elevation: 0,
-        scrolledUnderElevation: 1,
+        scrolledUnderElevation: 0,
         centerTitle: false,
         titleTextStyle: TextStyle(
           color: AppColors.textPrimary,
-          fontSize: 20,
+          fontSize: 21,
           fontWeight: FontWeight.w800,
           letterSpacing: -0.2,
         ),
       ),
       cardTheme: CardThemeData(
-        color: Colors.white,
+        color: AppColors.surface,
         elevation: 0,
-        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(20)),
+        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(22)),
       ),
       navigationBarTheme: NavigationBarThemeData(
         backgroundColor: Colors.white,
-        elevation: 8,
-        indicatorColor: const Color(0xFFEEF4FF),
-        height: 68,
+        elevation: 0,
+        indicatorColor: AppColors.indigoSoft,
+        height: 66,
         labelTextStyle: WidgetStateProperty.resolveWith((states) {
           final selected = states.contains(WidgetState.selected);
           return TextStyle(
-            fontSize: 12,
+            fontSize: 11.5,
             fontWeight: selected ? FontWeight.w700 : FontWeight.w500,
-            color: selected ? const Color(0xFF2563EB) : AppColors.textSecondary,
+            color: selected ? AppColors.indigo : const Color(0xFF736D7E),
           );
         }),
       ),
@@ -143,7 +170,6 @@ class AppTheme {
   }
 }
 
-/// 统一的「年级 + 科目」高辨识度彩色标签，例如：四上 · 数学
 class GradeSubjectBadge extends StatelessWidget {
   const GradeSubjectBadge({
     super.key,
@@ -176,25 +202,24 @@ class GradeSubjectBadge extends StatelessWidget {
     final label = '${gradeShort(grade, semester)} · ${style.label}';
     return Container(
       padding: EdgeInsets.symmetric(
-        horizontal: compact ? 7 : 9,
+        horizontal: compact ? 8 : 10,
         vertical: compact ? 2 : 4,
       ),
       decoration: BoxDecoration(
         color: style.softBg,
         borderRadius: BorderRadius.circular(20),
-        border: Border.all(color: style.primary.withValues(alpha: 0.22)),
       ),
       child: Row(
         mainAxisSize: MainAxisSize.min,
         children: [
-          Icon(style.icon, size: compact ? 12 : 13, color: style.primary),
+          Icon(style.icon, size: compact ? 12 : 13, color: style.deep),
           const SizedBox(width: 4),
           Text(
             label,
             style: TextStyle(
               fontSize: compact ? 11 : 12,
               fontWeight: FontWeight.w700,
-              color: style.primary,
+              color: style.deep,
             ),
           ),
         ],
@@ -203,7 +228,6 @@ class GradeSubjectBadge extends StatelessWidget {
   }
 }
 
-/// 年级/学期选择底部弹窗（1-6年级全貌一目了然，目前开放四年级上册）
 class GradePickerSheet extends StatelessWidget {
   const GradePickerSheet({
     super.key,
@@ -221,9 +245,9 @@ class GradePickerSheet extends StatelessWidget {
   }) {
     return showModalBottomSheet<void>(
       context: context,
-      backgroundColor: Colors.white,
+      backgroundColor: AppColors.surface,
       shape: const RoundedRectangleBorder(
-        borderRadius: BorderRadius.vertical(top: Radius.circular(24)),
+        borderRadius: BorderRadius.vertical(top: Radius.circular(26)),
       ),
       builder: (_) => GradePickerSheet(
         currentGrade: currentGrade,
@@ -246,7 +270,7 @@ class GradePickerSheet extends StatelessWidget {
                 width: 40,
                 height: 4,
                 decoration: BoxDecoration(
-                  color: Colors.grey.shade300,
+                  color: const Color(0xFFD6CFC2),
                   borderRadius: BorderRadius.circular(2),
                 ),
               ),
@@ -262,8 +286,8 @@ class GradePickerSheet extends StatelessWidget {
             ),
             const SizedBox(height: 4),
             const Text(
-              '当前已上线 2026 秋季新版「四年级上册」，其他年级持续建设中',
-              style: TextStyle(fontSize: 12.5, color: AppColors.textSecondary),
+              '当前已上线：四年级上册（2026新版 · 统编语文 / 人教数学 / 人教PEP英语）',
+              style: TextStyle(fontSize: 12, color: AppColors.textSecondary),
             ),
             const SizedBox(height: 16),
             GridView.builder(
@@ -291,7 +315,7 @@ class GradePickerSheet extends StatelessWidget {
                           ScaffoldMessenger.of(context).showSnackBar(
                             SnackBar(
                               content: Text(
-                                '${GradeSubjectBadge.gradeFull(g, sem)}内容正在建设中，敬请期待！',
+                                '${GradeSubjectBadge.gradeFull(g, sem)}内容正在筹备中，敬请期待！',
                               ),
                               duration: const Duration(seconds: 2),
                             ),
@@ -300,27 +324,24 @@ class GradePickerSheet extends StatelessWidget {
                   child: Container(
                     decoration: BoxDecoration(
                       color: isSelected
-                          ? const Color(0xFF2563EB)
+                          ? AppColors.indigo
                           : (isAvailable
-                              ? const Color(0xFFEEF4FF)
-                              : const Color(0xFFF1F5F9)),
+                              ? AppColors.indigoSoft
+                              : AppColors.chipIdle),
                       borderRadius: BorderRadius.circular(14),
-                      border: isSelected
-                          ? null
-                          : Border.all(color: AppColors.divider),
                     ),
                     child: Column(
                       mainAxisAlignment: MainAxisAlignment.center,
                       children: [
                         Text(
-                          '${label}册',
+                          '$label册',
                           style: TextStyle(
                             fontSize: 14,
                             fontWeight: FontWeight.w700,
                             color: isSelected
                                 ? Colors.white
                                 : (isAvailable
-                                    ? const Color(0xFF2563EB)
+                                    ? AppColors.indigo
                                     : AppColors.textSecondary),
                           ),
                         ),
