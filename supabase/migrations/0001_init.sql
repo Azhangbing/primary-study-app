@@ -182,19 +182,7 @@ create policy "public_read_questions" on public.questions for select using (is_a
 drop policy if exists "public_read_releases" on public.app_releases;
 create policy "public_read_releases" on public.app_releases for select using (is_published = true);
 
--- 自家孩子使用的便捷策略：建议上线前开启 Supabase Auth 匿名登录并把 auth.uid() 绑定到 profile_id。
--- 下面先限制仅 authenticated 角色读写练习历史/错题（避免匿名公网写入风险）。
-drop policy if exists "auth_manage_sessions" on public.practice_sessions;
-create policy "auth_manage_sessions" on public.practice_sessions
-  for all to authenticated using (true) with check (true);
-
-drop policy if exists "auth_manage_attempts" on public.practice_attempts;
-create policy "auth_manage_attempts" on public.practice_attempts
-  for all to authenticated using (true) with check (true);
-
-drop policy if exists "auth_manage_wrong_book" on public.wrong_book;
-create policy "auth_manage_wrong_book" on public.wrong_book
-  for all to authenticated using (true) with check (true);
+-- 自家使用纯公开只读云端策略：练习记录/错题本仅存手机本地 SQLite，不向云端开放读写权限。
 
 -- 初始化教材版本种子数据
 insert into public.textbook_versions (id, subject, publisher, edition_year, display_name)
@@ -204,7 +192,7 @@ values
   ('pep_2026_en', 'english', '人民教育出版社（PEP）', 2026, '人教版PEP英语（2026新版）')
 on conflict (id) do nothing;
 
--- 最小必要表权限（适配 Supabase 新版 Postgres 默认权限）
+-- 最小必要表权限：仅开放公开内容与版本发布表只读
 grant usage on schema public to anon, authenticated;
 grant select on
   public.textbook_versions,
@@ -213,8 +201,3 @@ grant select on
   public.questions,
   public.app_releases
 to anon, authenticated;
-grant select, insert, update, delete on
-  public.practice_sessions,
-  public.practice_attempts,
-  public.wrong_book
-to authenticated;

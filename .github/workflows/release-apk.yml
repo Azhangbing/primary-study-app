@@ -1,13 +1,10 @@
-name: Release Android APK
+name: Build Slim Android APK
 
 on:
   push:
     tags:
       - 'v*'
   workflow_dispatch:
-
-permissions:
-  contents: write
 
 jobs:
   build-apk:
@@ -40,24 +37,24 @@ jobs:
           channel: 'stable'
           cache: true
 
-      - name: Install dependencies & analyze
+      - name: Install dependencies, analyze & test
         working-directory: app
         run: |
           flutter pub get
           flutter analyze --no-fatal-infos
+          flutter test
 
-      - name: Build Release APK
+      - name: Build slim arm64-v8a Release APK
         working-directory: app
         run: |
-          flutter build apk --release \
+          flutter build apk --release --target-platform android-arm64 \
             --dart-define=SUPABASE_URL=${{ secrets.SUPABASE_URL }} \
             --dart-define=SUPABASE_ANON_KEY=${{ secrets.SUPABASE_ANON_KEY }}
           VERSION=$(grep '^version:' pubspec.yaml | awk '{print $2}' | cut -d+ -f1)
-          cp build/app/outputs/flutter-apk/app-release.apk "build/app/outputs/flutter-apk/primary-study-app-v${VERSION}.apk"
+          cp build/app/outputs/flutter-apk/app-release.apk "build/app/outputs/flutter-apk/primary-study-app-v${VERSION}-arm64.apk"
 
-      - name: Upload GitHub Release
-        if: startsWith(github.ref, 'refs/tags/v')
-        uses: softprops/action-gh-release@v2
+      - name: Upload APK artifact
+        uses: actions/upload-artifact@v4
         with:
-          files: app/build/app/outputs/flutter-apk/primary-study-app-*.apk
-          generate_release_notes: true
+          name: primary-study-app-apk
+          path: app/build/app/outputs/flutter-apk/primary-study-app-*-arm64.apk

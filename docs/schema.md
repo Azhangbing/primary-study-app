@@ -26,18 +26,14 @@
 - `fill_blank`：填空题（支持 `answer_aliases` 多种等价写法）
 - `short_answer`：主观/应用/简答题（展示参考解析 + 孩子/家长自评是否掌握）
 
-## 5. 应用内版本更新检测协议
+## 5. 应用内版本更新检测协议（仅 Supabase 通道）
 
-App 启动后（以及“设置 → 检查更新”手动点击时）按以下优先级检测新版本：
-
-1. **主通道：Supabase `app_releases` 表**（若已配置 `SUPABASE_URL` / `SUPABASE_ANON_KEY`）
-   - 查询 `platform=eq.android&is_published=eq.true&order=version_code.desc&limit=1`
-   - 若返回 `version_code > 当前构建号`，弹出更新弹框。
-2. **兜底/直连通道：GitHub Releases API**
-   - `GET https://api.github.com/repos/Azhangbing/primary-study-app/releases/latest`
-   - 解析 `tag_name`（如 `v0.2.0`）、`body`（更新说明）、`assets` 中后缀为 `.apk` 的下载链接 `browser_download_url`。
-   - 比较语义化版本号（如 `0.2.0 > 0.1.0`），若更新则弹出更新弹框。
-   - 同时支持从 release body 中解析 `version_code: <数字>`（可选）进行更精确的构建号对比。
+App 启动后（以及“设置 → 检查新版本”手动点击时）仅查询 **Supabase `app_releases` 表**（避免国内直连 GitHub API 超时或下载中断）：
+- 请求：`GET /rest/v1/app_releases?platform=eq.android&is_published=eq.true&order=version_code.desc&limit=1`（仅携带公开 `apikey`）
+- 判定：若 `version_code > 当前构建号` 或语义化版本号更高，则弹出更新弹框。
+- 安装包托管：推荐上传 `arm64-v8a` 瘦身包（约 20 MB）至 Supabase Storage 公开 Bucket `releases`，并将 Public URL 写入 `app_releases.apk_url`。
+- GitHub 仓库仅负责代码托管与版本历史，不再作为手机端更新检测源。
+- 孩子隐私原则：Supabase 关闭匿名登录并收回个人学习记录表的读写权限；练习历史与错题本 **100% 仅保存在手机本地 SQLite**。
 
 ### 更新弹框交互
 - 显示：新版本号、当前版本号、文件大小、发布日期、更新内容（`changelog`）。

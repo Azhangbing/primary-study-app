@@ -57,7 +57,7 @@ class _SettingsPageState extends State<SettingsPage> {
 
   Future<void> _syncCloud() async {
     setState(() => _syncing = true);
-    final res = await SupabaseSyncService.instance.syncAll();
+    final res = await SupabaseSyncService.instance.pullLatestContent();
     if (!mounted) return;
     setState(() => _syncing = false);
     if (res.success) {
@@ -82,7 +82,7 @@ class _SettingsPageState extends State<SettingsPage> {
           ListTile(
             leading: const Icon(Icons.system_update_rounded),
             title: const Text('检查新版本'),
-            subtitle: const Text('自动检测 Supabase 与 GitHub Releases 发布'),
+            subtitle: const Text('通过 Supabase 云端检测并下载安装包'),
             trailing: _checkingUpdate
                 ? const SizedBox(
                     width: 18,
@@ -94,12 +94,12 @@ class _SettingsPageState extends State<SettingsPage> {
           ),
           const Divider(),
           ListTile(
-            leading: const Icon(Icons.cloud_sync_rounded),
-            title: const Text('云端双向同步（题库与学习记录）'),
+            leading: const Icon(Icons.cloud_download_rounded),
+            title: const Text('更新云端题库与讲解'),
             subtitle: Text(
               AppConfig.hasSupabase
-                  ? '已连接 Supabase 云端，支持拉取新题库并备份历史/错题'
-                  : '离线模式（打包时注入 SUPABASE_URL 可启用云端同步）',
+                  ? '仅拉取公开教学内容；练习历史和错题 100% 仅存本机'
+                  : '离线模式（未配置 SUPABASE_URL）',
             ),
             trailing: _syncing
                 ? const SizedBox(
@@ -113,10 +113,10 @@ class _SettingsPageState extends State<SettingsPage> {
           const Divider(),
           ListTile(
             leading: const Icon(Icons.code_rounded),
-            title: const Text('发布仓库'),
-            subtitle: const Text(AppConfig.githubReleasesPage),
+            title: const Text('代码仓库'),
+            subtitle: const Text(AppConfig.githubRepoUrl),
             onTap: () => UpdateService.instance.openInBrowser(
-              AppConfig.githubReleasesPage,
+              AppConfig.githubRepoUrl,
             ),
           ),
           const ListTile(

@@ -131,7 +131,7 @@ class _UpdateDialogState extends State<UpdateDialog> {
                   runSpacing: 6,
                   children: [
                     _TagChip(
-                      label: rel.source == 'supabase' ? '云端通道' : 'GitHub Release',
+                      label: 'Supabase 云端更新',
                       color: cs.secondaryContainer,
                     ),
                     if (rel.fileSizeMb != null)

@@ -27,7 +27,7 @@ class ReleaseInfo {
   final int versionCode;
   final String apkUrl;
   final String changelog;
-  final String source; // 'supabase' | 'github'
+  final String source; // 'supabase'
   final String? releasePageUrl;
   final double? fileSizeMb;
   final String? publishedAt;
@@ -50,6 +50,7 @@ class UpdateCheckResult {
   bool get hasUpdate => release != null;
 }
 
+/// 仅通过 Supabase `app_releases` 表检测新版本（避免国内直连 GitHub API 超时）。
 class UpdateService {
   UpdateService._();
   static final UpdateService instance = UpdateService._();
@@ -67,133 +68,93 @@ class UpdateService {
     final info = await PackageInfo.fromPlatform();
     final currentVersion = info.version;
     final currentBuild = int.tryParse(info.buildNumber) ?? 1;
-    final prefs = await SharedPreferences.getInstance();
-    final skipped = prefs.getString(_skippedVersionKey);
 
-    ReleaseInfo? candidate;
-    String? lastError;
-
-    // 1. 优先查询 Supabase app_releases 表
-    if (AppConfig.hasSupabase) {
-      try {
-        final res = await _dio.get<List<dynamic>>(
-          '${AppConfig.supabaseUrl.replaceAll(RegExp(r'/$'), '')}/rest/v1/app_releases',
-          queryParameters: {
-            'platform': 'eq.android',
-            'is_published': 'eq.true',
-            'order': 'version_code.desc',
-            'limit': '1',
-          },
-          options: Options(
-            headers: {
-              'apikey': AppConfig.supabaseAnonKey,
-              'Authorization': 'Bearer ${AppConfig.supabaseAnonKey}',
-            },
-          ),
-        );
-        final list = res.data ?? const [];
-        if (list.isNotEmpty) {
-          final row = Map<String, dynamic>.from(list.first as Map);
-          final code = (row['version_code'] as num).toInt();
-          final name = '${row['version_name']}';
-          final minCode = ((row['min_supported_code'] ?? 1) as num).toInt();
-          final isForce = (row['is_force'] == true) || (currentBuild < minCode);
-          if (code > currentBuild ||
-              _compareSemver(name, currentVersion) > 0) {
-            candidate = ReleaseInfo(
-              versionName: name,
-              versionCode: code,
-              apkUrl: '${row['apk_url']}',
-              releasePageUrl: row['release_page_url'] as String?,
-              fileSizeMb: (row['file_size_mb'] as num?)?.toDouble(),
-              changelog: '${row['changelog'] ?? '优化学习体验与题库内容'}',
-              publishedAt: row['published_at']?.toString().split('T').first,
-              isForce: isForce,
-              source: 'supabase',
-            );
-          }
-        }
-      } catch (e) {
-        lastError = 'Supabase 检测失败：$e';
-      }
-    }
-
-    // 2. 兜底/直连检查 GitHub Releases 最新版本
-    if (candidate == null) {
-      try {
-        final res = await _dio.get<Map<String, dynamic>>(
-          AppConfig.githubLatestReleaseApi,
-          options: Options(
-            headers: const {'Accept': 'application/vnd.github+json'},
-          ),
-        );
-        final data = res.data;
-        if (data != null && data['tag_name'] != null) {
-          final tag = '${data['tag_name']}';
-          final cleanVer = tag.replaceFirst(RegExp(r'^[vV]'), '');
-          final body = '${data['body'] ?? ''}';
-          final codeMatch = RegExp(r'version_code\s*[:=]\s*(\d+)', caseSensitive: false)
-              .firstMatch(body);
-          final remoteCode =
-              codeMatch != null ? int.tryParse(codeMatch.group(1)!) ?? 0 : 0;
-
-          final isNewer = _compareSemver(cleanVer, currentVersion) > 0 ||
-              remoteCode > currentBuild;
-          if (isNewer) {
-            final assets = (data['assets'] as List? ?? const []);
-            String apkUrl = '${data['html_url'] ?? AppConfig.githubReleasesPage}';
-            double? sizeMb;
-            for (final a in assets) {
-              final m = Map<String, dynamic>.from(a as Map);
-              final name = '${m['name'] ?? ''}'.toLowerCase();
-              if (name.endsWith('.apk')) {
-                apkUrl = '${m['browser_download_url']}';
-                final bytes = (m['size'] as num?)?.toDouble();
-                if (bytes != null && bytes > 0) {
-                  sizeMb = double.parse((bytes / 1024 / 1024).toStringAsFixed(1));
-                }
-                break;
-              }
-            }
-            candidate = ReleaseInfo(
-              versionName: cleanVer,
-              versionCode: remoteCode > 0 ? remoteCode : currentBuild + 1,
-              apkUrl: apkUrl,
-              releasePageUrl: '${data['html_url'] ?? AppConfig.githubReleasesPage}',
-              fileSizeMb: sizeMb,
-              changelog: body.trim().isEmpty ? '发布了新版本，建议更新体验。' : body.trim(),
-              publishedAt: data['published_at']?.toString().split('T').first,
-              isForce: body.toLowerCase().contains('[force-update]'),
-              source: 'github',
-            );
-          }
-        }
-      } on DioException catch (e) {
-        // 仓库尚未发布任何 Release 时 GitHub 返回 404，视为当前已是最新。
-        if (e.response?.statusCode != 404) {
-          lastError = 'GitHub 检测失败：${e.message}';
-        }
-      } catch (e) {
-        lastError = 'GitHub 检测失败：$e';
-      }
-    }
-
-    if (candidate != null &&
-        !candidate.isForce &&
-        !ignoreSkipped &&
-        skipped == candidate.versionName) {
+    if (!AppConfig.hasSupabase) {
       return UpdateCheckResult(
         currentVersion: currentVersion,
         currentBuild: currentBuild,
+        error: '当前安装包未配置 Supabase 更新源',
       );
     }
 
-    return UpdateCheckResult(
-      currentVersion: currentVersion,
-      currentBuild: currentBuild,
-      release: candidate,
-      error: candidate == null ? lastError : null,
-    );
+    final prefs = await SharedPreferences.getInstance();
+    final skipped = prefs.getString(_skippedVersionKey);
+
+    try {
+      final res = await _dio.get<List<dynamic>>(
+        '${AppConfig.supabaseUrl.replaceAll(RegExp(r'/$'), '')}/rest/v1/app_releases',
+        queryParameters: {
+          'platform': 'eq.android',
+          'is_published': 'eq.true',
+          'order': 'version_code.desc',
+          'limit': '1',
+        },
+        options: Options(
+          headers: {
+            'apikey': AppConfig.supabaseAnonKey,
+          },
+        ),
+      );
+      final list = res.data ?? const [];
+      if (list.isEmpty) {
+        return UpdateCheckResult(
+          currentVersion: currentVersion,
+          currentBuild: currentBuild,
+        );
+      }
+
+      final row = Map<String, dynamic>.from(list.first as Map);
+      final code = (row['version_code'] as num).toInt();
+      final name = '${row['version_name']}';
+      final minCode = ((row['min_supported_code'] ?? 1) as num).toInt();
+      final isForce = (row['is_force'] == true) || (currentBuild < minCode);
+      final hasNew =
+          code > currentBuild || _compareSemver(name, currentVersion) > 0;
+
+      if (!hasNew) {
+        return UpdateCheckResult(
+          currentVersion: currentVersion,
+          currentBuild: currentBuild,
+        );
+      }
+
+      final candidate = ReleaseInfo(
+        versionName: name,
+        versionCode: code,
+        apkUrl: '${row['apk_url']}',
+        releasePageUrl: row['release_page_url'] as String?,
+        fileSizeMb: (row['file_size_mb'] as num?)?.toDouble(),
+        changelog: '${row['changelog'] ?? '优化学习体验与题库内容'}',
+        publishedAt: row['published_at']?.toString().split('T').first,
+        isForce: isForce,
+        source: 'supabase',
+      );
+
+      if (!candidate.isForce && !ignoreSkipped && skipped == candidate.versionName) {
+        return UpdateCheckResult(
+          currentVersion: currentVersion,
+          currentBuild: currentBuild,
+        );
+      }
+
+      return UpdateCheckResult(
+        currentVersion: currentVersion,
+        currentBuild: currentBuild,
+        release: candidate,
+      );
+    } on DioException catch (e) {
+      return UpdateCheckResult(
+        currentVersion: currentVersion,
+        currentBuild: currentBuild,
+        error: '检查更新失败：${e.message}',
+      );
+    } catch (e) {
+      return UpdateCheckResult(
+        currentVersion: currentVersion,
+        currentBuild: currentBuild,
+        error: '检查更新失败：$e',
+      );
+    }
   }
 
   Future<void> skipVersion(String versionName) async {
@@ -248,8 +209,14 @@ class UpdateService {
   }
 
   int _compareSemver(String a, String b) {
-    final pa = a.split('.').map((e) => int.tryParse(e.replaceAll(RegExp(r'\D'), '')) ?? 0).toList();
-    final pb = b.split('.').map((e) => int.tryParse(e.replaceAll(RegExp(r'\D'), '')) ?? 0).toList();
+    final pa = a
+        .split('.')
+        .map((e) => int.tryParse(e.replaceAll(RegExp(r'\D'), '')) ?? 0)
+        .toList();
+    final pb = b
+        .split('.')
+        .map((e) => int.tryParse(e.replaceAll(RegExp(r'\D'), '')) ?? 0)
+        .toList();
     final len = pa.length > pb.length ? pa.length : pb.length;
     for (var i = 0; i < len; i++) {
       final va = i < pa.length ? pa[i] : 0;
