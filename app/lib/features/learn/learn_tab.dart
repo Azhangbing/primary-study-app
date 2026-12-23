@@ -27,6 +27,8 @@ class LearnTab extends StatefulWidget {
 class LearnTabState extends State<LearnTab> {
   static const int _grade = 4;
   static const String _semester = 'up';
+  static const Color _tocHairline = Color(0xFFD9D4C7);
+  static const Color _rowHairline = Color(0xFFE7E2D4);
 
   static const Map<String, List<({Color color, Color soft})>> _unitPalettes = {
     'chinese': [
@@ -125,10 +127,21 @@ class LearnTabState extends State<LearnTab> {
     }
   }
 
+  String? _unitTitleFor(CurriculumNode node) {
+    if (node.parentId == null) return null;
+    for (final n in _nodes) {
+      if (n.id == node.parentId) return n.title;
+    }
+    return null;
+  }
+
   Future<void> _openLesson(CurriculumNode node) async {
     final openSpecial = await Navigator.of(context).push<bool>(
       MaterialPageRoute(
-        builder: (_) => LessonDetailPage(node: node),
+        builder: (_) => LessonDetailPage(
+          node: node,
+          unitTitle: _unitTitleFor(node),
+        ),
       ),
     );
     await reload();
@@ -150,8 +163,8 @@ class LearnTabState extends State<LearnTab> {
     final overallPct = allLessons.isEmpty
         ? 0
         : (doneLessons / allLessons.length * 100).round();
-    final palette = _unitPalettes[widget.selectedSubject] ??
-        _unitPalettes['chinese']!;
+    final palette =
+        _unitPalettes[widget.selectedSubject] ?? _unitPalettes['chinese']!;
     final openIdx = _expandedUnitIdx[widget.selectedSubject] ?? 0;
 
     return SafeArea(
@@ -159,240 +172,287 @@ class LearnTabState extends State<LearnTab> {
       child: RefreshIndicator(
         onRefresh: reload,
         child: ListView(
-          padding: const EdgeInsets.fromLTRB(16, 10, 16, 28),
+          padding: const EdgeInsets.only(top: 10, bottom: 28),
           children: [
-            // 顶部陪伴栏：小狐狸 + 年级选择 + 连胜/星星
-            Row(
-              children: [
-                const FoxMascot(mood: FoxMood.idle, size: 42),
-                const SizedBox(width: 10),
-                Expanded(
-                  child: InkWell(
-                    borderRadius: BorderRadius.circular(10),
-                    onTap: () => GradePickerSheet.show(
-                      context,
-                      currentGrade: _grade,
-                      currentSemester: _semester,
-                    ),
-                    child: Column(
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      children: [
-                        const Row(
-                          mainAxisSize: MainAxisSize.min,
+            // 顶部陪伴栏 + 语数英切换 + 继续学习主卡
+            Padding(
+              padding: const EdgeInsets.symmetric(horizontal: 16),
+              child: Column(
+                children: [
+                  Row(
+                    children: [
+                      const FoxMascot(mood: FoxMood.idle, size: 42),
+                      const SizedBox(width: 10),
+                      Expanded(
+                        child: InkWell(
+                          borderRadius: BorderRadius.circular(10),
+                          onTap: () => GradePickerSheet.show(
+                            context,
+                            currentGrade: _grade,
+                            currentSemester: _semester,
+                          ),
+                          child: Column(
+                            crossAxisAlignment: CrossAxisAlignment.start,
+                            children: [
+                              const Row(
+                                mainAxisSize: MainAxisSize.min,
+                                children: [
+                                  Text(
+                                    '四年级上册',
+                                    style: TextStyle(
+                                      fontSize: 16,
+                                      fontWeight: FontWeight.w900,
+                                      color: AppColors.textPrimary,
+                                    ),
+                                  ),
+                                  Icon(
+                                    Icons.keyboard_arrow_down_rounded,
+                                    size: 18,
+                                    color: AppColors.textSecondary,
+                                  ),
+                                ],
+                              ),
+                              Text(
+                                style.editionLabel,
+                                style: const TextStyle(
+                                  fontSize: 11.5,
+                                  color: AppColors.textSecondary,
+                                ),
+                              ),
+                            ],
+                          ),
+                        ),
+                      ),
+                      _StatPill(
+                        icon: Icons.local_fire_department_rounded,
+                        text: '$_streak天',
+                        bg: AppColors.streakSoft,
+                        fg: AppColors.streak,
+                      ),
+                      const SizedBox(width: 6),
+                      _StatPill(
+                        icon: Icons.star_rounded,
+                        text: '$_stars',
+                        bg: AppColors.goldSoft,
+                        fg: AppColors.warn,
+                      ),
+                    ],
+                  ),
+                  const SizedBox(height: 14),
+
+                  // 严格 语文 → 数学 → 英语 渐变切换栏
+                  SubjectGradientSwitcher(
+                    selectedCode: widget.selectedSubject,
+                    onSelected: widget.onSubjectChanged,
+                  ),
+                  const SizedBox(height: 14),
+
+                  // 深色宝石渐变「继续学习」主卡 + 探头小狐狸
+                  if (_continueNode != null)
+                    Container(
+                      decoration: BoxDecoration(
+                        gradient: LinearGradient(
+                          colors: style.gradient,
+                          begin: Alignment.topLeft,
+                          end: Alignment.bottomRight,
+                        ),
+                        borderRadius: BorderRadius.circular(22),
+                        boxShadow: [
+                          BoxShadow(
+                            color: style.primary.withValues(alpha: 0.28),
+                            blurRadius: 18,
+                            offset: const Offset(0, 7),
+                          ),
+                        ],
+                      ),
+                      child: ClipRRect(
+                        borderRadius: BorderRadius.circular(22),
+                        child: Stack(
                           children: [
-                            Text(
-                              '四年级上册',
-                              style: TextStyle(
-                                fontSize: 16,
-                                fontWeight: FontWeight.w900,
-                                color: AppColors.textPrimary,
+                            Positioned(
+                              right: -22,
+                              top: -22,
+                              child: Container(
+                                width: 96,
+                                height: 96,
+                                decoration: BoxDecoration(
+                                  shape: BoxShape.circle,
+                                  color: Colors.white.withValues(alpha: 0.12),
+                                ),
                               ),
                             ),
-                            Icon(
-                              Icons.keyboard_arrow_down_rounded,
-                              size: 18,
-                              color: AppColors.textSecondary,
+                            Positioned(
+                              right: 28,
+                              bottom: -24,
+                              child: Container(
+                                width: 68,
+                                height: 68,
+                                decoration: BoxDecoration(
+                                  shape: BoxShape.circle,
+                                  color: Colors.white.withValues(alpha: 0.08),
+                                ),
+                              ),
                             ),
-                          ],
-                        ),
-                        Text(
-                          style.editionLabel,
-                          style: const TextStyle(
-                            fontSize: 11.5,
-                            color: AppColors.textSecondary,
-                          ),
-                        ),
-                      ],
-                    ),
-                  ),
-                ),
-                _StatPill(
-                  icon: Icons.local_fire_department_rounded,
-                  text: '$_streak天',
-                  bg: AppColors.streakSoft,
-                  fg: AppColors.streak,
-                ),
-                const SizedBox(width: 6),
-                _StatPill(
-                  icon: Icons.star_rounded,
-                  text: '$_stars',
-                  bg: AppColors.goldSoft,
-                  fg: AppColors.warn,
-                ),
-              ],
-            ),
-            const SizedBox(height: 14),
-
-            // 严格 语文 → 数学 → 英语 渐变切换栏
-            SubjectGradientSwitcher(
-              selectedCode: widget.selectedSubject,
-              onSelected: widget.onSubjectChanged,
-            ),
-            const SizedBox(height: 14),
-
-            // 深色宝石渐变「继续学习」主卡 + 探头小狐狸
-            if (_continueNode != null)
-              Container(
-                decoration: BoxDecoration(
-                  gradient: LinearGradient(
-                    colors: style.gradient,
-                    begin: Alignment.topLeft,
-                    end: Alignment.bottomRight,
-                  ),
-                  borderRadius: BorderRadius.circular(22),
-                  boxShadow: [
-                    BoxShadow(
-                      color: style.primary.withValues(alpha: 0.28),
-                      blurRadius: 18,
-                      offset: const Offset(0, 7),
-                    ),
-                  ],
-                ),
-                child: ClipRRect(
-                  borderRadius: BorderRadius.circular(22),
-                  child: Stack(
-                    children: [
-                      Positioned(
-                        right: -22,
-                        top: -22,
-                        child: Container(
-                          width: 96,
-                          height: 96,
-                          decoration: BoxDecoration(
-                            shape: BoxShape.circle,
-                            color: Colors.white.withValues(alpha: 0.12),
-                          ),
-                        ),
-                      ),
-                      Positioned(
-                        right: 28,
-                        bottom: -24,
-                        child: Container(
-                          width: 68,
-                          height: 68,
-                          decoration: BoxDecoration(
-                            shape: BoxShape.circle,
-                            color: Colors.white.withValues(alpha: 0.08),
-                          ),
-                        ),
-                      ),
-                      Padding(
-                        padding: const EdgeInsets.all(18),
-                        child: Column(
-                          crossAxisAlignment: CrossAxisAlignment.start,
-                          children: [
-                            Row(
-                              crossAxisAlignment: CrossAxisAlignment.start,
-                              children: [
-                                Expanded(
-                                  child: Column(
-                                    crossAxisAlignment: CrossAxisAlignment.start,
+                            Padding(
+                              padding: const EdgeInsets.all(18),
+                              child: Column(
+                                crossAxisAlignment: CrossAxisAlignment.start,
+                                children: [
+                                  Row(
+                                    crossAxisAlignment:
+                                        CrossAxisAlignment.start,
                                     children: [
-                                      Container(
-                                        padding: const EdgeInsets.symmetric(
-                                          horizontal: 10,
-                                          vertical: 3,
+                                      Expanded(
+                                        child: Column(
+                                          crossAxisAlignment:
+                                              CrossAxisAlignment.start,
+                                          children: [
+                                            Container(
+                                              padding:
+                                                  const EdgeInsets.symmetric(
+                                                horizontal: 10,
+                                                vertical: 3,
+                                              ),
+                                              decoration: BoxDecoration(
+                                                color: Colors.white
+                                                    .withValues(alpha: 0.22),
+                                                borderRadius:
+                                                    BorderRadius.circular(20),
+                                              ),
+                                              child: Text(
+                                                '继续学习 · 进度 $overallPct%',
+                                                style: const TextStyle(
+                                                  fontSize: 11.5,
+                                                  fontWeight: FontWeight.w700,
+                                                  color: Colors.white,
+                                                ),
+                                              ),
+                                            ),
+                                            const SizedBox(height: 10),
+                                            Text(
+                                              _continueNode!.title,
+                                              maxLines: 1,
+                                              overflow: TextOverflow.ellipsis,
+                                              style: const TextStyle(
+                                                fontSize: 20,
+                                                fontWeight: FontWeight.w900,
+                                                color: Colors.white,
+                                              ),
+                                            ),
+                                            const SizedBox(height: 4),
+                                            Text(
+                                              '知识点：${_kpTitlesByNode[_continueNode!.id] ?? _continueNode!.subtitle}',
+                                              maxLines: 1,
+                                              overflow: TextOverflow.ellipsis,
+                                              style: TextStyle(
+                                                fontSize: 12,
+                                                color: Colors.white
+                                                    .withValues(alpha: 0.88),
+                                              ),
+                                            ),
+                                          ],
                                         ),
-                                        decoration: BoxDecoration(
-                                          color: Colors.white
-                                              .withValues(alpha: 0.22),
-                                          borderRadius:
-                                              BorderRadius.circular(20),
-                                        ),
+                                      ),
+                                      const SizedBox(width: 8),
+                                      const FoxMascot(
+                                        mood: FoxMood.happy,
+                                        size: 54,
+                                      ),
+                                    ],
+                                  ),
+                                  const SizedBox(height: 14),
+                                  ClipRRect(
+                                    borderRadius: BorderRadius.circular(6),
+                                    child: LinearProgressIndicator(
+                                      value: overallPct / 100,
+                                      minHeight: 7,
+                                      backgroundColor:
+                                          Colors.white.withValues(alpha: 0.24),
+                                      valueColor: const AlwaysStoppedAnimation(
+                                        AppColors.gold,
+                                      ),
+                                    ),
+                                  ),
+                                  const SizedBox(height: 12),
+                                  Row(
+                                    children: [
+                                      Expanded(
                                         child: Text(
-                                          '继续学习 · 进度 $overallPct%',
-                                          style: const TextStyle(
+                                          '${units.length} 单元 · ${allLessons.length} 课 · $totalQuestions 题',
+                                          style: TextStyle(
                                             fontSize: 11.5,
-                                            fontWeight: FontWeight.w700,
-                                            color: Colors.white,
+                                            color: Colors.white
+                                                .withValues(alpha: 0.85),
                                           ),
                                         ),
                                       ),
-                                      const SizedBox(height: 10),
-                                      Text(
-                                        _continueNode!.title,
-                                        maxLines: 1,
-                                        overflow: TextOverflow.ellipsis,
-                                        style: const TextStyle(
-                                          fontSize: 20,
-                                          fontWeight: FontWeight.w900,
-                                          color: Colors.white,
+                                      FilledButton(
+                                        onPressed: () =>
+                                            _openLesson(_continueNode!),
+                                        style: FilledButton.styleFrom(
+                                          backgroundColor: AppColors.gold,
+                                          foregroundColor: AppColors.goldInk,
+                                          padding: const EdgeInsets.symmetric(
+                                            horizontal: 18,
+                                            vertical: 9,
+                                          ),
+                                          shape: RoundedRectangleBorder(
+                                            borderRadius:
+                                                BorderRadius.circular(20),
+                                          ),
                                         ),
-                                      ),
-                                      const SizedBox(height: 4),
-                                      Text(
-                                        '知识点：${_kpTitlesByNode[_continueNode!.id] ?? _continueNode!.subtitle}',
-                                        maxLines: 1,
-                                        overflow: TextOverflow.ellipsis,
-                                        style: TextStyle(
-                                          fontSize: 12,
-                                          color: Colors.white
-                                              .withValues(alpha: 0.88),
+                                        child: const Text(
+                                          '进入学习 →',
+                                          style: TextStyle(
+                                            fontSize: 12.5,
+                                            fontWeight: FontWeight.w900,
+                                          ),
                                         ),
                                       ),
                                     ],
                                   ),
-                                ),
-                                const SizedBox(width: 8),
-                                const FoxMascot(mood: FoxMood.happy, size: 54),
-                              ],
-                            ),
-                            const SizedBox(height: 14),
-                            ClipRRect(
-                              borderRadius: BorderRadius.circular(6),
-                              child: LinearProgressIndicator(
-                                value: overallPct / 100,
-                                minHeight: 7,
-                                backgroundColor:
-                                    Colors.white.withValues(alpha: 0.24),
-                                valueColor: const AlwaysStoppedAnimation(
-                                  AppColors.gold,
-                                ),
+                                ],
                               ),
-                            ),
-                            const SizedBox(height: 12),
-                            Row(
-                              children: [
-                                Expanded(
-                                  child: Text(
-                                    '${units.length} 单元 · ${allLessons.length} 课 · $totalQuestions 题',
-                                    style: TextStyle(
-                                      fontSize: 11.5,
-                                      color: Colors.white.withValues(alpha: 0.85),
-                                    ),
-                                  ),
-                                ),
-                                FilledButton(
-                                  onPressed: () => _openLesson(_continueNode!),
-                                  style: FilledButton.styleFrom(
-                                    backgroundColor: AppColors.gold,
-                                    foregroundColor: AppColors.goldInk,
-                                    padding: const EdgeInsets.symmetric(
-                                      horizontal: 18,
-                                      vertical: 9,
-                                    ),
-                                    shape: RoundedRectangleBorder(
-                                      borderRadius: BorderRadius.circular(20),
-                                    ),
-                                  ),
-                                  child: const Text(
-                                    '进入学习 →',
-                                    style: TextStyle(
-                                      fontSize: 12.5,
-                                      fontWeight: FontWeight.w900,
-                                    ),
-                                  ),
-                                ),
-                              ],
                             ),
                           ],
                         ),
                       ),
-                    ],
-                  ),
-                ),
+                    ),
+                ],
               ),
-            const SizedBox(height: 16),
+            ),
+
+            // 方案 A：纸质教辅目录风（通栏暖纸底 + 无框细线课时行）
+            Padding(
+              padding: const EdgeInsets.fromLTRB(20, 20, 20, 8),
+              child: Row(
+                children: [
+                  Text(
+                    '课程目录',
+                    style: TextStyle(
+                      fontSize: 12.5,
+                      fontWeight: FontWeight.w900,
+                      color: style.primary,
+                      letterSpacing: 0.8,
+                    ),
+                  ),
+                  const SizedBox(width: 8),
+                  Expanded(
+                    child: Container(height: 0.8, color: _tocHairline),
+                  ),
+                  const SizedBox(width: 8),
+                  Text(
+                    '已学 $doneLessons / ${allLessons.length} 课',
+                    style: const TextStyle(
+                      fontSize: 11.5,
+                      fontWeight: FontWeight.w600,
+                      color: AppColors.textSecondary,
+                      fontFeatures: [FontFeature.tabularFigures()],
+                    ),
+                  ),
+                ],
+              ),
+            ),
 
             if (_loading)
               const Padding(
@@ -400,22 +460,39 @@ class LearnTabState extends State<LearnTab> {
                 child: Center(child: CircularProgressIndicator()),
               )
             else
-              for (var idx = 0; idx < units.length; idx++) ...[
-                _buildUnitCard(
-                  units[idx],
-                  idx,
-                  openIdx == idx,
-                  palette[idx % palette.length],
+              Container(
+                decoration: const BoxDecoration(
+                  color: AppColors.surface,
+                  border: Border.symmetric(
+                    horizontal: BorderSide(color: _tocHairline, width: 0.9),
+                  ),
                 ),
-                const SizedBox(height: 11),
-              ],
+                child: Column(
+                  children: [
+                    for (var idx = 0; idx < units.length; idx++) ...[
+                      if (idx > 0)
+                        const Divider(
+                          height: 1,
+                          thickness: 0.9,
+                          color: _tocHairline,
+                        ),
+                      _buildUnitSection(
+                        units[idx],
+                        idx,
+                        openIdx == idx,
+                        palette[idx % palette.length],
+                      ),
+                    ],
+                  ],
+                ),
+              ),
           ],
         ),
       ),
     );
   }
 
-  Widget _buildUnitCard(
+  Widget _buildUnitSection(
     CurriculumNode unit,
     int idx,
     bool expanded,
@@ -430,109 +507,120 @@ class LearnTabState extends State<LearnTab> {
     );
     final unitPct = lessons.isEmpty ? 0.0 : doneCount / lessons.length;
 
-    return Container(
-      decoration: AppColors.paperCard(radius: 20),
-      child: ClipRRect(
-        borderRadius: BorderRadius.circular(20),
-        child: Column(
-          children: [
-            InkWell(
-              onTap: () {
-                setState(() {
-                  _expandedUnitIdx[widget.selectedSubject] =
-                      expanded ? -1 : idx;
-                });
-              },
-              child: Padding(
-                padding: const EdgeInsets.all(14),
-                child: Row(
-                  children: [
-                    Container(
-                      width: 38,
-                      height: 38,
-                      decoration: BoxDecoration(
-                        color: p.color,
-                        borderRadius: BorderRadius.circular(12),
-                      ),
-                      child: Center(
-                        child: Text(
-                          '${idx + 1}'.padLeft(2, '0'),
-                          style: const TextStyle(
-                            fontSize: 13.5,
-                            fontWeight: FontWeight.w900,
-                            color: Colors.white,
-                          ),
-                        ),
-                      ),
-                    ),
-                    const SizedBox(width: 12),
-                    Expanded(
-                      child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.start,
-                        children: [
-                          Text(
-                            unit.title,
-                            maxLines: 1,
-                            overflow: TextOverflow.ellipsis,
-                            style: const TextStyle(
-                              fontSize: 14.5,
-                              fontWeight: FontWeight.w800,
-                              color: AppColors.textPrimary,
-                            ),
-                          ),
-                          const SizedBox(height: 5),
-                          Row(
-                            children: [
-                              SizedBox(
-                                width: 64,
-                                child: ClipRRect(
-                                  borderRadius: BorderRadius.circular(4),
-                                  child: LinearProgressIndicator(
-                                    value: unitPct,
-                                    minHeight: 5.5,
-                                    backgroundColor: AppColors.surfaceAlt,
-                                    valueColor: AlwaysStoppedAnimation(p.color),
-                                  ),
-                                ),
-                              ),
-                              const SizedBox(width: 8),
-                              Text(
-                                '已学 $doneCount/${lessons.length} 课 · $unitQ 题',
-                                style: const TextStyle(
-                                  fontSize: 11.5,
-                                  color: AppColors.textSecondary,
-                                ),
-                              ),
-                            ],
-                          ),
-                        ],
-                      ),
-                    ),
-                    Icon(
-                      expanded
-                          ? Icons.keyboard_arrow_down_rounded
-                          : Icons.chevron_right_rounded,
-                      color: AppColors.textSecondary,
-                    ),
-                  ],
+    return Column(
+      children: [
+        // 通栏单元标题条（左侧序号色块 + 细进度条 + 已学数）
+        InkWell(
+          onTap: () {
+            setState(() {
+              _expandedUnitIdx[widget.selectedSubject] = expanded ? -1 : idx;
+            });
+          },
+          child: Container(
+            decoration: BoxDecoration(
+              color: expanded
+                  ? p.soft.withValues(alpha: 0.36)
+                  : Colors.transparent,
+              border: Border(
+                left: BorderSide(
+                  color: expanded ? p.color : Colors.transparent,
+                  width: 3.5,
                 ),
               ),
             ),
-            if (expanded) ...[
-              const Divider(height: 1, color: AppColors.divider),
-              for (var i = 0; i < lessons.length; i++) ...[
-                if (i > 0)
-                  const Divider(
-                    height: 1,
-                    indent: 28,
-                    color: AppColors.divider,
+            padding: const EdgeInsets.fromLTRB(16, 13, 16, 13),
+            child: Row(
+              children: [
+                Container(
+                  width: 28,
+                  height: 28,
+                  decoration: BoxDecoration(
+                    color: expanded ? p.color : p.soft,
+                    borderRadius: BorderRadius.circular(5),
                   ),
-                _buildLessonRow(lessons[i], p),
+                  child: Center(
+                    child: Text(
+                      '${idx + 1}'.padLeft(2, '0'),
+                      style: TextStyle(
+                        fontSize: 12,
+                        fontWeight: FontWeight.w900,
+                        color: expanded ? Colors.white : p.color,
+                        fontFeatures: const [FontFeature.tabularFigures()],
+                      ),
+                    ),
+                  ),
+                ),
+                const SizedBox(width: 12),
+                Expanded(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text(
+                        unit.title,
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                        style: const TextStyle(
+                          fontSize: 14.5,
+                          fontWeight: FontWeight.w800,
+                          color: AppColors.textPrimary,
+                        ),
+                      ),
+                      const SizedBox(height: 5),
+                      Row(
+                        children: [
+                          SizedBox(
+                            width: 58,
+                            child: ClipRRect(
+                              borderRadius: BorderRadius.circular(2),
+                              child: LinearProgressIndicator(
+                                value: unitPct,
+                                minHeight: 3.5,
+                                backgroundColor: AppColors.surfaceAlt,
+                                valueColor: AlwaysStoppedAnimation(p.color),
+                              ),
+                            ),
+                          ),
+                          const SizedBox(width: 8),
+                          Text(
+                            '已学 $doneCount/${lessons.length} 课 · $unitQ 题',
+                            style: const TextStyle(
+                              fontSize: 11.5,
+                              color: AppColors.textSecondary,
+                              fontFeatures: [FontFeature.tabularFigures()],
+                            ),
+                          ),
+                        ],
+                      ),
+                    ],
+                  ),
+                ),
+                Icon(
+                  expanded
+                      ? Icons.keyboard_arrow_down_rounded
+                      : Icons.chevron_right_rounded,
+                  size: 20,
+                  color: expanded ? p.color : AppColors.textSecondary,
+                ),
               ],
-            ],
-          ],
+            ),
+          ),
         ),
-      ),
+        // 无外框细分隔线课时行
+        if (expanded) ...[
+          const Divider(height: 1, thickness: 0.8, color: _rowHairline),
+          for (var i = 0; i < lessons.length; i++) ...[
+            if (i > 0)
+              const Divider(
+                height: 1,
+                thickness: 0.7,
+                indent: 46,
+                endIndent: 16,
+                color: _rowHairline,
+              ),
+            _buildLessonRow(lessons[i], p),
+          ],
+        ],
+      ],
     );
   }
 
@@ -547,33 +635,32 @@ class LearnTabState extends State<LearnTab> {
     final kpTitle = _kpTitlesByNode[lesson.id] ??
         (lesson.subtitle.isNotEmpty ? lesson.subtitle : '点击查看本课精讲');
 
-    final Color dotColor = status == 'done'
-        ? AppColors.sage
-        : (status == 'doing' ? p.color : const Color(0xFFC7C1B2));
-    final String badgeText =
-        status == 'done' ? '已学' : (status == 'doing' ? '学习中' : '未学');
-    final Color badgeBg = status == 'done'
-        ? AppColors.sageSoft
-        : (status == 'doing' ? p.soft : AppColors.surfaceAlt);
-    final Color badgeFg = status == 'done'
-        ? AppColors.sage
-        : (status == 'doing' ? p.color : AppColors.textSecondary);
+    final String statusLabel =
+        status == 'done' ? '已学' : (status == 'doing' ? '在学' : '');
+    final Color statusColor =
+        status == 'done' ? AppColors.sage : p.color;
 
     return InkWell(
       onTap: () => _openLesson(lesson),
       child: Padding(
-        padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
+        padding: const EdgeInsets.fromLTRB(26, 12, 16, 12),
         child: Row(
           children: [
+            // 极简圆点/圆环进度标记
             Container(
               width: 8,
               height: 8,
               decoration: BoxDecoration(
-                color: dotColor,
                 shape: BoxShape.circle,
+                color: status == 'done'
+                    ? AppColors.sage
+                    : (status == 'doing' ? p.color : Colors.transparent),
+                border: status == 'todo'
+                    ? Border.all(color: const Color(0xFFC5BEB0), width: 1.5)
+                    : null,
               ),
             ),
-            const SizedBox(width: 10),
+            const SizedBox(width: 12),
             Expanded(
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
@@ -586,53 +673,46 @@ class LearnTabState extends State<LearnTab> {
                           maxLines: 1,
                           overflow: TextOverflow.ellipsis,
                           style: const TextStyle(
-                            fontSize: 13.5,
+                            fontSize: 13.8,
                             fontWeight: FontWeight.w700,
                             color: AppColors.textPrimary,
                           ),
                         ),
                       ),
-                      const SizedBox(width: 6),
-                      Container(
-                        padding: const EdgeInsets.symmetric(
-                          horizontal: 6,
-                          vertical: 1.5,
-                        ),
-                        decoration: BoxDecoration(
-                          color: badgeBg,
-                          borderRadius: BorderRadius.circular(6),
-                        ),
-                        child: Text(
-                          badgeText,
+                      if (statusLabel.isNotEmpty) ...[
+                        const SizedBox(width: 7),
+                        Text(
+                          statusLabel,
                           style: TextStyle(
-                            fontSize: 10.5,
-                            fontWeight: FontWeight.w700,
-                            color: badgeFg,
+                            fontSize: 11,
+                            fontWeight: FontWeight.w800,
+                            color: statusColor,
                           ),
                         ),
-                      ),
+                      ],
                     ],
                   ),
-                  const SizedBox(height: 3),
+                  const SizedBox(height: 2.5),
                   Text(
                     kpCount > 0 ? '知识点：$kpTitle' : lesson.subtitle,
                     maxLines: 1,
                     overflow: TextOverflow.ellipsis,
                     style: const TextStyle(
-                      fontSize: 11.5,
+                      fontSize: 11.8,
                       color: AppColors.textSecondary,
                     ),
                   ),
                 ],
               ),
             ),
-            const SizedBox(width: 8),
+            const SizedBox(width: 10),
             Text(
-              qCount > 0 ? '$qCount题 ›' : '讲解 ›',
+              qCount > 0 ? '$qCount题 ›' : '精讲 ›',
               style: TextStyle(
                 fontSize: 12,
                 fontWeight: FontWeight.w700,
                 color: qCount > 0 ? p.color : AppColors.warn,
+                fontFeatures: const [FontFeature.tabularFigures()],
               ),
             ),
           ],
