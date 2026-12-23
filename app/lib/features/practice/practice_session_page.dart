@@ -6,6 +6,7 @@ import '../../core/services/reward_service.dart';
 import '../../core/services/tts_service.dart';
 import '../../core/theme/app_theme.dart';
 import '../../models/study_models.dart';
+import '../../widgets/scratchpad_sheet.dart';
 import '../../widgets/vertical_calc_box.dart';
 
 class PracticeSessionPage extends StatefulWidget {
@@ -32,6 +33,7 @@ class PracticeSessionPage extends StatefulWidget {
 
 class _PracticeSessionPageState extends State<PracticeSessionPage> {
   final TextEditingController _fillController = TextEditingController();
+  final ScratchpadController _scratchController = ScratchpadController();
   final DateTime _startedAt = DateTime.now();
   final String _sessionId = 'sess_${DateTime.now().microsecondsSinceEpoch}';
 
@@ -41,6 +43,8 @@ class _PracticeSessionPageState extends State<PracticeSessionPage> {
   bool _isCorrect = false;
   bool _selfGraded = false;
   bool _finished = false;
+  bool _scratchOpen = false;
+  bool _scratchExpanded = false;
   final List<PracticeAttempt> _attempts = [];
 
   QuestionItem get _current => widget.questions[_index];
@@ -48,6 +52,7 @@ class _PracticeSessionPageState extends State<PracticeSessionPage> {
   @override
   void dispose() {
     _fillController.dispose();
+    _scratchController.dispose();
     TtsService.instance.stop();
     super.dispose();
   }
@@ -88,6 +93,9 @@ class _PracticeSessionPageState extends State<PracticeSessionPage> {
         _index++;
         _selectedOption = '';
         _fillController.clear();
+        _scratchController.clear();
+        _scratchOpen = false;
+        _scratchExpanded = false;
         _submitted = false;
         _isCorrect = false;
         _selfGraded = false;
@@ -228,10 +236,76 @@ class _PracticeSessionPageState extends State<PracticeSessionPage> {
     final q = _current;
     final style = SubjectStyle.of(q.subject);
     final progress = (_index + 1) / widget.questions.length;
+    final showScratchBtn = q.subject == 'math';
 
     return Scaffold(
       appBar: AppBar(
         title: Text(widget.title, style: const TextStyle(fontSize: 16)),
+        actions: [
+          if (showScratchBtn)
+            ListenableBuilder(
+              listenable: _scratchController,
+              builder: (_, __) {
+                final hasDraft = _scratchController.hasContent;
+                return Padding(
+                  padding: const EdgeInsets.only(right: 10),
+                  child: Center(
+                    child: InkWell(
+                      borderRadius: BorderRadius.circular(8),
+                      onTap: () =>
+                          setState(() => _scratchOpen = !_scratchOpen),
+                      child: Container(
+                        padding: const EdgeInsets.symmetric(
+                          horizontal: 10,
+                          vertical: 5,
+                        ),
+                        decoration: BoxDecoration(
+                          color: _scratchOpen ? style.primary : style.softBg,
+                          borderRadius: BorderRadius.circular(8),
+                          border: Border.all(
+                            color: _scratchOpen ? style.primary : style.border,
+                          ),
+                        ),
+                        child: Row(
+                          mainAxisSize: MainAxisSize.min,
+                          children: [
+                            Icon(
+                              Icons.edit_outlined,
+                              size: 14,
+                              color:
+                                  _scratchOpen ? Colors.white : style.primary,
+                            ),
+                            const SizedBox(width: 4),
+                            Text(
+                              '草稿纸',
+                              style: TextStyle(
+                                fontSize: 12,
+                                fontWeight: FontWeight.w800,
+                                color: _scratchOpen
+                                    ? Colors.white
+                                    : style.primary,
+                              ),
+                            ),
+                            if (hasDraft && !_scratchOpen) ...[
+                              const SizedBox(width: 4),
+                              Container(
+                                width: 6,
+                                height: 6,
+                                decoration: const BoxDecoration(
+                                  color: AppColors.gold,
+                                  shape: BoxShape.circle,
+                                ),
+                              ),
+                            ],
+                          ],
+                        ),
+                      ),
+                    ),
+                  ),
+                );
+              },
+            ),
+        ],
         bottom: PreferredSize(
           preferredSize: const Size.fromHeight(5),
           child: LinearProgressIndicator(
@@ -242,9 +316,16 @@ class _PracticeSessionPageState extends State<PracticeSessionPage> {
           ),
         ),
       ),
-      body: ListView(
-        padding: const EdgeInsets.fromLTRB(16, 14, 16, 108),
+      body: Stack(
         children: [
+          ListView(
+            padding: EdgeInsets.fromLTRB(
+              16,
+              14,
+              16,
+              _scratchOpen ? 360 : 108,
+            ),
+            children: [
           Row(
             children: [
               GradeSubjectBadge(
@@ -349,8 +430,23 @@ class _PracticeSessionPageState extends State<PracticeSessionPage> {
             _buildExplanationPanel(context, q),
           ],
         ],
+          ),
+          if (showScratchBtn && _scratchOpen)
+            Positioned(
+              left: 0,
+              right: 0,
+              bottom: 0,
+              child: ScratchpadOverlay(
+                controller: _scratchController,
+                expanded: _scratchExpanded,
+                onToggleExpanded: () =>
+                    setState(() => _scratchExpanded = !_scratchExpanded),
+                onClose: () => setState(() => _scratchOpen = false),
+              ),
+            ),
+        ],
       ),
-      bottomNavigationBar: _submitted
+      bottomNavigationBar: _submitted && !_scratchOpen
           ? SafeArea(
               child: Padding(
                 padding: const EdgeInsets.fromLTRB(16, 8, 16, 12),
