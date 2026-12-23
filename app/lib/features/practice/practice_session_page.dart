@@ -243,9 +243,9 @@ class _PracticeSessionPageState extends State<PracticeSessionPage> {
         title: Text(widget.title, style: const TextStyle(fontSize: 16)),
         actions: [
           if (showScratchBtn)
-            ListenableBuilder(
-              listenable: _scratchController,
-              builder: (_, __) {
+            ValueListenableBuilder<int>(
+              valueListenable: _scratchController.metaNotifier,
+              builder: (_, __, ___) {
                 final hasDraft = _scratchController.hasContent;
                 return Padding(
                   padding: const EdgeInsets.only(right: 10),
@@ -323,7 +323,10 @@ class _PracticeSessionPageState extends State<PracticeSessionPage> {
               16,
               14,
               16,
-              _scratchOpen ? 360 : 108,
+              _scratchOpen
+                  ? MediaQuery.sizeOf(context).height *
+                      (_scratchExpanded ? 0.80 : 0.60)
+                  : 108,
             ),
             children: [
           Row(
