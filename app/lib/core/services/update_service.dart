@@ -165,6 +165,7 @@ class UpdateService {
   Future<String?> downloadAndInstallApk(
     ReleaseInfo release, {
     required void Function(double progress) onProgress,
+    void Function(int received, int total)? onByteProgress,
     CancelToken? cancelToken,
   }) async {
     if (!release.apkUrl.toLowerCase().contains('.apk')) {
@@ -185,6 +186,7 @@ class UpdateService {
       cancelToken: cancelToken,
       options: Options(receiveTimeout: const Duration(minutes: 5)),
       onReceiveProgress: (received, total) {
+        onByteProgress?.call(received, total);
         if (total > 0) {
           onProgress((received / total).clamp(0.0, 1.0));
         }

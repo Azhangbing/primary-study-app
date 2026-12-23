@@ -617,6 +617,71 @@ class _PracticeSessionPageState extends State<PracticeSessionPage> {
               color: AppColors.textPrimary,
             ),
           ),
+          if (q.examPoint.isNotEmpty || q.solveMethod.isNotEmpty) ...[
+            const SizedBox(height: 10),
+            Container(
+              width: double.infinity,
+              padding: const EdgeInsets.all(11),
+              decoration: BoxDecoration(
+                color: Colors.white.withValues(alpha: 0.78),
+                borderRadius: BorderRadius.circular(12),
+                border: Border.all(color: AppColors.border),
+              ),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  if (q.examPoint.isNotEmpty)
+                    Text.rich(
+                      TextSpan(
+                        children: [
+                          const TextSpan(
+                            text: '考点：',
+                            style: TextStyle(
+                              fontWeight: FontWeight.w800,
+                              color: AppColors.indigo,
+                              fontSize: 12.5,
+                            ),
+                          ),
+                          TextSpan(
+                            text: q.examPoint,
+                            style: const TextStyle(
+                              fontSize: 12.5,
+                              color: AppColors.textPrimary,
+                              fontWeight: FontWeight.w600,
+                            ),
+                          ),
+                        ],
+                      ),
+                    ),
+                  if (q.examPoint.isNotEmpty && q.solveMethod.isNotEmpty)
+                    const SizedBox(height: 4),
+                  if (q.solveMethod.isNotEmpty)
+                    Text.rich(
+                      TextSpan(
+                        children: [
+                          const TextSpan(
+                            text: '解题方法：',
+                            style: TextStyle(
+                              fontWeight: FontWeight.w800,
+                              color: AppColors.sage,
+                              fontSize: 12.5,
+                            ),
+                          ),
+                          TextSpan(
+                            text: q.solveMethod,
+                            style: const TextStyle(
+                              fontSize: 12.5,
+                              color: AppColors.textPrimary,
+                              height: 1.45,
+                            ),
+                          ),
+                        ],
+                      ),
+                    ),
+                ],
+              ),
+            ),
+          ],
           if (q.verticalCalc.isNotEmpty)
             VerticalCalcBox(verticalText: q.verticalCalc),
           if (q.explanationSteps.isNotEmpty) ...[

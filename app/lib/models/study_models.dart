@@ -203,6 +203,8 @@ class QuestionItem {
       (explanation['steps'] as List? ?? const []).map((e) => '$e').toList();
   String get keyPoint => (explanation['key_point'] ?? '') as String;
   String get verticalCalc => (explanation['vertical'] ?? '') as String;
+  String get examPoint => (explanation['exam_point'] ?? '') as String;
+  String get solveMethod => (explanation['method'] ?? '') as String;
 
   bool checkAnswer(String rawInput) {
     final normalized = _norm(rawInput);

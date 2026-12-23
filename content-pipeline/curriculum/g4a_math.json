@@ -16,6 +16,7 @@
     { "id": "math_g4a_u3", "parent_id": null, "node_type": "unit", "title": "第三单元 多位数乘两位数", "subtitle": "算理理解、笔算竖式与积的变化规律", "sort_order": 3 },
     { "id": "math_g4a_u3_l1", "parent_id": "math_g4a_u3", "node_type": "lesson", "title": "口算与笔算乘法", "subtitle": "三位数乘两位数竖式与末尾有0", "sort_order": 1 },
     { "id": "math_g4a_u3_l2", "parent_id": "math_g4a_u3", "node_type": "lesson", "title": "积的变化规律与估算", "subtitle": "因数缩放对积的影响与合理估算", "sort_order": 2 },
+    { "id": "math_g4a_u3_l3", "parent_id": "math_g4a_u3", "node_type": "lesson", "title": "简便运算与凑整巧算", "subtitle": "拓展专题 · 凑整、拆数与乘法分配律入门", "sort_order": 3 },
 
     { "id": "math_g4a_u4", "parent_id": null, "node_type": "unit", "title": "第四单元 加法模型和乘法模型", "subtitle": "新版新增 · 用数量关系模型解应用题", "sort_order": 4 },
     { "id": "math_g4a_u4_l1", "parent_id": "math_g4a_u4", "node_type": "lesson", "title": "加法模型（总量与部分）", "subtitle": "合并、增加、求差与逆向思考", "sort_order": 1 },

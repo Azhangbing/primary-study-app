@@ -97,8 +97,68 @@ def attach_vertical_if_needed(item: dict) -> None:
     a, b = int(m.group(1)), int(m.group(2))
     if a < 10 or b < 10:
         return
-    # 确保只给计算类/乘积类加竖式，末尾几个0也适合展示！
     exp["vertical"] = format_vertical_mul(a, b)
+    item["explanation"] = exp
+
+
+# 各学科专题对应的权威「考点」与「解题方法」映射
+_EXAM_METHOD_MAP: dict[tuple[str, str], tuple[str, str]] = {
+    # 语文
+    ("chinese", "字音字形"): ("字音字形辨析", "读准声韵调与平翘舌，结合词语意思区分形近字偏旁。"),
+    ("chinese", "多音字与词义"): ("多音字与词语理解", "“据义定音”——先看该字在词语中的意思，再判断读音或词义。"),
+    ("chinese", "古诗文与名句"): ("古诗文背诵与主旨理解", "先准确默写或定位关键词释义，再结合创作背景体会情感与哲理。"),
+    ("chinese", "课文理解与阅读"): ("课内阅读与信息提取", "回到课文对应段落找关键句，抓住起因、经过、结果或人物描写。"),
+    ("chinese", "修辞手法"): ("常用修辞识别与赏析", "找标志词：像/犹如→比喻；人的动作神态→拟人；夸大→夸张；三句以上同结构→排比。"),
+    ("chinese", "病句与语法"): ("常见病句修改与语法判断", "先读通顺找“搭配不当/成分残缺/前后矛盾/重复啰唆”，做最小改动。"),
+    ("chinese", "说明方法与习作"): ("说明方法与写作技巧", "有数字→列数字；作对比→作比较；像……→打比方；例如→举例子。"),
+    # 数学
+    ("math", "万以上数的认识"): ("数位顺序与大数分级读写", "从右起每 4 位画分级线，先读高位再读低位，注意每级末尾 0 不读。"),
+    ("math", "近似数与比较"): ("大数比较与四舍五入", "比大小先看位数再看高位；省略尾数只看右边紧挨的那一位（≥5进1，<5舍去）。"),
+    ("math", "角的度量与分类"): ("角的特征与角度计算", "牢记 90°直角 / 180°平角 / 360°周角，拼角与补角直接用加减计算。"),
+    ("math", "三位数乘两位数"): ("多位数笔算乘法算理", "按竖式先算个位再算十位（末位对齐十位），末尾有 0 先去 0 再补齐。"),
+    ("math", "多位数简便运算"): ("运算律与凑整巧算", "先找 25×4、125×8、整百或相同因数，再选择交换、结合、拆数或分配律。"),
+    ("math", "积的变化规律"): ("积随因数缩放规律", "一个因数不变，另一个因数乘或除以几（0除外），积也随之乘或除以几。"),
+    ("math", "加法模型"): ("总量与部分数量关系", "先画线段图确定标准量：求总量用加法，求部分或相差量用减法。"),
+    ("math", "总价模型"): ("单价×数量=总价模型", "先分清已知哪两个量，再套用：总价=单价×数量、单价=总价÷数量。"),
+    ("math", "路程模型"): ("速度×时间=路程模型", "先统一速度与时间单位，再套用：路程=速度×时间、时间=路程÷速度。"),
+    ("math", "平行与四边形"): ("垂直平行与四边形特征", "抓关键词“同一平面内”“两组对边平行”“只有一组对边平行”快速判断。"),
+    ("math", "条形统计图"): ("统计图数据读取与对比", "先看图例与纵轴 1 格代表多少单位，再读出准确数值做加减比较。"),
+    ("math", "位置与方向"): ("方向角度与距离定位", "明确观测点，记住方向相对性（东↔西、南↔北，角度与距离不变）。"),
+    ("math", "鸡兔同笼"): ("假设法解经典应用题", "假设全是鸡→脚差÷(4−2)得兔数；最后用总头数减兔数并代回检验。"),
+    # 英语
+    ("english", "核心词汇与拼写"): ("PEP 四上核心词汇识记", "结合音标、自然拼读与词义场景成组记忆，注意动词/形容词词性。"),
+    ("english", "冠词 a/an"): ("不定冠词 a / an 辨析", "看单词开头的【发音音素】（而非首字母）：元音音素用 an，辅音用 a。"),
+    ("english", "一般现在时"): ("一般现在时动词形态", "先看主语：he/she/it/单数用三单；I/we/you/they/复数及 doesn't 后用原形。"),
+    ("english", "现在进行时"): ("现在进行时 be + doing", "抓住标志词 Look!/Listen!/now，先配准 am/is/are，再检查 -ing 变形。"),
+    ("english", "There be 句型"): ("There be 句型与就近原则", "看紧跟在 be 后的名词：单数/不可数用 is，复数用 are，绝不用 have。"),
+    ("english", "be动词与 is/has"): ("描述人物外貌 is 与 has", "高矮胖瘦性格等形容词前用 is；头发五官衣着等“拥有”特征用 has。"),
+    ("english", "物主代词与单复数"): ("物主代词与衣物单复数", "“有名则形，无名则名”：空格后有名词用 my/your…，无名词用 mine/yours…；is this配单数，are these配复数。"),
+    ("english", "情景交际与阅读"): ("情景问答与微阅读定位", "先抓疑问词（What/How/Whose/Which）和代词性别/单复数，阅读题回原文找证据句。"),
+}
+
+
+def enrich_explanation(item: dict) -> None:
+    exp = item.get("explanation")
+    if not isinstance(exp, dict):
+        exp = {}
+    subj = item.get("subject", "")
+    topic = item.get("topic", "综合")
+    default_exam, default_method = _EXAM_METHOD_MAP.get(
+        (subj, topic),
+        (topic, "审清题干关键词，结合本课核心知识点逐项排查核对。"),
+    )
+    if not exp.get("exam_point"):
+        tag = (item.get("source_tag") or "").strip()
+        exp["exam_point"] = f"{topic} · {tag}" if tag and tag != topic else default_exam
+    if not exp.get("method"):
+        exp["method"] = default_method
+    steps = list(exp.get("steps") or [])
+    tip = (exp.get("key_point") or "").strip()
+    if len(steps) < 2:
+        steps.append(f"解题思路：{exp['method']}")
+    if not tip:
+        exp["key_point"] = exp["method"]
+    exp["steps"] = steps
     item["explanation"] = exp
 
 
@@ -205,6 +265,7 @@ def main() -> int:
             item = {k: v for k, v in q.items() if k != "verify_expr"}
             item["topic"] = infer_topic(item)
             attach_vertical_if_needed(item)
+            enrich_explanation(item)
             questions.append(item)
 
     payload = {

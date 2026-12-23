@@ -344,6 +344,26 @@ class WrongTabState extends State<WrongTab> {
                                             fontWeight: FontWeight.w800,
                                           ),
                                         ),
+                                        if (q.examPoint.isNotEmpty) ...[
+                                          const SizedBox(height: 4),
+                                          Text(
+                                            '考点：${q.examPoint}',
+                                            style: const TextStyle(
+                                              fontSize: 12,
+                                              fontWeight: FontWeight.w700,
+                                              color: AppColors.indigo,
+                                            ),
+                                          ),
+                                        ],
+                                        if (q.solveMethod.isNotEmpty)
+                                          Text(
+                                            '方法：${q.solveMethod}',
+                                            style: const TextStyle(
+                                              fontSize: 12,
+                                              color: AppColors.sage,
+                                              height: 1.4,
+                                            ),
+                                          ),
                                         if (q.verticalCalc.isNotEmpty)
                                           VerticalCalcBox(
                                             verticalText: q.verticalCalc,

@@ -18,7 +18,7 @@ class LocalDb {
     final path = p.join(dir, 'primary_study.db');
     _db = await openDatabase(
       path,
-      version: 5,
+      version: 6,
       onCreate: (database, version) async {
         await _createTables(database);
       },

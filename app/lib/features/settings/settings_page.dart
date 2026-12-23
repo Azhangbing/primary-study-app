@@ -82,7 +82,7 @@ class _SettingsPageState extends State<SettingsPage> {
           ListTile(
             leading: const Icon(Icons.system_update_rounded),
             title: const Text('检查新版本'),
-            subtitle: const Text('通过 Supabase 云端检测并下载安装包'),
+            subtitle: const Text('检查并下载最新版本安装包'),
             trailing: _checkingUpdate
                 ? const SizedBox(
                     width: 18,
@@ -99,7 +99,7 @@ class _SettingsPageState extends State<SettingsPage> {
             subtitle: Text(
               AppConfig.hasSupabase
                   ? '仅拉取公开教学内容；练习历史和错题 100% 仅存本机'
-                  : '离线模式（未配置 SUPABASE_URL）',
+                  : '当前为纯离线模式',
             ),
             trailing: _syncing
                 ? const SizedBox(

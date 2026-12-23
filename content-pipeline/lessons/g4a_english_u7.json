@@ -9,12 +9,38 @@
     "title": "Revision · 四年级上册核心句型总复习",
     "summary": "串起 U1–U6 六大主题：职业家务、朋友特征、社区场所、社区助人、天气与四季衣着。",
     "difficulty": 2,
-    "tags": ["综合复习", "PEP2026新版"],
+    "tags": [
+      "综合复习",
+      "PEP2026新版"
+    ],
     "blocks": [
       {
         "type": "concept",
         "title": "高频核心问答清单",
         "text": "1. What's your father's job? → He's a doctor.\n2. How can we help our family? → We can sweep the floor.\n3. What does she look like? → She has long hair and big eyes.\n4. What's the weather like? → It's sunny and warm.\n5. Whose socks are these? → They're mine."
+      },
+      {
+        "type": "tip",
+        "text": "总复习框架：① 职业问答（What's ... job?）② 描述朋友（is + 形容词 / has + 部位）③ 社区与 There be ④ 现在进行时（Look! + be doing）⑤ 天气穿着 ⑥ 归属（Whose + 单复数 + 名词性物主代词）。"
+      },
+      {
+        "type": "pitfall",
+        "text": "考前必查 3 大高频扣分点：① a/an 看音素 ② 三单和 doesn't 后动词形态 ③ 复数衣物必须配 are these / They're。"
+      },
+      {
+        "type": "example",
+        "stem": "微阅读解题三步法。",
+        "steps": [
+          "第一步先看问题圈出疑问词（What/Who/Where/How）。",
+          "第二步回原文找同义词定位证据句。",
+          "第三步核对单复数、代词与时态再选答案。"
+        ],
+        "answer": "读题→定位→核对。"
+      },
+      {
+        "type": "concept",
+        "title": "学霸考点清单",
+        "text": "• 熟练掌握全部 6 单元核心句型与 52 个高频词；\n• 做情景问答时先抓疑问词再判断性别/单复数。"
       }
     ]
   }

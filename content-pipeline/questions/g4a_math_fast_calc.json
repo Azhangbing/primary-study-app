@@ -1,0 +1,5414 @@
+[
+  {
+    "id": "q_math_g4a_fc_0001",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "single_choice",
+    "difficulty": 1,
+    "source_tag": "加法凑整",
+    "stem": "算式 31 + 228 + 69 巧算的结果是（  ）。",
+    "media": {},
+    "options": [
+      {
+        "key": "A",
+        "text": "318"
+      },
+      {
+        "key": "B",
+        "text": "348"
+      },
+      {
+        "key": "C",
+        "text": "327"
+      },
+      {
+        "key": "D",
+        "text": "328"
+      }
+    ],
+    "answer": "D",
+    "explanation": {
+      "exam_point": "加法交换律与结合律（凑整百）",
+      "method": "先找末位/末两位相加得整百的两个数，交换位置先算。",
+      "steps": [
+        "观察发现 31 和 69 凑成整百数：31 + 69 = 100。",
+        "运用加法交换律和结合律：(31 + 69) + 228 = 100 + 228。",
+        "口算得出最终结果：328。"
+      ],
+      "key_point": "加数交换位置、改变括号，和不变。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "31 + 228 + 69 == 328"
+  },
+  {
+    "id": "q_math_g4a_fc_0002",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 1,
+    "source_tag": "加法凑整",
+    "stem": "用简便方法计算：55 + 475 + 45 = ________",
+    "media": {},
+    "options": [],
+    "answer": "575",
+    "explanation": {
+      "exam_point": "加法交换律与结合律（凑整百）",
+      "method": "先找相加得整百的两个“好朋友数”先结合。",
+      "steps": [
+        "观察发现 55 和 45 凑成整百数：55 + 45 = 100。",
+        "运用加法交换律和结合律：(55 + 45) + 475 = 100 + 475。",
+        "口算得出最终结果：575。"
+      ],
+      "key_point": "养成先看数字特点再动笔的习惯。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "55 + 475 + 45 == 575",
+    "answer_aliases": [
+      "575"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0003",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 1,
+    "source_tag": "加法凑整",
+    "stem": "用简便方法计算：40 + 383 + 60 = ________",
+    "media": {},
+    "options": [],
+    "answer": "483",
+    "explanation": {
+      "exam_point": "加法交换律与结合律（凑整百）",
+      "method": "先找相加得整百的两个“好朋友数”先结合。",
+      "steps": [
+        "观察发现 40 和 60 凑成整百数：40 + 60 = 100。",
+        "运用加法交换律和结合律：(40 + 60) + 383 = 100 + 383。",
+        "口算得出最终结果：483。"
+      ],
+      "key_point": "养成先看数字特点再动笔的习惯。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "40 + 383 + 60 == 483",
+    "answer_aliases": [
+      "483"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0004",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "single_choice",
+    "difficulty": 1,
+    "source_tag": "加法凑整",
+    "stem": "算式 175 + 652 + 225 巧算的结果是（  ）。",
+    "media": {},
+    "options": [
+      {
+        "key": "A",
+        "text": "1152"
+      },
+      {
+        "key": "B",
+        "text": "1062"
+      },
+      {
+        "key": "C",
+        "text": "1053"
+      },
+      {
+        "key": "D",
+        "text": "1052"
+      }
+    ],
+    "answer": "D",
+    "explanation": {
+      "exam_point": "加法交换律与结合律（凑整百）",
+      "method": "先找末位/末两位相加得整百的两个数，交换位置先算。",
+      "steps": [
+        "观察发现 175 和 225 凑成整百数：175 + 225 = 400。",
+        "运用加法交换律和结合律：(175 + 225) + 652 = 400 + 652。",
+        "口算得出最终结果：1052。"
+      ],
+      "key_point": "加数交换位置、改变括号，和不变。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "175 + 652 + 225 == 1052"
+  },
+  {
+    "id": "q_math_g4a_fc_0005",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 1,
+    "source_tag": "加法凑整",
+    "stem": "用简便方法计算：169 + 386 + 231 = ________",
+    "media": {},
+    "options": [],
+    "answer": "786",
+    "explanation": {
+      "exam_point": "加法交换律与结合律（凑整百）",
+      "method": "先找相加得整百的两个“好朋友数”先结合。",
+      "steps": [
+        "观察发现 169 和 231 凑成整百数：169 + 231 = 400。",
+        "运用加法交换律和结合律：(169 + 231) + 386 = 400 + 386。",
+        "口算得出最终结果：786。"
+      ],
+      "key_point": "养成先看数字特点再动笔的习惯。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "169 + 386 + 231 == 786",
+    "answer_aliases": [
+      "786"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0006",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 1,
+    "source_tag": "加法凑整",
+    "stem": "用简便方法计算：25 + 146 + 75 = ________",
+    "media": {},
+    "options": [],
+    "answer": "246",
+    "explanation": {
+      "exam_point": "加法交换律与结合律（凑整百）",
+      "method": "先找相加得整百的两个“好朋友数”先结合。",
+      "steps": [
+        "观察发现 25 和 75 凑成整百数：25 + 75 = 100。",
+        "运用加法交换律和结合律：(25 + 75) + 146 = 100 + 146。",
+        "口算得出最终结果：246。"
+      ],
+      "key_point": "养成先看数字特点再动笔的习惯。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "25 + 146 + 75 == 246",
+    "answer_aliases": [
+      "246"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0007",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "single_choice",
+    "difficulty": 1,
+    "source_tag": "加法凑整",
+    "stem": "算式 62 + 663 + 238 巧算的结果是（  ）。",
+    "media": {},
+    "options": [
+      {
+        "key": "A",
+        "text": "943"
+      },
+      {
+        "key": "B",
+        "text": "964"
+      },
+      {
+        "key": "C",
+        "text": "963"
+      },
+      {
+        "key": "D",
+        "text": "863"
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "exam_point": "加法交换律与结合律（凑整百）",
+      "method": "先找末位/末两位相加得整百的两个数，交换位置先算。",
+      "steps": [
+        "观察发现 62 和 238 凑成整百数：62 + 238 = 300。",
+        "运用加法交换律和结合律：(62 + 238) + 663 = 300 + 663。",
+        "口算得出最终结果：963。"
+      ],
+      "key_point": "加数交换位置、改变括号，和不变。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "62 + 663 + 238 == 963"
+  },
+  {
+    "id": "q_math_g4a_fc_0008",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 1,
+    "source_tag": "加法凑整",
+    "stem": "用简便方法计算：90 + 382 + 110 = ________",
+    "media": {},
+    "options": [],
+    "answer": "582",
+    "explanation": {
+      "exam_point": "加法交换律与结合律（凑整百）",
+      "method": "先找相加得整百的两个“好朋友数”先结合。",
+      "steps": [
+        "观察发现 90 和 110 凑成整百数：90 + 110 = 200。",
+        "运用加法交换律和结合律：(90 + 110) + 382 = 200 + 382。",
+        "口算得出最终结果：582。"
+      ],
+      "key_point": "养成先看数字特点再动笔的习惯。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "90 + 382 + 110 == 582",
+    "answer_aliases": [
+      "582"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0009",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 1,
+    "source_tag": "加法凑整",
+    "stem": "用简便方法计算：347 + 294 + 53 = ________",
+    "media": {},
+    "options": [],
+    "answer": "694",
+    "explanation": {
+      "exam_point": "加法交换律与结合律（凑整百）",
+      "method": "先找相加得整百的两个“好朋友数”先结合。",
+      "steps": [
+        "观察发现 347 和 53 凑成整百数：347 + 53 = 400。",
+        "运用加法交换律和结合律：(347 + 53) + 294 = 400 + 294。",
+        "口算得出最终结果：694。"
+      ],
+      "key_point": "养成先看数字特点再动笔的习惯。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "347 + 294 + 53 == 694",
+    "answer_aliases": [
+      "694"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0010",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "single_choice",
+    "difficulty": 1,
+    "source_tag": "加法凑整",
+    "stem": "算式 184 + 135 + 216 巧算的结果是（  ）。",
+    "media": {},
+    "options": [
+      {
+        "key": "A",
+        "text": "534"
+      },
+      {
+        "key": "B",
+        "text": "545"
+      },
+      {
+        "key": "C",
+        "text": "535"
+      },
+      {
+        "key": "D",
+        "text": "435"
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "exam_point": "加法交换律与结合律（凑整百）",
+      "method": "先找末位/末两位相加得整百的两个数，交换位置先算。",
+      "steps": [
+        "观察发现 184 和 216 凑成整百数：184 + 216 = 400。",
+        "运用加法交换律和结合律：(184 + 216) + 135 = 400 + 135。",
+        "口算得出最终结果：535。"
+      ],
+      "key_point": "加数交换位置、改变括号，和不变。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "184 + 135 + 216 == 535"
+  },
+  {
+    "id": "q_math_g4a_fc_0011",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 1,
+    "source_tag": "加法凑整",
+    "stem": "用简便方法计算：60 + 647 + 140 = ________",
+    "media": {},
+    "options": [],
+    "answer": "847",
+    "explanation": {
+      "exam_point": "加法交换律与结合律（凑整百）",
+      "method": "先找相加得整百的两个“好朋友数”先结合。",
+      "steps": [
+        "观察发现 60 和 140 凑成整百数：60 + 140 = 200。",
+        "运用加法交换律和结合律：(60 + 140) + 647 = 200 + 647。",
+        "口算得出最终结果：847。"
+      ],
+      "key_point": "养成先看数字特点再动笔的习惯。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "60 + 647 + 140 == 847",
+    "answer_aliases": [
+      "847"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0012",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 1,
+    "source_tag": "加法凑整",
+    "stem": "用简便方法计算：184 + 531 + 116 = ________",
+    "media": {},
+    "options": [],
+    "answer": "831",
+    "explanation": {
+      "exam_point": "加法交换律与结合律（凑整百）",
+      "method": "先找相加得整百的两个“好朋友数”先结合。",
+      "steps": [
+        "观察发现 184 和 116 凑成整百数：184 + 116 = 300。",
+        "运用加法交换律和结合律：(184 + 116) + 531 = 300 + 531。",
+        "口算得出最终结果：831。"
+      ],
+      "key_point": "养成先看数字特点再动笔的习惯。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "184 + 531 + 116 == 831",
+    "answer_aliases": [
+      "831"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0013",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "single_choice",
+    "difficulty": 1,
+    "source_tag": "加法凑整",
+    "stem": "算式 74 + 655 + 26 巧算的结果是（  ）。",
+    "media": {},
+    "options": [
+      {
+        "key": "A",
+        "text": "756"
+      },
+      {
+        "key": "B",
+        "text": "655"
+      },
+      {
+        "key": "C",
+        "text": "754"
+      },
+      {
+        "key": "D",
+        "text": "755"
+      }
+    ],
+    "answer": "D",
+    "explanation": {
+      "exam_point": "加法交换律与结合律（凑整百）",
+      "method": "先找末位/末两位相加得整百的两个数，交换位置先算。",
+      "steps": [
+        "观察发现 74 和 26 凑成整百数：74 + 26 = 100。",
+        "运用加法交换律和结合律：(74 + 26) + 655 = 100 + 655。",
+        "口算得出最终结果：755。"
+      ],
+      "key_point": "加数交换位置、改变括号，和不变。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "74 + 655 + 26 == 755"
+  },
+  {
+    "id": "q_math_g4a_fc_0014",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 1,
+    "source_tag": "加法凑整",
+    "stem": "用简便方法计算：51 + 435 + 49 = ________",
+    "media": {},
+    "options": [],
+    "answer": "535",
+    "explanation": {
+      "exam_point": "加法交换律与结合律（凑整百）",
+      "method": "先找相加得整百的两个“好朋友数”先结合。",
+      "steps": [
+        "观察发现 51 和 49 凑成整百数：51 + 49 = 100。",
+        "运用加法交换律和结合律：(51 + 49) + 435 = 100 + 435。",
+        "口算得出最终结果：535。"
+      ],
+      "key_point": "养成先看数字特点再动笔的习惯。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "51 + 435 + 49 == 535",
+    "answer_aliases": [
+      "535"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0015",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 1,
+    "source_tag": "加法凑整",
+    "stem": "用简便方法计算：156 + 298 + 44 = ________",
+    "media": {},
+    "options": [],
+    "answer": "498",
+    "explanation": {
+      "exam_point": "加法交换律与结合律（凑整百）",
+      "method": "先找相加得整百的两个“好朋友数”先结合。",
+      "steps": [
+        "观察发现 156 和 44 凑成整百数：156 + 44 = 200。",
+        "运用加法交换律和结合律：(156 + 44) + 298 = 200 + 298。",
+        "口算得出最终结果：498。"
+      ],
+      "key_point": "养成先看数字特点再动笔的习惯。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "156 + 298 + 44 == 498",
+    "answer_aliases": [
+      "498"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0016",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "single_choice",
+    "difficulty": 1,
+    "source_tag": "加法凑整",
+    "stem": "算式 22 + 184 + 78 巧算的结果是（  ）。",
+    "media": {},
+    "options": [
+      {
+        "key": "A",
+        "text": "274"
+      },
+      {
+        "key": "B",
+        "text": "284"
+      },
+      {
+        "key": "C",
+        "text": "384"
+      },
+      {
+        "key": "D",
+        "text": "304"
+      }
+    ],
+    "answer": "B",
+    "explanation": {
+      "exam_point": "加法交换律与结合律（凑整百）",
+      "method": "先找末位/末两位相加得整百的两个数，交换位置先算。",
+      "steps": [
+        "观察发现 22 和 78 凑成整百数：22 + 78 = 100。",
+        "运用加法交换律和结合律：(22 + 78) + 184 = 100 + 184。",
+        "口算得出最终结果：284。"
+      ],
+      "key_point": "加数交换位置、改变括号，和不变。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "22 + 184 + 78 == 284"
+  },
+  {
+    "id": "q_math_g4a_fc_0017",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 1,
+    "source_tag": "加法凑整",
+    "stem": "用简便方法计算：123 + 172 + 177 = ________",
+    "media": {},
+    "options": [],
+    "answer": "472",
+    "explanation": {
+      "exam_point": "加法交换律与结合律（凑整百）",
+      "method": "先找相加得整百的两个“好朋友数”先结合。",
+      "steps": [
+        "观察发现 123 和 177 凑成整百数：123 + 177 = 300。",
+        "运用加法交换律和结合律：(123 + 177) + 172 = 300 + 172。",
+        "口算得出最终结果：472。"
+      ],
+      "key_point": "养成先看数字特点再动笔的习惯。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "123 + 172 + 177 == 472",
+    "answer_aliases": [
+      "472"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0018",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 1,
+    "source_tag": "加法凑整",
+    "stem": "用简便方法计算：211 + 477 + 189 = ________",
+    "media": {},
+    "options": [],
+    "answer": "877",
+    "explanation": {
+      "exam_point": "加法交换律与结合律（凑整百）",
+      "method": "先找相加得整百的两个“好朋友数”先结合。",
+      "steps": [
+        "观察发现 211 和 189 凑成整百数：211 + 189 = 400。",
+        "运用加法交换律和结合律：(211 + 189) + 477 = 400 + 477。",
+        "口算得出最终结果：877。"
+      ],
+      "key_point": "养成先看数字特点再动笔的习惯。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "211 + 477 + 189 == 877",
+    "answer_aliases": [
+      "877"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0019",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "single_choice",
+    "difficulty": 1,
+    "source_tag": "加法凑整",
+    "stem": "算式 70 + 130 + 30 巧算的结果是（  ）。",
+    "media": {},
+    "options": [
+      {
+        "key": "A",
+        "text": "230"
+      },
+      {
+        "key": "B",
+        "text": "229"
+      },
+      {
+        "key": "C",
+        "text": "130"
+      },
+      {
+        "key": "D",
+        "text": "220"
+      }
+    ],
+    "answer": "A",
+    "explanation": {
+      "exam_point": "加法交换律与结合律（凑整百）",
+      "method": "先找末位/末两位相加得整百的两个数，交换位置先算。",
+      "steps": [
+        "观察发现 70 和 30 凑成整百数：70 + 30 = 100。",
+        "运用加法交换律和结合律：(70 + 30) + 130 = 100 + 130。",
+        "口算得出最终结果：230。"
+      ],
+      "key_point": "加数交换位置、改变括号，和不变。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "70 + 130 + 30 == 230"
+  },
+  {
+    "id": "q_math_g4a_fc_0020",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 1,
+    "source_tag": "加法凑整",
+    "stem": "用简便方法计算：188 + 597 + 112 = ________",
+    "media": {},
+    "options": [],
+    "answer": "897",
+    "explanation": {
+      "exam_point": "加法交换律与结合律（凑整百）",
+      "method": "先找相加得整百的两个“好朋友数”先结合。",
+      "steps": [
+        "观察发现 188 和 112 凑成整百数：188 + 112 = 300。",
+        "运用加法交换律和结合律：(188 + 112) + 597 = 300 + 597。",
+        "口算得出最终结果：897。"
+      ],
+      "key_point": "养成先看数字特点再动笔的习惯。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "188 + 597 + 112 == 897",
+    "answer_aliases": [
+      "897"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0021",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 1,
+    "source_tag": "加法凑整",
+    "stem": "用简便方法计算：94 + 313 + 306 = ________",
+    "media": {},
+    "options": [],
+    "answer": "713",
+    "explanation": {
+      "exam_point": "加法交换律与结合律（凑整百）",
+      "method": "先找相加得整百的两个“好朋友数”先结合。",
+      "steps": [
+        "观察发现 94 和 306 凑成整百数：94 + 306 = 400。",
+        "运用加法交换律和结合律：(94 + 306) + 313 = 400 + 313。",
+        "口算得出最终结果：713。"
+      ],
+      "key_point": "养成先看数字特点再动笔的习惯。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "94 + 313 + 306 == 713",
+    "answer_aliases": [
+      "713"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0022",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "single_choice",
+    "difficulty": 1,
+    "source_tag": "加法凑整",
+    "stem": "算式 99 + 390 + 201 巧算的结果是（  ）。",
+    "media": {},
+    "options": [
+      {
+        "key": "A",
+        "text": "690"
+      },
+      {
+        "key": "B",
+        "text": "590"
+      },
+      {
+        "key": "C",
+        "text": "689"
+      },
+      {
+        "key": "D",
+        "text": "670"
+      }
+    ],
+    "answer": "A",
+    "explanation": {
+      "exam_point": "加法交换律与结合律（凑整百）",
+      "method": "先找末位/末两位相加得整百的两个数，交换位置先算。",
+      "steps": [
+        "观察发现 99 和 201 凑成整百数：99 + 201 = 300。",
+        "运用加法交换律和结合律：(99 + 201) + 390 = 300 + 390。",
+        "口算得出最终结果：690。"
+      ],
+      "key_point": "加数交换位置、改变括号，和不变。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "99 + 390 + 201 == 690"
+  },
+  {
+    "id": "q_math_g4a_fc_0023",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 1,
+    "source_tag": "加法凑整",
+    "stem": "用简便方法计算：53 + 352 + 47 = ________",
+    "media": {},
+    "options": [],
+    "answer": "452",
+    "explanation": {
+      "exam_point": "加法交换律与结合律（凑整百）",
+      "method": "先找相加得整百的两个“好朋友数”先结合。",
+      "steps": [
+        "观察发现 53 和 47 凑成整百数：53 + 47 = 100。",
+        "运用加法交换律和结合律：(53 + 47) + 352 = 100 + 352。",
+        "口算得出最终结果：452。"
+      ],
+      "key_point": "养成先看数字特点再动笔的习惯。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "53 + 352 + 47 == 452",
+    "answer_aliases": [
+      "452"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0024",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 1,
+    "source_tag": "加法凑整",
+    "stem": "用简便方法计算：159 + 525 + 41 = ________",
+    "media": {},
+    "options": [],
+    "answer": "725",
+    "explanation": {
+      "exam_point": "加法交换律与结合律（凑整百）",
+      "method": "先找相加得整百的两个“好朋友数”先结合。",
+      "steps": [
+        "观察发现 159 和 41 凑成整百数：159 + 41 = 200。",
+        "运用加法交换律和结合律：(159 + 41) + 525 = 200 + 525。",
+        "口算得出最终结果：725。"
+      ],
+      "key_point": "养成先看数字特点再动笔的习惯。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "159 + 525 + 41 == 725",
+    "answer_aliases": [
+      "725"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0025",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "single_choice",
+    "difficulty": 1,
+    "source_tag": "加法凑整",
+    "stem": "算式 120 + 251 + 180 巧算的结果是（  ）。",
+    "media": {},
+    "options": [
+      {
+        "key": "A",
+        "text": "651"
+      },
+      {
+        "key": "B",
+        "text": "531"
+      },
+      {
+        "key": "C",
+        "text": "551"
+      },
+      {
+        "key": "D",
+        "text": "552"
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "exam_point": "加法交换律与结合律（凑整百）",
+      "method": "先找末位/末两位相加得整百的两个数，交换位置先算。",
+      "steps": [
+        "观察发现 120 和 180 凑成整百数：120 + 180 = 300。",
+        "运用加法交换律和结合律：(120 + 180) + 251 = 300 + 251。",
+        "口算得出最终结果：551。"
+      ],
+      "key_point": "加数交换位置、改变括号，和不变。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "120 + 251 + 180 == 551"
+  },
+  {
+    "id": "q_math_g4a_fc_0026",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "连减性质",
+    "stem": "用简便方法计算：564 − 32 − 168 = ________",
+    "media": {},
+    "options": [],
+    "answer": "364",
+    "explanation": {
+      "exam_point": "减法的性质（连减凑整）",
+      "method": "两个减数之和是整百数时，先加起来再一次减去。",
+      "steps": [
+        "观察两个减数：32 + 168 = 200（凑成整百数）。",
+        "运用减法性质：a − b − c = a − (b + c)，改写为 564 − (32 + 168)。",
+        "计算：564 − 200 = 364。"
+      ],
+      "key_point": "切记：添括号时两个减号中间必须变成“+”号！"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "564 - 32 - 168 == 364",
+    "answer_aliases": [
+      "364"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0027",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "连减性质",
+    "stem": "用简便方法计算：583 − 51 − 49 = ________",
+    "media": {},
+    "options": [],
+    "answer": "483",
+    "explanation": {
+      "exam_point": "减法的性质（连减凑整）",
+      "method": "两个减数之和是整百数时，先加起来再一次减去。",
+      "steps": [
+        "观察两个减数：51 + 49 = 100（凑成整百数）。",
+        "运用减法性质：a − b − c = a − (b + c)，改写为 583 − (51 + 49)。",
+        "计算：583 − 100 = 483。"
+      ],
+      "key_point": "切记：添括号时两个减号中间必须变成“+”号！"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "583 - 51 - 49 == 483",
+    "answer_aliases": [
+      "483"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0028",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "连减性质",
+    "stem": "用简便方法计算：342 − 72 − 28 = ________",
+    "media": {},
+    "options": [],
+    "answer": "242",
+    "explanation": {
+      "exam_point": "减法的性质（连减凑整）",
+      "method": "两个减数之和是整百数时，先加起来再一次减去。",
+      "steps": [
+        "观察两个减数：72 + 28 = 100（凑成整百数）。",
+        "运用减法性质：a − b − c = a − (b + c)，改写为 342 − (72 + 28)。",
+        "计算：342 − 100 = 242。"
+      ],
+      "key_point": "切记：添括号时两个减号中间必须变成“+”号！"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "342 - 72 - 28 == 242",
+    "answer_aliases": [
+      "242"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0029",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "连减性质",
+    "stem": "用简便方法计算：514 − 41 − 159 = ________",
+    "media": {},
+    "options": [],
+    "answer": "314",
+    "explanation": {
+      "exam_point": "减法的性质（连减凑整）",
+      "method": "两个减数之和是整百数时，先加起来再一次减去。",
+      "steps": [
+        "观察两个减数：41 + 159 = 200（凑成整百数）。",
+        "运用减法性质：a − b − c = a − (b + c)，改写为 514 − (41 + 159)。",
+        "计算：514 − 200 = 314。"
+      ],
+      "key_point": "切记：添括号时两个减号中间必须变成“+”号！"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "514 - 41 - 159 == 314",
+    "answer_aliases": [
+      "314"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0030",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "连减性质",
+    "stem": "用简便方法计算：704 − 108 − 92 = ________",
+    "media": {},
+    "options": [],
+    "answer": "504",
+    "explanation": {
+      "exam_point": "减法的性质（连减凑整）",
+      "method": "两个减数之和是整百数时，先加起来再一次减去。",
+      "steps": [
+        "观察两个减数：108 + 92 = 200（凑成整百数）。",
+        "运用减法性质：a − b − c = a − (b + c)，改写为 704 − (108 + 92)。",
+        "计算：704 − 200 = 504。"
+      ],
+      "key_point": "切记：添括号时两个减号中间必须变成“+”号！"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "704 - 108 - 92 == 504",
+    "answer_aliases": [
+      "504"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0031",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "连减性质",
+    "stem": "用简便方法计算：660 − 62 − 38 = ________",
+    "media": {},
+    "options": [],
+    "answer": "560",
+    "explanation": {
+      "exam_point": "减法的性质（连减凑整）",
+      "method": "两个减数之和是整百数时，先加起来再一次减去。",
+      "steps": [
+        "观察两个减数：62 + 38 = 100（凑成整百数）。",
+        "运用减法性质：a − b − c = a − (b + c)，改写为 660 − (62 + 38)。",
+        "计算：660 − 100 = 560。"
+      ],
+      "key_point": "切记：添括号时两个减号中间必须变成“+”号！"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "660 - 62 - 38 == 560",
+    "answer_aliases": [
+      "560"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0032",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "连减性质",
+    "stem": "用简便方法计算：315 − 61 − 39 = ________",
+    "media": {},
+    "options": [],
+    "answer": "215",
+    "explanation": {
+      "exam_point": "减法的性质（连减凑整）",
+      "method": "两个减数之和是整百数时，先加起来再一次减去。",
+      "steps": [
+        "观察两个减数：61 + 39 = 100（凑成整百数）。",
+        "运用减法性质：a − b − c = a − (b + c)，改写为 315 − (61 + 39)。",
+        "计算：315 − 100 = 215。"
+      ],
+      "key_point": "切记：添括号时两个减号中间必须变成“+”号！"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "315 - 61 - 39 == 215",
+    "answer_aliases": [
+      "215"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0033",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "连减性质",
+    "stem": "用简便方法计算：656 − 39 − 161 = ________",
+    "media": {},
+    "options": [],
+    "answer": "456",
+    "explanation": {
+      "exam_point": "减法的性质（连减凑整）",
+      "method": "两个减数之和是整百数时，先加起来再一次减去。",
+      "steps": [
+        "观察两个减数：39 + 161 = 200（凑成整百数）。",
+        "运用减法性质：a − b − c = a − (b + c)，改写为 656 − (39 + 161)。",
+        "计算：656 − 200 = 456。"
+      ],
+      "key_point": "切记：添括号时两个减号中间必须变成“+”号！"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "656 - 39 - 161 == 456",
+    "answer_aliases": [
+      "456"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0034",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "连减性质",
+    "stem": "用简便方法计算：430 − 27 − 173 = ________",
+    "media": {},
+    "options": [],
+    "answer": "230",
+    "explanation": {
+      "exam_point": "减法的性质（连减凑整）",
+      "method": "两个减数之和是整百数时，先加起来再一次减去。",
+      "steps": [
+        "观察两个减数：27 + 173 = 200（凑成整百数）。",
+        "运用减法性质：a − b − c = a − (b + c)，改写为 430 − (27 + 173)。",
+        "计算：430 − 200 = 230。"
+      ],
+      "key_point": "切记：添括号时两个减号中间必须变成“+”号！"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "430 - 27 - 173 == 230",
+    "answer_aliases": [
+      "230"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0035",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "连减性质",
+    "stem": "用简便方法计算：506 − 23 − 77 = ________",
+    "media": {},
+    "options": [],
+    "answer": "406",
+    "explanation": {
+      "exam_point": "减法的性质（连减凑整）",
+      "method": "两个减数之和是整百数时，先加起来再一次减去。",
+      "steps": [
+        "观察两个减数：23 + 77 = 100（凑成整百数）。",
+        "运用减法性质：a − b − c = a − (b + c)，改写为 506 − (23 + 77)。",
+        "计算：506 − 100 = 406。"
+      ],
+      "key_point": "切记：添括号时两个减号中间必须变成“+”号！"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "506 - 23 - 77 == 406",
+    "answer_aliases": [
+      "406"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0036",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "连减性质",
+    "stem": "用简便方法计算：438 − 79 − 121 = ________",
+    "media": {},
+    "options": [],
+    "answer": "238",
+    "explanation": {
+      "exam_point": "减法的性质（连减凑整）",
+      "method": "两个减数之和是整百数时，先加起来再一次减去。",
+      "steps": [
+        "观察两个减数：79 + 121 = 200（凑成整百数）。",
+        "运用减法性质：a − b − c = a − (b + c)，改写为 438 − (79 + 121)。",
+        "计算：438 − 200 = 238。"
+      ],
+      "key_point": "切记：添括号时两个减号中间必须变成“+”号！"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "438 - 79 - 121 == 238",
+    "answer_aliases": [
+      "238"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0037",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "连减性质",
+    "stem": "用简便方法计算：379 − 46 − 154 = ________",
+    "media": {},
+    "options": [],
+    "answer": "179",
+    "explanation": {
+      "exam_point": "减法的性质（连减凑整）",
+      "method": "两个减数之和是整百数时，先加起来再一次减去。",
+      "steps": [
+        "观察两个减数：46 + 154 = 200（凑成整百数）。",
+        "运用减法性质：a − b − c = a − (b + c)，改写为 379 − (46 + 154)。",
+        "计算：379 − 200 = 179。"
+      ],
+      "key_point": "切记：添括号时两个减号中间必须变成“+”号！"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "379 - 46 - 154 == 179",
+    "answer_aliases": [
+      "179"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0038",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "连减性质",
+    "stem": "用简便方法计算：627 − 46 − 154 = ________",
+    "media": {},
+    "options": [],
+    "answer": "427",
+    "explanation": {
+      "exam_point": "减法的性质（连减凑整）",
+      "method": "两个减数之和是整百数时，先加起来再一次减去。",
+      "steps": [
+        "观察两个减数：46 + 154 = 200（凑成整百数）。",
+        "运用减法性质：a − b − c = a − (b + c)，改写为 627 − (46 + 154)。",
+        "计算：627 − 200 = 427。"
+      ],
+      "key_point": "切记：添括号时两个减号中间必须变成“+”号！"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "627 - 46 - 154 == 427",
+    "answer_aliases": [
+      "427"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0039",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "连减性质",
+    "stem": "用简便方法计算：867 − 263 − 37 = ________",
+    "media": {},
+    "options": [],
+    "answer": "567",
+    "explanation": {
+      "exam_point": "减法的性质（连减凑整）",
+      "method": "两个减数之和是整百数时，先加起来再一次减去。",
+      "steps": [
+        "观察两个减数：263 + 37 = 300（凑成整百数）。",
+        "运用减法性质：a − b − c = a − (b + c)，改写为 867 − (263 + 37)。",
+        "计算：867 − 300 = 567。"
+      ],
+      "key_point": "切记：添括号时两个减号中间必须变成“+”号！"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "867 - 263 - 37 == 567",
+    "answer_aliases": [
+      "567"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0040",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "连减性质",
+    "stem": "用简便方法计算：464 − 66 − 34 = ________",
+    "media": {},
+    "options": [],
+    "answer": "364",
+    "explanation": {
+      "exam_point": "减法的性质（连减凑整）",
+      "method": "两个减数之和是整百数时，先加起来再一次减去。",
+      "steps": [
+        "观察两个减数：66 + 34 = 100（凑成整百数）。",
+        "运用减法性质：a − b − c = a − (b + c)，改写为 464 − (66 + 34)。",
+        "计算：464 − 100 = 364。"
+      ],
+      "key_point": "切记：添括号时两个减号中间必须变成“+”号！"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "464 - 66 - 34 == 364",
+    "answer_aliases": [
+      "364"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0041",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "连减性质",
+    "stem": "用简便方法计算：593 − 157 − 43 = ________",
+    "media": {},
+    "options": [],
+    "answer": "393",
+    "explanation": {
+      "exam_point": "减法的性质（连减凑整）",
+      "method": "两个减数之和是整百数时，先加起来再一次减去。",
+      "steps": [
+        "观察两个减数：157 + 43 = 200（凑成整百数）。",
+        "运用减法性质：a − b − c = a − (b + c)，改写为 593 − (157 + 43)。",
+        "计算：593 − 200 = 393。"
+      ],
+      "key_point": "切记：添括号时两个减号中间必须变成“+”号！"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "593 - 157 - 43 == 393",
+    "answer_aliases": [
+      "393"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0042",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "连减性质",
+    "stem": "用简便方法计算：482 − 33 − 67 = ________",
+    "media": {},
+    "options": [],
+    "answer": "382",
+    "explanation": {
+      "exam_point": "减法的性质（连减凑整）",
+      "method": "两个减数之和是整百数时，先加起来再一次减去。",
+      "steps": [
+        "观察两个减数：33 + 67 = 100（凑成整百数）。",
+        "运用减法性质：a − b − c = a − (b + c)，改写为 482 − (33 + 67)。",
+        "计算：482 − 100 = 382。"
+      ],
+      "key_point": "切记：添括号时两个减号中间必须变成“+”号！"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "482 - 33 - 67 == 382",
+    "answer_aliases": [
+      "382"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0043",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "连减性质",
+    "stem": "用简便方法计算：405 − 58 − 42 = ________",
+    "media": {},
+    "options": [],
+    "answer": "305",
+    "explanation": {
+      "exam_point": "减法的性质（连减凑整）",
+      "method": "两个减数之和是整百数时，先加起来再一次减去。",
+      "steps": [
+        "观察两个减数：58 + 42 = 100（凑成整百数）。",
+        "运用减法性质：a − b − c = a − (b + c)，改写为 405 − (58 + 42)。",
+        "计算：405 − 100 = 305。"
+      ],
+      "key_point": "切记：添括号时两个减号中间必须变成“+”号！"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "405 - 58 - 42 == 305",
+    "answer_aliases": [
+      "305"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0044",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "连减性质",
+    "stem": "用简便方法计算：474 − 46 − 54 = ________",
+    "media": {},
+    "options": [],
+    "answer": "374",
+    "explanation": {
+      "exam_point": "减法的性质（连减凑整）",
+      "method": "两个减数之和是整百数时，先加起来再一次减去。",
+      "steps": [
+        "观察两个减数：46 + 54 = 100（凑成整百数）。",
+        "运用减法性质：a − b − c = a − (b + c)，改写为 474 − (46 + 54)。",
+        "计算：474 − 100 = 374。"
+      ],
+      "key_point": "切记：添括号时两个减号中间必须变成“+”号！"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "474 - 46 - 54 == 374",
+    "answer_aliases": [
+      "374"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0045",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "连减性质",
+    "stem": "用简便方法计算：367 − 40 − 60 = ________",
+    "media": {},
+    "options": [],
+    "answer": "267",
+    "explanation": {
+      "exam_point": "减法的性质（连减凑整）",
+      "method": "两个减数之和是整百数时，先加起来再一次减去。",
+      "steps": [
+        "观察两个减数：40 + 60 = 100（凑成整百数）。",
+        "运用减法性质：a − b − c = a − (b + c)，改写为 367 − (40 + 60)。",
+        "计算：367 − 100 = 267。"
+      ],
+      "key_point": "切记：添括号时两个减号中间必须变成“+”号！"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "367 - 40 - 60 == 267",
+    "answer_aliases": [
+      "267"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0046",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "乘法拆数凑整",
+    "stem": "简便计算：25 × 44 = ________",
+    "media": {},
+    "options": [],
+    "answer": "1100",
+    "explanation": {
+      "exam_point": "乘法结合律（25×4 与 125×8 凑整）",
+      "method": "把另一个因数拆成 4×几 或 8×几，先凑整百/整千。",
+      "steps": [
+        "看到 25 先找“好朋友” 4，把 44 拆成 4 × 11。",
+        "运用乘法结合律：(25 × 4) × 11 = 100 × 11。",
+        "口算得 1100。"
+      ],
+      "key_point": "牢记 25 × 4 = 100；这是乘法拆数（用 × 连接，不是 +）！"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "25 * 44 == 1100",
+    "answer_aliases": [
+      "1,100"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0047",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "乘法拆数凑整",
+    "stem": "简便计算：125 × 24 = ________",
+    "media": {},
+    "options": [],
+    "answer": "3000",
+    "explanation": {
+      "exam_point": "乘法结合律（25×4 与 125×8 凑整）",
+      "method": "把另一个因数拆成 4×几 或 8×几，先凑整百/整千。",
+      "steps": [
+        "看到 125 先找“好朋友” 8，把 24 拆成 8 × 3。",
+        "运用乘法结合律：(125 × 8) × 3 = 1000 × 3。",
+        "口算得 3000。"
+      ],
+      "key_point": "牢记 125 × 8 = 1000；如 125 × 32 = (125 × 8) × 4。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "125 * 24 == 3000",
+    "answer_aliases": [
+      "3,000"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0048",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "乘法拆数凑整",
+    "stem": "简便计算：25 × 24 = ________",
+    "media": {},
+    "options": [],
+    "answer": "600",
+    "explanation": {
+      "exam_point": "乘法结合律（25×4 与 125×8 凑整）",
+      "method": "把另一个因数拆成 4×几 或 8×几，先凑整百/整千。",
+      "steps": [
+        "看到 25 先找“好朋友” 4，把 24 拆成 4 × 6。",
+        "运用乘法结合律：(25 × 4) × 6 = 100 × 6。",
+        "口算得 600。"
+      ],
+      "key_point": "牢记 25 × 4 = 100；这是乘法拆数（用 × 连接，不是 +）！"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "25 * 24 == 600",
+    "answer_aliases": [
+      "600"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0049",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "乘法拆数凑整",
+    "stem": "简便计算：125 × 32 = ________",
+    "media": {},
+    "options": [],
+    "answer": "4000",
+    "explanation": {
+      "exam_point": "乘法结合律（25×4 与 125×8 凑整）",
+      "method": "把另一个因数拆成 4×几 或 8×几，先凑整百/整千。",
+      "steps": [
+        "看到 125 先找“好朋友” 8，把 32 拆成 8 × 4。",
+        "运用乘法结合律：(125 × 8) × 4 = 1000 × 4。",
+        "口算得 4000。"
+      ],
+      "key_point": "牢记 125 × 8 = 1000；如 125 × 32 = (125 × 8) × 4。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "125 * 32 == 4000",
+    "answer_aliases": [
+      "4,000"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0050",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "乘法拆数凑整",
+    "stem": "简便计算：25 × 12 = ________",
+    "media": {},
+    "options": [],
+    "answer": "300",
+    "explanation": {
+      "exam_point": "乘法结合律（25×4 与 125×8 凑整）",
+      "method": "把另一个因数拆成 4×几 或 8×几，先凑整百/整千。",
+      "steps": [
+        "看到 25 先找“好朋友” 4，把 12 拆成 4 × 3。",
+        "运用乘法结合律：(25 × 4) × 3 = 100 × 3。",
+        "口算得 300。"
+      ],
+      "key_point": "牢记 25 × 4 = 100；这是乘法拆数（用 × 连接，不是 +）！"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "25 * 12 == 300",
+    "answer_aliases": [
+      "300"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0051",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "乘法拆数凑整",
+    "stem": "简便计算：125 × 40 = ________",
+    "media": {},
+    "options": [],
+    "answer": "5000",
+    "explanation": {
+      "exam_point": "乘法结合律（25×4 与 125×8 凑整）",
+      "method": "把另一个因数拆成 4×几 或 8×几，先凑整百/整千。",
+      "steps": [
+        "看到 125 先找“好朋友” 8，把 40 拆成 8 × 5。",
+        "运用乘法结合律：(125 × 8) × 5 = 1000 × 5。",
+        "口算得 5000。"
+      ],
+      "key_point": "牢记 125 × 8 = 1000；如 125 × 32 = (125 × 8) × 4。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "125 * 40 == 5000",
+    "answer_aliases": [
+      "5,000"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0052",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "乘法拆数凑整",
+    "stem": "简便计算：25 × 28 = ________",
+    "media": {},
+    "options": [],
+    "answer": "700",
+    "explanation": {
+      "exam_point": "乘法结合律（25×4 与 125×8 凑整）",
+      "method": "把另一个因数拆成 4×几 或 8×几，先凑整百/整千。",
+      "steps": [
+        "看到 25 先找“好朋友” 4，把 28 拆成 4 × 7。",
+        "运用乘法结合律：(25 × 4) × 7 = 100 × 7。",
+        "口算得 700。"
+      ],
+      "key_point": "牢记 25 × 4 = 100；这是乘法拆数（用 × 连接，不是 +）！"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "25 * 28 == 700",
+    "answer_aliases": [
+      "700"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0053",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "乘法拆数凑整",
+    "stem": "简便计算：125 × 40 = ________",
+    "media": {},
+    "options": [],
+    "answer": "5000",
+    "explanation": {
+      "exam_point": "乘法结合律（25×4 与 125×8 凑整）",
+      "method": "把另一个因数拆成 4×几 或 8×几，先凑整百/整千。",
+      "steps": [
+        "看到 125 先找“好朋友” 8，把 40 拆成 8 × 5。",
+        "运用乘法结合律：(125 × 8) × 5 = 1000 × 5。",
+        "口算得 5000。"
+      ],
+      "key_point": "牢记 125 × 8 = 1000；如 125 × 32 = (125 × 8) × 4。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "125 * 40 == 5000",
+    "answer_aliases": [
+      "5,000"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0054",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "乘法拆数凑整",
+    "stem": "简便计算：25 × 36 = ________",
+    "media": {},
+    "options": [],
+    "answer": "900",
+    "explanation": {
+      "exam_point": "乘法结合律（25×4 与 125×8 凑整）",
+      "method": "把另一个因数拆成 4×几 或 8×几，先凑整百/整千。",
+      "steps": [
+        "看到 25 先找“好朋友” 4，把 36 拆成 4 × 9。",
+        "运用乘法结合律：(25 × 4) × 9 = 100 × 9。",
+        "口算得 900。"
+      ],
+      "key_point": "牢记 25 × 4 = 100；这是乘法拆数（用 × 连接，不是 +）！"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "25 * 36 == 900",
+    "answer_aliases": [
+      "900"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0055",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "乘法拆数凑整",
+    "stem": "简便计算：125 × 16 = ________",
+    "media": {},
+    "options": [],
+    "answer": "2000",
+    "explanation": {
+      "exam_point": "乘法结合律（25×4 与 125×8 凑整）",
+      "method": "把另一个因数拆成 4×几 或 8×几，先凑整百/整千。",
+      "steps": [
+        "看到 125 先找“好朋友” 8，把 16 拆成 8 × 2。",
+        "运用乘法结合律：(125 × 8) × 2 = 1000 × 2。",
+        "口算得 2000。"
+      ],
+      "key_point": "牢记 125 × 8 = 1000；如 125 × 32 = (125 × 8) × 4。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "125 * 16 == 2000",
+    "answer_aliases": [
+      "2,000"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0056",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "乘法拆数凑整",
+    "stem": "简便计算：25 × 28 = ________",
+    "media": {},
+    "options": [],
+    "answer": "700",
+    "explanation": {
+      "exam_point": "乘法结合律（25×4 与 125×8 凑整）",
+      "method": "把另一个因数拆成 4×几 或 8×几，先凑整百/整千。",
+      "steps": [
+        "看到 25 先找“好朋友” 4，把 28 拆成 4 × 7。",
+        "运用乘法结合律：(25 × 4) × 7 = 100 × 7。",
+        "口算得 700。"
+      ],
+      "key_point": "牢记 25 × 4 = 100；这是乘法拆数（用 × 连接，不是 +）！"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "25 * 28 == 700",
+    "answer_aliases": [
+      "700"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0057",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "乘法拆数凑整",
+    "stem": "简便计算：125 × 88 = ________",
+    "media": {},
+    "options": [],
+    "answer": "11000",
+    "explanation": {
+      "exam_point": "乘法结合律（25×4 与 125×8 凑整）",
+      "method": "把另一个因数拆成 4×几 或 8×几，先凑整百/整千。",
+      "steps": [
+        "看到 125 先找“好朋友” 8，把 88 拆成 8 × 11。",
+        "运用乘法结合律：(125 × 8) × 11 = 1000 × 11。",
+        "口算得 11000。"
+      ],
+      "key_point": "牢记 125 × 8 = 1000；如 125 × 32 = (125 × 8) × 4。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "125 * 88 == 11000",
+    "answer_aliases": [
+      "11,000"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0058",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "乘法拆数凑整",
+    "stem": "简便计算：25 × 44 = ________",
+    "media": {},
+    "options": [],
+    "answer": "1100",
+    "explanation": {
+      "exam_point": "乘法结合律（25×4 与 125×8 凑整）",
+      "method": "把另一个因数拆成 4×几 或 8×几，先凑整百/整千。",
+      "steps": [
+        "看到 25 先找“好朋友” 4，把 44 拆成 4 × 11。",
+        "运用乘法结合律：(25 × 4) × 11 = 100 × 11。",
+        "口算得 1100。"
+      ],
+      "key_point": "牢记 25 × 4 = 100；这是乘法拆数（用 × 连接，不是 +）！"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "25 * 44 == 1100",
+    "answer_aliases": [
+      "1,100"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0059",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "乘法拆数凑整",
+    "stem": "简便计算：125 × 32 = ________",
+    "media": {},
+    "options": [],
+    "answer": "4000",
+    "explanation": {
+      "exam_point": "乘法结合律（25×4 与 125×8 凑整）",
+      "method": "把另一个因数拆成 4×几 或 8×几，先凑整百/整千。",
+      "steps": [
+        "看到 125 先找“好朋友” 8，把 32 拆成 8 × 4。",
+        "运用乘法结合律：(125 × 8) × 4 = 1000 × 4。",
+        "口算得 4000。"
+      ],
+      "key_point": "牢记 125 × 8 = 1000；如 125 × 32 = (125 × 8) × 4。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "125 * 32 == 4000",
+    "answer_aliases": [
+      "4,000"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0060",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "乘法拆数凑整",
+    "stem": "简便计算：25 × 44 = ________",
+    "media": {},
+    "options": [],
+    "answer": "1100",
+    "explanation": {
+      "exam_point": "乘法结合律（25×4 与 125×8 凑整）",
+      "method": "把另一个因数拆成 4×几 或 8×几，先凑整百/整千。",
+      "steps": [
+        "看到 25 先找“好朋友” 4，把 44 拆成 4 × 11。",
+        "运用乘法结合律：(25 × 4) × 11 = 100 × 11。",
+        "口算得 1100。"
+      ],
+      "key_point": "牢记 25 × 4 = 100；这是乘法拆数（用 × 连接，不是 +）！"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "25 * 44 == 1100",
+    "answer_aliases": [
+      "1,100"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0061",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "乘法拆数凑整",
+    "stem": "简便计算：125 × 32 = ________",
+    "media": {},
+    "options": [],
+    "answer": "4000",
+    "explanation": {
+      "exam_point": "乘法结合律（25×4 与 125×8 凑整）",
+      "method": "把另一个因数拆成 4×几 或 8×几，先凑整百/整千。",
+      "steps": [
+        "看到 125 先找“好朋友” 8，把 32 拆成 8 × 4。",
+        "运用乘法结合律：(125 × 8) × 4 = 1000 × 4。",
+        "口算得 4000。"
+      ],
+      "key_point": "牢记 125 × 8 = 1000；如 125 × 32 = (125 × 8) × 4。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "125 * 32 == 4000",
+    "answer_aliases": [
+      "4,000"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0062",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "乘法拆数凑整",
+    "stem": "简便计算：25 × 24 = ________",
+    "media": {},
+    "options": [],
+    "answer": "600",
+    "explanation": {
+      "exam_point": "乘法结合律（25×4 与 125×8 凑整）",
+      "method": "把另一个因数拆成 4×几 或 8×几，先凑整百/整千。",
+      "steps": [
+        "看到 25 先找“好朋友” 4，把 24 拆成 4 × 6。",
+        "运用乘法结合律：(25 × 4) × 6 = 100 × 6。",
+        "口算得 600。"
+      ],
+      "key_point": "牢记 25 × 4 = 100；这是乘法拆数（用 × 连接，不是 +）！"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "25 * 24 == 600",
+    "answer_aliases": [
+      "600"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0063",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "乘法拆数凑整",
+    "stem": "简便计算：125 × 72 = ________",
+    "media": {},
+    "options": [],
+    "answer": "9000",
+    "explanation": {
+      "exam_point": "乘法结合律（25×4 与 125×8 凑整）",
+      "method": "把另一个因数拆成 4×几 或 8×几，先凑整百/整千。",
+      "steps": [
+        "看到 125 先找“好朋友” 8，把 72 拆成 8 × 9。",
+        "运用乘法结合律：(125 × 8) × 9 = 1000 × 9。",
+        "口算得 9000。"
+      ],
+      "key_point": "牢记 125 × 8 = 1000；如 125 × 32 = (125 × 8) × 4。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "125 * 72 == 9000",
+    "answer_aliases": [
+      "9,000"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0064",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "乘法拆数凑整",
+    "stem": "简便计算：25 × 36 = ________",
+    "media": {},
+    "options": [],
+    "answer": "900",
+    "explanation": {
+      "exam_point": "乘法结合律（25×4 与 125×8 凑整）",
+      "method": "把另一个因数拆成 4×几 或 8×几，先凑整百/整千。",
+      "steps": [
+        "看到 25 先找“好朋友” 4，把 36 拆成 4 × 9。",
+        "运用乘法结合律：(25 × 4) × 9 = 100 × 9。",
+        "口算得 900。"
+      ],
+      "key_point": "牢记 25 × 4 = 100；这是乘法拆数（用 × 连接，不是 +）！"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "25 * 36 == 900",
+    "answer_aliases": [
+      "900"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0065",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "乘法拆数凑整",
+    "stem": "简便计算：125 × 24 = ________",
+    "media": {},
+    "options": [],
+    "answer": "3000",
+    "explanation": {
+      "exam_point": "乘法结合律（25×4 与 125×8 凑整）",
+      "method": "把另一个因数拆成 4×几 或 8×几，先凑整百/整千。",
+      "steps": [
+        "看到 125 先找“好朋友” 8，把 24 拆成 8 × 3。",
+        "运用乘法结合律：(125 × 8) × 3 = 1000 × 3。",
+        "口算得 3000。"
+      ],
+      "key_point": "牢记 125 × 8 = 1000；如 125 × 32 = (125 × 8) × 4。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "125 * 24 == 3000",
+    "answer_aliases": [
+      "3,000"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0066",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "乘法拆数凑整",
+    "stem": "简便计算：25 × 44 = ________",
+    "media": {},
+    "options": [],
+    "answer": "1100",
+    "explanation": {
+      "exam_point": "乘法结合律（25×4 与 125×8 凑整）",
+      "method": "把另一个因数拆成 4×几 或 8×几，先凑整百/整千。",
+      "steps": [
+        "看到 25 先找“好朋友” 4，把 44 拆成 4 × 11。",
+        "运用乘法结合律：(25 × 4) × 11 = 100 × 11。",
+        "口算得 1100。"
+      ],
+      "key_point": "牢记 25 × 4 = 100；这是乘法拆数（用 × 连接，不是 +）！"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "25 * 44 == 1100",
+    "answer_aliases": [
+      "1,100"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0067",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "乘法拆数凑整",
+    "stem": "简便计算：125 × 72 = ________",
+    "media": {},
+    "options": [],
+    "answer": "9000",
+    "explanation": {
+      "exam_point": "乘法结合律（25×4 与 125×8 凑整）",
+      "method": "把另一个因数拆成 4×几 或 8×几，先凑整百/整千。",
+      "steps": [
+        "看到 125 先找“好朋友” 8，把 72 拆成 8 × 9。",
+        "运用乘法结合律：(125 × 8) × 9 = 1000 × 9。",
+        "口算得 9000。"
+      ],
+      "key_point": "牢记 125 × 8 = 1000；如 125 × 32 = (125 × 8) × 4。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "125 * 72 == 9000",
+    "answer_aliases": [
+      "9,000"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0068",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "乘法拆数凑整",
+    "stem": "简便计算：25 × 44 = ________",
+    "media": {},
+    "options": [],
+    "answer": "1100",
+    "explanation": {
+      "exam_point": "乘法结合律（25×4 与 125×8 凑整）",
+      "method": "把另一个因数拆成 4×几 或 8×几，先凑整百/整千。",
+      "steps": [
+        "看到 25 先找“好朋友” 4，把 44 拆成 4 × 11。",
+        "运用乘法结合律：(25 × 4) × 11 = 100 × 11。",
+        "口算得 1100。"
+      ],
+      "key_point": "牢记 25 × 4 = 100；这是乘法拆数（用 × 连接，不是 +）！"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "25 * 44 == 1100",
+    "answer_aliases": [
+      "1,100"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0069",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "乘法拆数凑整",
+    "stem": "简便计算：125 × 24 = ________",
+    "media": {},
+    "options": [],
+    "answer": "3000",
+    "explanation": {
+      "exam_point": "乘法结合律（25×4 与 125×8 凑整）",
+      "method": "把另一个因数拆成 4×几 或 8×几，先凑整百/整千。",
+      "steps": [
+        "看到 125 先找“好朋友” 8，把 24 拆成 8 × 3。",
+        "运用乘法结合律：(125 × 8) × 3 = 1000 × 3。",
+        "口算得 3000。"
+      ],
+      "key_point": "牢记 125 × 8 = 1000；如 125 × 32 = (125 × 8) × 4。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "125 * 24 == 3000",
+    "answer_aliases": [
+      "3,000"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0070",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "乘法拆数凑整",
+    "stem": "简便计算：25 × 36 = ________",
+    "media": {},
+    "options": [],
+    "answer": "900",
+    "explanation": {
+      "exam_point": "乘法结合律（25×4 与 125×8 凑整）",
+      "method": "把另一个因数拆成 4×几 或 8×几，先凑整百/整千。",
+      "steps": [
+        "看到 25 先找“好朋友” 4，把 36 拆成 4 × 9。",
+        "运用乘法结合律：(25 × 4) × 9 = 100 × 9。",
+        "口算得 900。"
+      ],
+      "key_point": "牢记 25 × 4 = 100；这是乘法拆数（用 × 连接，不是 +）！"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "25 * 36 == 900",
+    "answer_aliases": [
+      "900"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0071",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "single_choice",
+    "difficulty": 2,
+    "source_tag": "分配律正用",
+    "stem": "用简便方法计算 56 × 201 的结果是（  ）。",
+    "media": {},
+    "options": [
+      {
+        "key": "A",
+        "text": "11257"
+      },
+      {
+        "key": "B",
+        "text": "11312"
+      },
+      {
+        "key": "C",
+        "text": "11256"
+      },
+      {
+        "key": "D",
+        "text": "11246"
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "exam_point": "乘法分配律正用（拆成整百±几）",
+      "method": "把 99/101 写成 100±1，分别与另一个因数相乘后再加减。",
+      "steps": [
+        "把接近整百的 201 拆成 (200 + 1)。",
+        "正用乘法分配律：56 × 200 + 56 × 1 = 11200 + 56。",
+        "相加得 11256。"
+      ],
+      "key_point": "切记：拆开后括号外面的数要“雨露均沾”乘遍每一项！"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "56 * 201 == 11256"
+  },
+  {
+    "id": "q_math_g4a_fc_0072",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "分配律正用",
+    "stem": "简便计算：79 × 99 = ________",
+    "media": {},
+    "options": [],
+    "answer": "7821",
+    "explanation": {
+      "exam_point": "乘法分配律正用（拆成整百±几）",
+      "method": "将接近整百的因数改写为 (整百±差)，再展开分别相乘。",
+      "steps": [
+        "把接近整百的 99 拆成 (100 − 1)。",
+        "正用乘法分配律：79 × 100 − 79 × 1 = 7900 − 79。",
+        "相减得 7821。"
+      ],
+      "key_point": "例如 48×101 = 48×100 + 48，千万别漏加 48！"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "79 * 99 == 7821",
+    "answer_aliases": [
+      "7,821"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0073",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "分配律正用",
+    "stem": "简便计算：72 × 101 = ________",
+    "media": {},
+    "options": [],
+    "answer": "7272",
+    "explanation": {
+      "exam_point": "乘法分配律正用（拆成整百±几）",
+      "method": "将接近整百的因数改写为 (整百±差)，再展开分别相乘。",
+      "steps": [
+        "把接近整百的 101 拆成 (100 + 1)。",
+        "正用乘法分配律：72 × 100 + 72 × 1 = 7200 + 72。",
+        "相加得 7272。"
+      ],
+      "key_point": "例如 48×101 = 48×100 + 48，千万别漏加 48！"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "72 * 101 == 7272",
+    "answer_aliases": [
+      "7,272"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0074",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "single_choice",
+    "difficulty": 2,
+    "source_tag": "分配律正用",
+    "stem": "用简便方法计算 46 × 98 的结果是（  ）。",
+    "media": {},
+    "options": [
+      {
+        "key": "A",
+        "text": "4508"
+      },
+      {
+        "key": "B",
+        "text": "4608"
+      },
+      {
+        "key": "C",
+        "text": "4509"
+      },
+      {
+        "key": "D",
+        "text": "4408"
+      }
+    ],
+    "answer": "A",
+    "explanation": {
+      "exam_point": "乘法分配律正用（拆成整百±几）",
+      "method": "把 99/101 写成 100±1，分别与另一个因数相乘后再加减。",
+      "steps": [
+        "把接近整百的 98 拆成 (100 − 2)。",
+        "正用乘法分配律：46 × 100 − 46 × 2 = 4600 − 92。",
+        "相减得 4508。"
+      ],
+      "key_point": "切记：拆开后括号外面的数要“雨露均沾”乘遍每一项！"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "46 * 98 == 4508"
+  },
+  {
+    "id": "q_math_g4a_fc_0075",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "分配律正用",
+    "stem": "简便计算：51 × 101 = ________",
+    "media": {},
+    "options": [],
+    "answer": "5151",
+    "explanation": {
+      "exam_point": "乘法分配律正用（拆成整百±几）",
+      "method": "将接近整百的因数改写为 (整百±差)，再展开分别相乘。",
+      "steps": [
+        "把接近整百的 101 拆成 (100 + 1)。",
+        "正用乘法分配律：51 × 100 + 51 × 1 = 5100 + 51。",
+        "相加得 5151。"
+      ],
+      "key_point": "例如 48×101 = 48×100 + 48，千万别漏加 48！"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "51 * 101 == 5151",
+    "answer_aliases": [
+      "5,151"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0076",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "分配律正用",
+    "stem": "简便计算：38 × 99 = ________",
+    "media": {},
+    "options": [],
+    "answer": "3762",
+    "explanation": {
+      "exam_point": "乘法分配律正用（拆成整百±几）",
+      "method": "将接近整百的因数改写为 (整百±差)，再展开分别相乘。",
+      "steps": [
+        "把接近整百的 99 拆成 (100 − 1)。",
+        "正用乘法分配律：38 × 100 − 38 × 1 = 3800 − 38。",
+        "相减得 3762。"
+      ],
+      "key_point": "例如 48×101 = 48×100 + 48，千万别漏加 48！"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "38 * 99 == 3762",
+    "answer_aliases": [
+      "3,762"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0077",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "single_choice",
+    "difficulty": 2,
+    "source_tag": "分配律正用",
+    "stem": "用简便方法计算 90 × 201 的结果是（  ）。",
+    "media": {},
+    "options": [
+      {
+        "key": "A",
+        "text": "18100"
+      },
+      {
+        "key": "B",
+        "text": "18110"
+      },
+      {
+        "key": "C",
+        "text": "18080"
+      },
+      {
+        "key": "D",
+        "text": "18090"
+      }
+    ],
+    "answer": "D",
+    "explanation": {
+      "exam_point": "乘法分配律正用（拆成整百±几）",
+      "method": "把 99/101 写成 100±1，分别与另一个因数相乘后再加减。",
+      "steps": [
+        "把接近整百的 201 拆成 (200 + 1)。",
+        "正用乘法分配律：90 × 200 + 90 × 1 = 18000 + 90。",
+        "相加得 18090。"
+      ],
+      "key_point": "切记：拆开后括号外面的数要“雨露均沾”乘遍每一项！"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "90 * 201 == 18090"
+  },
+  {
+    "id": "q_math_g4a_fc_0078",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "分配律正用",
+    "stem": "简便计算：84 × 98 = ________",
+    "media": {},
+    "options": [],
+    "answer": "8232",
+    "explanation": {
+      "exam_point": "乘法分配律正用（拆成整百±几）",
+      "method": "将接近整百的因数改写为 (整百±差)，再展开分别相乘。",
+      "steps": [
+        "把接近整百的 98 拆成 (100 − 2)。",
+        "正用乘法分配律：84 × 100 − 84 × 2 = 8400 − 168。",
+        "相减得 8232。"
+      ],
+      "key_point": "例如 48×101 = 48×100 + 48，千万别漏加 48！"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "84 * 98 == 8232",
+    "answer_aliases": [
+      "8,232"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0079",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "分配律正用",
+    "stem": "简便计算：48 × 101 = ________",
+    "media": {},
+    "options": [],
+    "answer": "4848",
+    "explanation": {
+      "exam_point": "乘法分配律正用（拆成整百±几）",
+      "method": "将接近整百的因数改写为 (整百±差)，再展开分别相乘。",
+      "steps": [
+        "把接近整百的 101 拆成 (100 + 1)。",
+        "正用乘法分配律：48 × 100 + 48 × 1 = 4800 + 48。",
+        "相加得 4848。"
+      ],
+      "key_point": "例如 48×101 = 48×100 + 48，千万别漏加 48！"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "48 * 101 == 4848",
+    "answer_aliases": [
+      "4,848"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0080",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "single_choice",
+    "difficulty": 2,
+    "source_tag": "分配律正用",
+    "stem": "用简便方法计算 59 × 199 的结果是（  ）。",
+    "media": {},
+    "options": [
+      {
+        "key": "A",
+        "text": "11740"
+      },
+      {
+        "key": "B",
+        "text": "11742"
+      },
+      {
+        "key": "C",
+        "text": "11741"
+      },
+      {
+        "key": "D",
+        "text": "11761"
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "exam_point": "乘法分配律正用（拆成整百±几）",
+      "method": "把 99/101 写成 100±1，分别与另一个因数相乘后再加减。",
+      "steps": [
+        "把接近整百的 199 拆成 (200 − 1)。",
+        "正用乘法分配律：59 × 200 − 59 × 1 = 11800 − 59。",
+        "相减得 11741。"
+      ],
+      "key_point": "切记：拆开后括号外面的数要“雨露均沾”乘遍每一项！"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "59 * 199 == 11741"
+  },
+  {
+    "id": "q_math_g4a_fc_0081",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "分配律正用",
+    "stem": "简便计算：51 × 102 = ________",
+    "media": {},
+    "options": [],
+    "answer": "5202",
+    "explanation": {
+      "exam_point": "乘法分配律正用（拆成整百±几）",
+      "method": "将接近整百的因数改写为 (整百±差)，再展开分别相乘。",
+      "steps": [
+        "把接近整百的 102 拆成 (100 + 2)。",
+        "正用乘法分配律：51 × 100 + 51 × 2 = 5100 + 102。",
+        "相加得 5202。"
+      ],
+      "key_point": "例如 48×101 = 48×100 + 48，千万别漏加 48！"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "51 * 102 == 5202",
+    "answer_aliases": [
+      "5,202"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0082",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "分配律正用",
+    "stem": "简便计算：21 × 199 = ________",
+    "media": {},
+    "options": [],
+    "answer": "4179",
+    "explanation": {
+      "exam_point": "乘法分配律正用（拆成整百±几）",
+      "method": "将接近整百的因数改写为 (整百±差)，再展开分别相乘。",
+      "steps": [
+        "把接近整百的 199 拆成 (200 − 1)。",
+        "正用乘法分配律：21 × 200 − 21 × 1 = 4200 − 21。",
+        "相减得 4179。"
+      ],
+      "key_point": "例如 48×101 = 48×100 + 48，千万别漏加 48！"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "21 * 199 == 4179",
+    "answer_aliases": [
+      "4,179"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0083",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "single_choice",
+    "difficulty": 2,
+    "source_tag": "分配律正用",
+    "stem": "用简便方法计算 90 × 201 的结果是（  ）。",
+    "media": {},
+    "options": [
+      {
+        "key": "A",
+        "text": "18091"
+      },
+      {
+        "key": "B",
+        "text": "18090"
+      },
+      {
+        "key": "C",
+        "text": "18080"
+      },
+      {
+        "key": "D",
+        "text": "18000"
+      }
+    ],
+    "answer": "B",
+    "explanation": {
+      "exam_point": "乘法分配律正用（拆成整百±几）",
+      "method": "把 99/101 写成 100±1，分别与另一个因数相乘后再加减。",
+      "steps": [
+        "把接近整百的 201 拆成 (200 + 1)。",
+        "正用乘法分配律：90 × 200 + 90 × 1 = 18000 + 90。",
+        "相加得 18090。"
+      ],
+      "key_point": "切记：拆开后括号外面的数要“雨露均沾”乘遍每一项！"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "90 * 201 == 18090"
+  },
+  {
+    "id": "q_math_g4a_fc_0084",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "分配律正用",
+    "stem": "简便计算：30 × 98 = ________",
+    "media": {},
+    "options": [],
+    "answer": "2940",
+    "explanation": {
+      "exam_point": "乘法分配律正用（拆成整百±几）",
+      "method": "将接近整百的因数改写为 (整百±差)，再展开分别相乘。",
+      "steps": [
+        "把接近整百的 98 拆成 (100 − 2)。",
+        "正用乘法分配律：30 × 100 − 30 × 2 = 3000 − 60。",
+        "相减得 2940。"
+      ],
+      "key_point": "例如 48×101 = 48×100 + 48，千万别漏加 48！"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "30 * 98 == 2940",
+    "answer_aliases": [
+      "2,940"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0085",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "分配律正用",
+    "stem": "简便计算：23 × 101 = ________",
+    "media": {},
+    "options": [],
+    "answer": "2323",
+    "explanation": {
+      "exam_point": "乘法分配律正用（拆成整百±几）",
+      "method": "将接近整百的因数改写为 (整百±差)，再展开分别相乘。",
+      "steps": [
+        "把接近整百的 101 拆成 (100 + 1)。",
+        "正用乘法分配律：23 × 100 + 23 × 1 = 2300 + 23。",
+        "相加得 2323。"
+      ],
+      "key_point": "例如 48×101 = 48×100 + 48，千万别漏加 48！"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "23 * 101 == 2323",
+    "answer_aliases": [
+      "2,323"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0086",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "single_choice",
+    "difficulty": 2,
+    "source_tag": "分配律正用",
+    "stem": "用简便方法计算 88 × 98 的结果是（  ）。",
+    "media": {},
+    "options": [
+      {
+        "key": "A",
+        "text": "8634"
+      },
+      {
+        "key": "B",
+        "text": "8625"
+      },
+      {
+        "key": "C",
+        "text": "8624"
+      },
+      {
+        "key": "D",
+        "text": "8724"
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "exam_point": "乘法分配律正用（拆成整百±几）",
+      "method": "把 99/101 写成 100±1，分别与另一个因数相乘后再加减。",
+      "steps": [
+        "把接近整百的 98 拆成 (100 − 2)。",
+        "正用乘法分配律：88 × 100 − 88 × 2 = 8800 − 176。",
+        "相减得 8624。"
+      ],
+      "key_point": "切记：拆开后括号外面的数要“雨露均沾”乘遍每一项！"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "88 * 98 == 8624"
+  },
+  {
+    "id": "q_math_g4a_fc_0087",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "分配律正用",
+    "stem": "简便计算：57 × 201 = ________",
+    "media": {},
+    "options": [],
+    "answer": "11457",
+    "explanation": {
+      "exam_point": "乘法分配律正用（拆成整百±几）",
+      "method": "将接近整百的因数改写为 (整百±差)，再展开分别相乘。",
+      "steps": [
+        "把接近整百的 201 拆成 (200 + 1)。",
+        "正用乘法分配律：57 × 200 + 57 × 1 = 11400 + 57。",
+        "相加得 11457。"
+      ],
+      "key_point": "例如 48×101 = 48×100 + 48，千万别漏加 48！"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "57 * 201 == 11457",
+    "answer_aliases": [
+      "11,457"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0088",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "分配律正用",
+    "stem": "简便计算：35 × 98 = ________",
+    "media": {},
+    "options": [],
+    "answer": "3430",
+    "explanation": {
+      "exam_point": "乘法分配律正用（拆成整百±几）",
+      "method": "将接近整百的因数改写为 (整百±差)，再展开分别相乘。",
+      "steps": [
+        "把接近整百的 98 拆成 (100 − 2)。",
+        "正用乘法分配律：35 × 100 − 35 × 2 = 3500 − 70。",
+        "相减得 3430。"
+      ],
+      "key_point": "例如 48×101 = 48×100 + 48，千万别漏加 48！"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "35 * 98 == 3430",
+    "answer_aliases": [
+      "3,430"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0089",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "single_choice",
+    "difficulty": 2,
+    "source_tag": "分配律正用",
+    "stem": "用简便方法计算 19 × 102 的结果是（  ）。",
+    "media": {},
+    "options": [
+      {
+        "key": "A",
+        "text": "1938"
+      },
+      {
+        "key": "B",
+        "text": "1919"
+      },
+      {
+        "key": "C",
+        "text": "1948"
+      },
+      {
+        "key": "D",
+        "text": "1939"
+      }
+    ],
+    "answer": "A",
+    "explanation": {
+      "exam_point": "乘法分配律正用（拆成整百±几）",
+      "method": "把 99/101 写成 100±1，分别与另一个因数相乘后再加减。",
+      "steps": [
+        "把接近整百的 102 拆成 (100 + 2)。",
+        "正用乘法分配律：19 × 100 + 19 × 2 = 1900 + 38。",
+        "相加得 1938。"
+      ],
+      "key_point": "切记：拆开后括号外面的数要“雨露均沾”乘遍每一项！"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "19 * 102 == 1938"
+  },
+  {
+    "id": "q_math_g4a_fc_0090",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "分配律正用",
+    "stem": "简便计算：73 × 98 = ________",
+    "media": {},
+    "options": [],
+    "answer": "7154",
+    "explanation": {
+      "exam_point": "乘法分配律正用（拆成整百±几）",
+      "method": "将接近整百的因数改写为 (整百±差)，再展开分别相乘。",
+      "steps": [
+        "把接近整百的 98 拆成 (100 − 2)。",
+        "正用乘法分配律：73 × 100 − 73 × 2 = 7300 − 146。",
+        "相减得 7154。"
+      ],
+      "key_point": "例如 48×101 = 48×100 + 48，千万别漏加 48！"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "73 * 98 == 7154",
+    "answer_aliases": [
+      "7,154"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0091",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "分配律正用",
+    "stem": "简便计算：40 × 101 = ________",
+    "media": {},
+    "options": [],
+    "answer": "4040",
+    "explanation": {
+      "exam_point": "乘法分配律正用（拆成整百±几）",
+      "method": "将接近整百的因数改写为 (整百±差)，再展开分别相乘。",
+      "steps": [
+        "把接近整百的 101 拆成 (100 + 1)。",
+        "正用乘法分配律：40 × 100 + 40 × 1 = 4000 + 40。",
+        "相加得 4040。"
+      ],
+      "key_point": "例如 48×101 = 48×100 + 48，千万别漏加 48！"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "40 * 101 == 4040",
+    "answer_aliases": [
+      "4,040"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0092",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "single_choice",
+    "difficulty": 2,
+    "source_tag": "分配律正用",
+    "stem": "用简便方法计算 42 × 199 的结果是（  ）。",
+    "media": {},
+    "options": [
+      {
+        "key": "A",
+        "text": "8316"
+      },
+      {
+        "key": "B",
+        "text": "8368"
+      },
+      {
+        "key": "C",
+        "text": "8358"
+      },
+      {
+        "key": "D",
+        "text": "8357"
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "exam_point": "乘法分配律正用（拆成整百±几）",
+      "method": "把 99/101 写成 100±1，分别与另一个因数相乘后再加减。",
+      "steps": [
+        "把接近整百的 199 拆成 (200 − 1)。",
+        "正用乘法分配律：42 × 200 − 42 × 1 = 8400 − 42。",
+        "相减得 8358。"
+      ],
+      "key_point": "切记：拆开后括号外面的数要“雨露均沾”乘遍每一项！"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "42 * 199 == 8358"
+  },
+  {
+    "id": "q_math_g4a_fc_0093",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "分配律正用",
+    "stem": "简便计算：27 × 102 = ________",
+    "media": {},
+    "options": [],
+    "answer": "2754",
+    "explanation": {
+      "exam_point": "乘法分配律正用（拆成整百±几）",
+      "method": "将接近整百的因数改写为 (整百±差)，再展开分别相乘。",
+      "steps": [
+        "把接近整百的 102 拆成 (100 + 2)。",
+        "正用乘法分配律：27 × 100 + 27 × 2 = 2700 + 54。",
+        "相加得 2754。"
+      ],
+      "key_point": "例如 48×101 = 48×100 + 48，千万别漏加 48！"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "27 * 102 == 2754",
+    "answer_aliases": [
+      "2,754"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0094",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "分配律正用",
+    "stem": "简便计算：23 × 99 = ________",
+    "media": {},
+    "options": [],
+    "answer": "2277",
+    "explanation": {
+      "exam_point": "乘法分配律正用（拆成整百±几）",
+      "method": "将接近整百的因数改写为 (整百±差)，再展开分别相乘。",
+      "steps": [
+        "把接近整百的 99 拆成 (100 − 1)。",
+        "正用乘法分配律：23 × 100 − 23 × 1 = 2300 − 23。",
+        "相减得 2277。"
+      ],
+      "key_point": "例如 48×101 = 48×100 + 48，千万别漏加 48！"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "23 * 99 == 2277",
+    "answer_aliases": [
+      "2,277"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0095",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "single_choice",
+    "difficulty": 2,
+    "source_tag": "分配律正用",
+    "stem": "用简便方法计算 81 × 102 的结果是（  ）。",
+    "media": {},
+    "options": [
+      {
+        "key": "A",
+        "text": "8252"
+      },
+      {
+        "key": "B",
+        "text": "8362"
+      },
+      {
+        "key": "C",
+        "text": "8282"
+      },
+      {
+        "key": "D",
+        "text": "8262"
+      }
+    ],
+    "answer": "D",
+    "explanation": {
+      "exam_point": "乘法分配律正用（拆成整百±几）",
+      "method": "把 99/101 写成 100±1，分别与另一个因数相乘后再加减。",
+      "steps": [
+        "把接近整百的 102 拆成 (100 + 2)。",
+        "正用乘法分配律：81 × 100 + 81 × 2 = 8100 + 162。",
+        "相加得 8262。"
+      ],
+      "key_point": "切记：拆开后括号外面的数要“雨露均沾”乘遍每一项！"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "81 * 102 == 8262"
+  },
+  {
+    "id": "q_math_g4a_fc_0096",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 3,
+    "source_tag": "分配律逆用·补1",
+    "stem": "简便计算：46 × 99 + 46 = ________",
+    "media": {},
+    "options": [],
+    "answer": "4600",
+    "explanation": {
+      "exam_point": "乘法分配律逆用（隐含 ×1）",
+      "method": "遇到 a×99+a 时把单独的 a 写成 a×1，再提取相同因数 a。",
+      "steps": [
+        "把单独的 46 看作 46 × 1，找出相同因数 46。",
+        "逆用乘法分配律：46 × (99 + 1) = 46 × 100。",
+        "口算得出 4600。"
+      ],
+      "key_point": "最常见易错点：忘了 +1，误算成 99×a！"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "46 * 99 + 46 == 4600",
+    "answer_aliases": [
+      "4,600"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0097",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "分配律逆用",
+    "stem": "简便计算：83 × 74 + 83 × 26 = ________",
+    "media": {},
+    "options": [],
+    "answer": "8300",
+    "explanation": {
+      "exam_point": "乘法分配律逆用（提公因数）",
+      "method": "找出前后共有的因数提到括号外，剩下两数凑整相加。",
+      "steps": [
+        "观察两个乘法算式都有相同因数 83。",
+        "逆用乘法分配律提取 83：83 × (74 + 26) = 83 × 100。",
+        "口算得出 8300。"
+      ],
+      "key_point": "公式：a×b + a×c = a×(b + c)。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "83 * 74 + 83 * 26 == 8300",
+    "answer_aliases": [
+      "8,300"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0098",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "分配律逆用",
+    "stem": "简便计算：82 × 77 + 82 × 23 = ________",
+    "media": {},
+    "options": [],
+    "answer": "8200",
+    "explanation": {
+      "exam_point": "乘法分配律逆用（提公因数）",
+      "method": "找出前后共有的因数提到括号外，剩下两数凑整相加。",
+      "steps": [
+        "观察两个乘法算式都有相同因数 82。",
+        "逆用乘法分配律提取 82：82 × (77 + 23) = 82 × 100。",
+        "口算得出 8200。"
+      ],
+      "key_point": "公式：a×b + a×c = a×(b + c)。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "82 * 77 + 82 * 23 == 8200",
+    "answer_aliases": [
+      "8,200"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0099",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 3,
+    "source_tag": "分配律逆用·补1",
+    "stem": "简便计算：33 × 99 + 33 = ________",
+    "media": {},
+    "options": [],
+    "answer": "3300",
+    "explanation": {
+      "exam_point": "乘法分配律逆用（隐含 ×1）",
+      "method": "遇到 a×99+a 时把单独的 a 写成 a×1，再提取相同因数 a。",
+      "steps": [
+        "把单独的 33 看作 33 × 1，找出相同因数 33。",
+        "逆用乘法分配律：33 × (99 + 1) = 33 × 100。",
+        "口算得出 3300。"
+      ],
+      "key_point": "最常见易错点：忘了 +1，误算成 99×a！"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "33 * 99 + 33 == 3300",
+    "answer_aliases": [
+      "3,300"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0100",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "分配律逆用",
+    "stem": "简便计算：83 × 66 + 83 × 34 = ________",
+    "media": {},
+    "options": [],
+    "answer": "8300",
+    "explanation": {
+      "exam_point": "乘法分配律逆用（提公因数）",
+      "method": "找出前后共有的因数提到括号外，剩下两数凑整相加。",
+      "steps": [
+        "观察两个乘法算式都有相同因数 83。",
+        "逆用乘法分配律提取 83：83 × (66 + 34) = 83 × 100。",
+        "口算得出 8300。"
+      ],
+      "key_point": "公式：a×b + a×c = a×(b + c)。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "83 * 66 + 83 * 34 == 8300",
+    "answer_aliases": [
+      "8,300"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0101",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "分配律逆用",
+    "stem": "简便计算：58 × 41 + 58 × 59 = ________",
+    "media": {},
+    "options": [],
+    "answer": "5800",
+    "explanation": {
+      "exam_point": "乘法分配律逆用（提公因数）",
+      "method": "找出前后共有的因数提到括号外，剩下两数凑整相加。",
+      "steps": [
+        "观察两个乘法算式都有相同因数 58。",
+        "逆用乘法分配律提取 58：58 × (41 + 59) = 58 × 100。",
+        "口算得出 5800。"
+      ],
+      "key_point": "公式：a×b + a×c = a×(b + c)。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "58 * 41 + 58 * 59 == 5800",
+    "answer_aliases": [
+      "5,800"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0102",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 3,
+    "source_tag": "分配律逆用·补1",
+    "stem": "简便计算：89 × 99 + 89 = ________",
+    "media": {},
+    "options": [],
+    "answer": "8900",
+    "explanation": {
+      "exam_point": "乘法分配律逆用（隐含 ×1）",
+      "method": "遇到 a×99+a 时把单独的 a 写成 a×1，再提取相同因数 a。",
+      "steps": [
+        "把单独的 89 看作 89 × 1，找出相同因数 89。",
+        "逆用乘法分配律：89 × (99 + 1) = 89 × 100。",
+        "口算得出 8900。"
+      ],
+      "key_point": "最常见易错点：忘了 +1，误算成 99×a！"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "89 * 99 + 89 == 8900",
+    "answer_aliases": [
+      "8,900"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0103",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "分配律逆用",
+    "stem": "简便计算：77 × 37 + 77 × 63 = ________",
+    "media": {},
+    "options": [],
+    "answer": "7700",
+    "explanation": {
+      "exam_point": "乘法分配律逆用（提公因数）",
+      "method": "找出前后共有的因数提到括号外，剩下两数凑整相加。",
+      "steps": [
+        "观察两个乘法算式都有相同因数 77。",
+        "逆用乘法分配律提取 77：77 × (37 + 63) = 77 × 100。",
+        "口算得出 7700。"
+      ],
+      "key_point": "公式：a×b + a×c = a×(b + c)。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "77 * 37 + 77 * 63 == 7700",
+    "answer_aliases": [
+      "7,700"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0104",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "分配律逆用",
+    "stem": "简便计算：33 × 62 + 33 × 38 = ________",
+    "media": {},
+    "options": [],
+    "answer": "3300",
+    "explanation": {
+      "exam_point": "乘法分配律逆用（提公因数）",
+      "method": "找出前后共有的因数提到括号外，剩下两数凑整相加。",
+      "steps": [
+        "观察两个乘法算式都有相同因数 33。",
+        "逆用乘法分配律提取 33：33 × (62 + 38) = 33 × 100。",
+        "口算得出 3300。"
+      ],
+      "key_point": "公式：a×b + a×c = a×(b + c)。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "33 * 62 + 33 * 38 == 3300",
+    "answer_aliases": [
+      "3,300"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0105",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 3,
+    "source_tag": "分配律逆用·补1",
+    "stem": "简便计算：64 × 99 + 64 = ________",
+    "media": {},
+    "options": [],
+    "answer": "6400",
+    "explanation": {
+      "exam_point": "乘法分配律逆用（隐含 ×1）",
+      "method": "遇到 a×99+a 时把单独的 a 写成 a×1，再提取相同因数 a。",
+      "steps": [
+        "把单独的 64 看作 64 × 1，找出相同因数 64。",
+        "逆用乘法分配律：64 × (99 + 1) = 64 × 100。",
+        "口算得出 6400。"
+      ],
+      "key_point": "最常见易错点：忘了 +1，误算成 99×a！"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "64 * 99 + 64 == 6400",
+    "answer_aliases": [
+      "6,400"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0106",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "分配律逆用",
+    "stem": "简便计算：60 × 50 + 60 × 50 = ________",
+    "media": {},
+    "options": [],
+    "answer": "6000",
+    "explanation": {
+      "exam_point": "乘法分配律逆用（提公因数）",
+      "method": "找出前后共有的因数提到括号外，剩下两数凑整相加。",
+      "steps": [
+        "观察两个乘法算式都有相同因数 60。",
+        "逆用乘法分配律提取 60：60 × (50 + 50) = 60 × 100。",
+        "口算得出 6000。"
+      ],
+      "key_point": "公式：a×b + a×c = a×(b + c)。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "60 * 50 + 60 * 50 == 6000",
+    "answer_aliases": [
+      "6,000"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0107",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "分配律逆用",
+    "stem": "简便计算：56 × 71 + 56 × 29 = ________",
+    "media": {},
+    "options": [],
+    "answer": "5600",
+    "explanation": {
+      "exam_point": "乘法分配律逆用（提公因数）",
+      "method": "找出前后共有的因数提到括号外，剩下两数凑整相加。",
+      "steps": [
+        "观察两个乘法算式都有相同因数 56。",
+        "逆用乘法分配律提取 56：56 × (71 + 29) = 56 × 100。",
+        "口算得出 5600。"
+      ],
+      "key_point": "公式：a×b + a×c = a×(b + c)。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "56 * 71 + 56 * 29 == 5600",
+    "answer_aliases": [
+      "5,600"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0108",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 3,
+    "source_tag": "分配律逆用·补1",
+    "stem": "简便计算：37 × 99 + 37 = ________",
+    "media": {},
+    "options": [],
+    "answer": "3700",
+    "explanation": {
+      "exam_point": "乘法分配律逆用（隐含 ×1）",
+      "method": "遇到 a×99+a 时把单独的 a 写成 a×1，再提取相同因数 a。",
+      "steps": [
+        "把单独的 37 看作 37 × 1，找出相同因数 37。",
+        "逆用乘法分配律：37 × (99 + 1) = 37 × 100。",
+        "口算得出 3700。"
+      ],
+      "key_point": "最常见易错点：忘了 +1，误算成 99×a！"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "37 * 99 + 37 == 3700",
+    "answer_aliases": [
+      "3,700"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0109",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "分配律逆用",
+    "stem": "简便计算：89 × 64 + 89 × 36 = ________",
+    "media": {},
+    "options": [],
+    "answer": "8900",
+    "explanation": {
+      "exam_point": "乘法分配律逆用（提公因数）",
+      "method": "找出前后共有的因数提到括号外，剩下两数凑整相加。",
+      "steps": [
+        "观察两个乘法算式都有相同因数 89。",
+        "逆用乘法分配律提取 89：89 × (64 + 36) = 89 × 100。",
+        "口算得出 8900。"
+      ],
+      "key_point": "公式：a×b + a×c = a×(b + c)。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "89 * 64 + 89 * 36 == 8900",
+    "answer_aliases": [
+      "8,900"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0110",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "分配律逆用",
+    "stem": "简便计算：46 × 30 + 46 × 70 = ________",
+    "media": {},
+    "options": [],
+    "answer": "4600",
+    "explanation": {
+      "exam_point": "乘法分配律逆用（提公因数）",
+      "method": "找出前后共有的因数提到括号外，剩下两数凑整相加。",
+      "steps": [
+        "观察两个乘法算式都有相同因数 46。",
+        "逆用乘法分配律提取 46：46 × (30 + 70) = 46 × 100。",
+        "口算得出 4600。"
+      ],
+      "key_point": "公式：a×b + a×c = a×(b + c)。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "46 * 30 + 46 * 70 == 4600",
+    "answer_aliases": [
+      "4,600"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0111",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 3,
+    "source_tag": "分配律逆用·补1",
+    "stem": "简便计算：48 × 99 + 48 = ________",
+    "media": {},
+    "options": [],
+    "answer": "4800",
+    "explanation": {
+      "exam_point": "乘法分配律逆用（隐含 ×1）",
+      "method": "遇到 a×99+a 时把单独的 a 写成 a×1，再提取相同因数 a。",
+      "steps": [
+        "把单独的 48 看作 48 × 1，找出相同因数 48。",
+        "逆用乘法分配律：48 × (99 + 1) = 48 × 100。",
+        "口算得出 4800。"
+      ],
+      "key_point": "最常见易错点：忘了 +1，误算成 99×a！"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "48 * 99 + 48 == 4800",
+    "answer_aliases": [
+      "4,800"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0112",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "分配律逆用",
+    "stem": "简便计算：19 × 23 + 19 × 77 = ________",
+    "media": {},
+    "options": [],
+    "answer": "1900",
+    "explanation": {
+      "exam_point": "乘法分配律逆用（提公因数）",
+      "method": "找出前后共有的因数提到括号外，剩下两数凑整相加。",
+      "steps": [
+        "观察两个乘法算式都有相同因数 19。",
+        "逆用乘法分配律提取 19：19 × (23 + 77) = 19 × 100。",
+        "口算得出 1900。"
+      ],
+      "key_point": "公式：a×b + a×c = a×(b + c)。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "19 * 23 + 19 * 77 == 1900",
+    "answer_aliases": [
+      "1,900"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0113",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "分配律逆用",
+    "stem": "简便计算：22 × 63 + 22 × 37 = ________",
+    "media": {},
+    "options": [],
+    "answer": "2200",
+    "explanation": {
+      "exam_point": "乘法分配律逆用（提公因数）",
+      "method": "找出前后共有的因数提到括号外，剩下两数凑整相加。",
+      "steps": [
+        "观察两个乘法算式都有相同因数 22。",
+        "逆用乘法分配律提取 22：22 × (63 + 37) = 22 × 100。",
+        "口算得出 2200。"
+      ],
+      "key_point": "公式：a×b + a×c = a×(b + c)。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "22 * 63 + 22 * 37 == 2200",
+    "answer_aliases": [
+      "2,200"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0114",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 3,
+    "source_tag": "分配律逆用·补1",
+    "stem": "简便计算：33 × 99 + 33 = ________",
+    "media": {},
+    "options": [],
+    "answer": "3300",
+    "explanation": {
+      "exam_point": "乘法分配律逆用（隐含 ×1）",
+      "method": "遇到 a×99+a 时把单独的 a 写成 a×1，再提取相同因数 a。",
+      "steps": [
+        "把单独的 33 看作 33 × 1，找出相同因数 33。",
+        "逆用乘法分配律：33 × (99 + 1) = 33 × 100。",
+        "口算得出 3300。"
+      ],
+      "key_point": "最常见易错点：忘了 +1，误算成 99×a！"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "33 * 99 + 33 == 3300",
+    "answer_aliases": [
+      "3,300"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0115",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "分配律逆用",
+    "stem": "简便计算：70 × 24 + 70 × 76 = ________",
+    "media": {},
+    "options": [],
+    "answer": "7000",
+    "explanation": {
+      "exam_point": "乘法分配律逆用（提公因数）",
+      "method": "找出前后共有的因数提到括号外，剩下两数凑整相加。",
+      "steps": [
+        "观察两个乘法算式都有相同因数 70。",
+        "逆用乘法分配律提取 70：70 × (24 + 76) = 70 × 100。",
+        "口算得出 7000。"
+      ],
+      "key_point": "公式：a×b + a×c = a×(b + c)。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "70 * 24 + 70 * 76 == 7000",
+    "answer_aliases": [
+      "7,000"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0116",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "分配律逆用",
+    "stem": "简便计算：84 × 61 + 84 × 39 = ________",
+    "media": {},
+    "options": [],
+    "answer": "8400",
+    "explanation": {
+      "exam_point": "乘法分配律逆用（提公因数）",
+      "method": "找出前后共有的因数提到括号外，剩下两数凑整相加。",
+      "steps": [
+        "观察两个乘法算式都有相同因数 84。",
+        "逆用乘法分配律提取 84：84 × (61 + 39) = 84 × 100。",
+        "口算得出 8400。"
+      ],
+      "key_point": "公式：a×b + a×c = a×(b + c)。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "84 * 61 + 84 * 39 == 8400",
+    "answer_aliases": [
+      "8,400"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0117",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 3,
+    "source_tag": "分配律逆用·补1",
+    "stem": "简便计算：55 × 99 + 55 = ________",
+    "media": {},
+    "options": [],
+    "answer": "5500",
+    "explanation": {
+      "exam_point": "乘法分配律逆用（隐含 ×1）",
+      "method": "遇到 a×99+a 时把单独的 a 写成 a×1，再提取相同因数 a。",
+      "steps": [
+        "把单独的 55 看作 55 × 1，找出相同因数 55。",
+        "逆用乘法分配律：55 × (99 + 1) = 55 × 100。",
+        "口算得出 5500。"
+      ],
+      "key_point": "最常见易错点：忘了 +1，误算成 99×a！"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "55 * 99 + 55 == 5500",
+    "answer_aliases": [
+      "5,500"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0118",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "分配律逆用",
+    "stem": "简便计算：30 × 31 + 30 × 69 = ________",
+    "media": {},
+    "options": [],
+    "answer": "3000",
+    "explanation": {
+      "exam_point": "乘法分配律逆用（提公因数）",
+      "method": "找出前后共有的因数提到括号外，剩下两数凑整相加。",
+      "steps": [
+        "观察两个乘法算式都有相同因数 30。",
+        "逆用乘法分配律提取 30：30 × (31 + 69) = 30 × 100。",
+        "口算得出 3000。"
+      ],
+      "key_point": "公式：a×b + a×c = a×(b + c)。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "30 * 31 + 30 * 69 == 3000",
+    "answer_aliases": [
+      "3,000"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0119",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 2,
+    "source_tag": "分配律逆用",
+    "stem": "简便计算：43 × 77 + 43 × 23 = ________",
+    "media": {},
+    "options": [],
+    "answer": "4300",
+    "explanation": {
+      "exam_point": "乘法分配律逆用（提公因数）",
+      "method": "找出前后共有的因数提到括号外，剩下两数凑整相加。",
+      "steps": [
+        "观察两个乘法算式都有相同因数 43。",
+        "逆用乘法分配律提取 43：43 × (77 + 23) = 43 × 100。",
+        "口算得出 4300。"
+      ],
+      "key_point": "公式：a×b + a×c = a×(b + c)。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "43 * 77 + 43 * 23 == 4300",
+    "answer_aliases": [
+      "4,300"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0120",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u3_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "多位数简便运算",
+    "knowledge_point_ids": [
+      "math_g4a_u3_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 3,
+    "source_tag": "分配律逆用·补1",
+    "stem": "简便计算：35 × 99 + 35 = ________",
+    "media": {},
+    "options": [],
+    "answer": "3500",
+    "explanation": {
+      "exam_point": "乘法分配律逆用（隐含 ×1）",
+      "method": "遇到 a×99+a 时把单独的 a 写成 a×1，再提取相同因数 a。",
+      "steps": [
+        "把单独的 35 看作 35 × 1，找出相同因数 35。",
+        "逆用乘法分配律：35 × (99 + 1) = 35 × 100。",
+        "口算得出 3500。"
+      ],
+      "key_point": "最常见易错点：忘了 +1，误算成 99×a！"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "35 * 99 + 35 == 3500",
+    "answer_aliases": [
+      "3,500"
+    ]
+  },
+  {
+    "id": "q_math_g4a_fc_0121",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u1_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "万以上数的认识",
+    "knowledge_point_ids": [
+      "math_g4a_u1_kp03"
+    ],
+    "q_type": "single_choice",
+    "difficulty": 2,
+    "source_tag": "省略亿位近似",
+    "stem": "把 8900530000 省略亿位后面的尾数，约是（  ）。",
+    "media": {},
+    "options": [
+      {
+        "key": "A",
+        "text": "79 亿"
+      },
+      {
+        "key": "B",
+        "text": "109 亿"
+      },
+      {
+        "key": "C",
+        "text": "89 亿"
+      },
+      {
+        "key": "D",
+        "text": "88 亿"
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "exam_point": "亿以上数的四舍五入（求近似数）",
+      "method": "省略亿位尾数只看千万位数字：≥5 进 1，<5 舍去。",
+      "steps": [
+        "先分级找出亿位：89 亿，千万位数字是 0。",
+        "因为 0 < 5，直接舍去尾数。",
+        "约等于 89 亿。"
+      ],
+      "key_point": "省略哪一位后面的尾数，就只看它右边紧挨着的那一位！"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "((8900530000 + 50000000) // 100000000) == 89"
+  },
+  {
+    "id": "q_math_g4a_fc_0122",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u1_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "万以上数的认识",
+    "knowledge_point_ids": [
+      "math_g4a_u1_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 1,
+    "source_tag": "十进制换算",
+    "stem": "55 亿里面有 ________ 个一千万。",
+    "media": {},
+    "options": [],
+    "answer": "550",
+    "explanation": {
+      "exam_point": "十进制计数法与相邻计数单位进率",
+      "method": "一亿 = 10 个一千万，用亿数直接乘 10。",
+      "steps": [
+        "相邻两个计数单位之间的进率都是 10，即 1 亿 = 10 个一千万。",
+        "所以 55 亿 = 55 × 10 = 550（个）一千万。"
+      ],
+      "key_point": "数清亿和千万之间隔几级：亿→千万是 1 级，进率为 10。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "55 * 10 == 550"
+  },
+  {
+    "id": "q_math_g4a_fc_0123",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u1_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "万以上数的认识",
+    "knowledge_point_ids": [
+      "math_g4a_u1_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 1,
+    "source_tag": "整亿改写",
+    "stem": "把 4100000000 改写成用“亿”作单位的数是 ________ 亿。",
+    "media": {},
+    "options": [],
+    "answer": "41",
+    "explanation": {
+      "exam_point": "整亿数的改写",
+      "method": "去掉末尾 8 个 0（个级 4 个 + 万级 4 个），添上“亿”字。",
+      "steps": [
+        "从右向左每 4 位分一级：41 | 0000 | 0000。",
+        "去掉个级和万级共 8 个 0，改写为 41 亿（用“=”号连接）。"
+      ],
+      "key_point": "改写不改变数的大小用“=”，近似数改变大小用“≈”。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "4100000000 // 100000000 == 41"
+  },
+  {
+    "id": "q_math_g4a_fc_0124",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u1_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "万以上数的认识",
+    "knowledge_point_ids": [
+      "math_g4a_u1_kp03"
+    ],
+    "q_type": "single_choice",
+    "difficulty": 2,
+    "source_tag": "省略亿位近似",
+    "stem": "把 1050920000 省略亿位后面的尾数，约是（  ）。",
+    "media": {},
+    "options": [
+      {
+        "key": "A",
+        "text": "10 亿"
+      },
+      {
+        "key": "B",
+        "text": "11 亿"
+      },
+      {
+        "key": "C",
+        "text": "31 亿"
+      },
+      {
+        "key": "D",
+        "text": "12 亿"
+      }
+    ],
+    "answer": "B",
+    "explanation": {
+      "exam_point": "亿以上数的四舍五入（求近似数）",
+      "method": "省略亿位尾数只看千万位数字：≥5 进 1，<5 舍去。",
+      "steps": [
+        "先分级找出亿位：10 亿，千万位数字是 5。",
+        "因为 5 ≥ 5，向亿位进 1。",
+        "约等于 11 亿。"
+      ],
+      "key_point": "省略哪一位后面的尾数，就只看它右边紧挨着的那一位！"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "((1050920000 + 50000000) // 100000000) == 11"
+  },
+  {
+    "id": "q_math_g4a_fc_0125",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u1_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "万以上数的认识",
+    "knowledge_point_ids": [
+      "math_g4a_u1_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 1,
+    "source_tag": "十进制换算",
+    "stem": "42 亿里面有 ________ 个一千万。",
+    "media": {},
+    "options": [],
+    "answer": "420",
+    "explanation": {
+      "exam_point": "十进制计数法与相邻计数单位进率",
+      "method": "一亿 = 10 个一千万，用亿数直接乘 10。",
+      "steps": [
+        "相邻两个计数单位之间的进率都是 10，即 1 亿 = 10 个一千万。",
+        "所以 42 亿 = 42 × 10 = 420（个）一千万。"
+      ],
+      "key_point": "数清亿和千万之间隔几级：亿→千万是 1 级，进率为 10。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "42 * 10 == 420"
+  },
+  {
+    "id": "q_math_g4a_fc_0126",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u1_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "万以上数的认识",
+    "knowledge_point_ids": [
+      "math_g4a_u1_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 1,
+    "source_tag": "整亿改写",
+    "stem": "把 2700000000 改写成用“亿”作单位的数是 ________ 亿。",
+    "media": {},
+    "options": [],
+    "answer": "27",
+    "explanation": {
+      "exam_point": "整亿数的改写",
+      "method": "去掉末尾 8 个 0（个级 4 个 + 万级 4 个），添上“亿”字。",
+      "steps": [
+        "从右向左每 4 位分一级：27 | 0000 | 0000。",
+        "去掉个级和万级共 8 个 0，改写为 27 亿（用“=”号连接）。"
+      ],
+      "key_point": "改写不改变数的大小用“=”，近似数改变大小用“≈”。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "2700000000 // 100000000 == 27"
+  },
+  {
+    "id": "q_math_g4a_fc_0127",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u1_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "万以上数的认识",
+    "knowledge_point_ids": [
+      "math_g4a_u1_kp03"
+    ],
+    "q_type": "single_choice",
+    "difficulty": 2,
+    "source_tag": "省略亿位近似",
+    "stem": "把 3760560000 省略亿位后面的尾数，约是（  ）。",
+    "media": {},
+    "options": [
+      {
+        "key": "A",
+        "text": "28 亿"
+      },
+      {
+        "key": "B",
+        "text": "39 亿"
+      },
+      {
+        "key": "C",
+        "text": "38 亿"
+      },
+      {
+        "key": "D",
+        "text": "138 亿"
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "exam_point": "亿以上数的四舍五入（求近似数）",
+      "method": "省略亿位尾数只看千万位数字：≥5 进 1，<5 舍去。",
+      "steps": [
+        "先分级找出亿位：37 亿，千万位数字是 6。",
+        "因为 6 ≥ 5，向亿位进 1。",
+        "约等于 38 亿。"
+      ],
+      "key_point": "省略哪一位后面的尾数，就只看它右边紧挨着的那一位！"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "((3760560000 + 50000000) // 100000000) == 38"
+  },
+  {
+    "id": "q_math_g4a_fc_0128",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u1_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "万以上数的认识",
+    "knowledge_point_ids": [
+      "math_g4a_u1_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 1,
+    "source_tag": "十进制换算",
+    "stem": "74 亿里面有 ________ 个一千万。",
+    "media": {},
+    "options": [],
+    "answer": "740",
+    "explanation": {
+      "exam_point": "十进制计数法与相邻计数单位进率",
+      "method": "一亿 = 10 个一千万，用亿数直接乘 10。",
+      "steps": [
+        "相邻两个计数单位之间的进率都是 10，即 1 亿 = 10 个一千万。",
+        "所以 74 亿 = 74 × 10 = 740（个）一千万。"
+      ],
+      "key_point": "数清亿和千万之间隔几级：亿→千万是 1 级，进率为 10。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "74 * 10 == 740"
+  },
+  {
+    "id": "q_math_g4a_fc_0129",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u1_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "万以上数的认识",
+    "knowledge_point_ids": [
+      "math_g4a_u1_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 1,
+    "source_tag": "整亿改写",
+    "stem": "把 8200000000 改写成用“亿”作单位的数是 ________ 亿。",
+    "media": {},
+    "options": [],
+    "answer": "82",
+    "explanation": {
+      "exam_point": "整亿数的改写",
+      "method": "去掉末尾 8 个 0（个级 4 个 + 万级 4 个），添上“亿”字。",
+      "steps": [
+        "从右向左每 4 位分一级：82 | 0000 | 0000。",
+        "去掉个级和万级共 8 个 0，改写为 82 亿（用“=”号连接）。"
+      ],
+      "key_point": "改写不改变数的大小用“=”，近似数改变大小用“≈”。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "8200000000 // 100000000 == 82"
+  },
+  {
+    "id": "q_math_g4a_fc_0130",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u1_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "万以上数的认识",
+    "knowledge_point_ids": [
+      "math_g4a_u1_kp03"
+    ],
+    "q_type": "single_choice",
+    "difficulty": 2,
+    "source_tag": "省略亿位近似",
+    "stem": "把 8100390000 省略亿位后面的尾数，约是（  ）。",
+    "media": {},
+    "options": [
+      {
+        "key": "A",
+        "text": "91 亿"
+      },
+      {
+        "key": "B",
+        "text": "181 亿"
+      },
+      {
+        "key": "C",
+        "text": "81 亿"
+      },
+      {
+        "key": "D",
+        "text": "82 亿"
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "exam_point": "亿以上数的四舍五入（求近似数）",
+      "method": "省略亿位尾数只看千万位数字：≥5 进 1，<5 舍去。",
+      "steps": [
+        "先分级找出亿位：81 亿，千万位数字是 0。",
+        "因为 0 < 5，直接舍去尾数。",
+        "约等于 81 亿。"
+      ],
+      "key_point": "省略哪一位后面的尾数，就只看它右边紧挨着的那一位！"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "((8100390000 + 50000000) // 100000000) == 81"
+  },
+  {
+    "id": "q_math_g4a_fc_0131",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u1_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "万以上数的认识",
+    "knowledge_point_ids": [
+      "math_g4a_u1_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 1,
+    "source_tag": "十进制换算",
+    "stem": "66 亿里面有 ________ 个一千万。",
+    "media": {},
+    "options": [],
+    "answer": "660",
+    "explanation": {
+      "exam_point": "十进制计数法与相邻计数单位进率",
+      "method": "一亿 = 10 个一千万，用亿数直接乘 10。",
+      "steps": [
+        "相邻两个计数单位之间的进率都是 10，即 1 亿 = 10 个一千万。",
+        "所以 66 亿 = 66 × 10 = 660（个）一千万。"
+      ],
+      "key_point": "数清亿和千万之间隔几级：亿→千万是 1 级，进率为 10。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "66 * 10 == 660"
+  },
+  {
+    "id": "q_math_g4a_fc_0132",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u1_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "万以上数的认识",
+    "knowledge_point_ids": [
+      "math_g4a_u1_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 1,
+    "source_tag": "整亿改写",
+    "stem": "把 7500000000 改写成用“亿”作单位的数是 ________ 亿。",
+    "media": {},
+    "options": [],
+    "answer": "75",
+    "explanation": {
+      "exam_point": "整亿数的改写",
+      "method": "去掉末尾 8 个 0（个级 4 个 + 万级 4 个），添上“亿”字。",
+      "steps": [
+        "从右向左每 4 位分一级：75 | 0000 | 0000。",
+        "去掉个级和万级共 8 个 0，改写为 75 亿（用“=”号连接）。"
+      ],
+      "key_point": "改写不改变数的大小用“=”，近似数改变大小用“≈”。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "7500000000 // 100000000 == 75"
+  },
+  {
+    "id": "q_math_g4a_fc_0133",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u1_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "万以上数的认识",
+    "knowledge_point_ids": [
+      "math_g4a_u1_kp03"
+    ],
+    "q_type": "single_choice",
+    "difficulty": 2,
+    "source_tag": "省略亿位近似",
+    "stem": "把 3870650000 省略亿位后面的尾数，约是（  ）。",
+    "media": {},
+    "options": [
+      {
+        "key": "A",
+        "text": "39 亿"
+      },
+      {
+        "key": "B",
+        "text": "59 亿"
+      },
+      {
+        "key": "C",
+        "text": "38 亿"
+      },
+      {
+        "key": "D",
+        "text": "19 亿"
+      }
+    ],
+    "answer": "A",
+    "explanation": {
+      "exam_point": "亿以上数的四舍五入（求近似数）",
+      "method": "省略亿位尾数只看千万位数字：≥5 进 1，<5 舍去。",
+      "steps": [
+        "先分级找出亿位：38 亿，千万位数字是 7。",
+        "因为 7 ≥ 5，向亿位进 1。",
+        "约等于 39 亿。"
+      ],
+      "key_point": "省略哪一位后面的尾数，就只看它右边紧挨着的那一位！"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "((3870650000 + 50000000) // 100000000) == 39"
+  },
+  {
+    "id": "q_math_g4a_fc_0134",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u1_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "万以上数的认识",
+    "knowledge_point_ids": [
+      "math_g4a_u1_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 1,
+    "source_tag": "十进制换算",
+    "stem": "55 亿里面有 ________ 个一千万。",
+    "media": {},
+    "options": [],
+    "answer": "550",
+    "explanation": {
+      "exam_point": "十进制计数法与相邻计数单位进率",
+      "method": "一亿 = 10 个一千万，用亿数直接乘 10。",
+      "steps": [
+        "相邻两个计数单位之间的进率都是 10，即 1 亿 = 10 个一千万。",
+        "所以 55 亿 = 55 × 10 = 550（个）一千万。"
+      ],
+      "key_point": "数清亿和千万之间隔几级：亿→千万是 1 级，进率为 10。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "55 * 10 == 550"
+  },
+  {
+    "id": "q_math_g4a_fc_0135",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u1_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "万以上数的认识",
+    "knowledge_point_ids": [
+      "math_g4a_u1_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 1,
+    "source_tag": "整亿改写",
+    "stem": "把 4800000000 改写成用“亿”作单位的数是 ________ 亿。",
+    "media": {},
+    "options": [],
+    "answer": "48",
+    "explanation": {
+      "exam_point": "整亿数的改写",
+      "method": "去掉末尾 8 个 0（个级 4 个 + 万级 4 个），添上“亿”字。",
+      "steps": [
+        "从右向左每 4 位分一级：48 | 0000 | 0000。",
+        "去掉个级和万级共 8 个 0，改写为 48 亿（用“=”号连接）。"
+      ],
+      "key_point": "改写不改变数的大小用“=”，近似数改变大小用“≈”。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "4800000000 // 100000000 == 48"
+  },
+  {
+    "id": "q_math_g4a_fc_0136",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u1_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "万以上数的认识",
+    "knowledge_point_ids": [
+      "math_g4a_u1_kp03"
+    ],
+    "q_type": "single_choice",
+    "difficulty": 2,
+    "source_tag": "省略亿位近似",
+    "stem": "把 1850000000 省略亿位后面的尾数，约是（  ）。",
+    "media": {},
+    "options": [
+      {
+        "key": "A",
+        "text": "18 亿"
+      },
+      {
+        "key": "B",
+        "text": "39 亿"
+      },
+      {
+        "key": "C",
+        "text": "20 亿"
+      },
+      {
+        "key": "D",
+        "text": "19 亿"
+      }
+    ],
+    "answer": "D",
+    "explanation": {
+      "exam_point": "亿以上数的四舍五入（求近似数）",
+      "method": "省略亿位尾数只看千万位数字：≥5 进 1，<5 舍去。",
+      "steps": [
+        "先分级找出亿位：18 亿，千万位数字是 5。",
+        "因为 5 ≥ 5，向亿位进 1。",
+        "约等于 19 亿。"
+      ],
+      "key_point": "省略哪一位后面的尾数，就只看它右边紧挨着的那一位！"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "((1850000000 + 50000000) // 100000000) == 19"
+  },
+  {
+    "id": "q_math_g4a_fc_0137",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u1_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "万以上数的认识",
+    "knowledge_point_ids": [
+      "math_g4a_u1_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 1,
+    "source_tag": "十进制换算",
+    "stem": "17 亿里面有 ________ 个一千万。",
+    "media": {},
+    "options": [],
+    "answer": "170",
+    "explanation": {
+      "exam_point": "十进制计数法与相邻计数单位进率",
+      "method": "一亿 = 10 个一千万，用亿数直接乘 10。",
+      "steps": [
+        "相邻两个计数单位之间的进率都是 10，即 1 亿 = 10 个一千万。",
+        "所以 17 亿 = 17 × 10 = 170（个）一千万。"
+      ],
+      "key_point": "数清亿和千万之间隔几级：亿→千万是 1 级，进率为 10。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "17 * 10 == 170"
+  },
+  {
+    "id": "q_math_g4a_fc_0138",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u1_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "万以上数的认识",
+    "knowledge_point_ids": [
+      "math_g4a_u1_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 1,
+    "source_tag": "整亿改写",
+    "stem": "把 1100000000 改写成用“亿”作单位的数是 ________ 亿。",
+    "media": {},
+    "options": [],
+    "answer": "11",
+    "explanation": {
+      "exam_point": "整亿数的改写",
+      "method": "去掉末尾 8 个 0（个级 4 个 + 万级 4 个），添上“亿”字。",
+      "steps": [
+        "从右向左每 4 位分一级：11 | 0000 | 0000。",
+        "去掉个级和万级共 8 个 0，改写为 11 亿（用“=”号连接）。"
+      ],
+      "key_point": "改写不改变数的大小用“=”，近似数改变大小用“≈”。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "1100000000 // 100000000 == 11"
+  },
+  {
+    "id": "q_math_g4a_fc_0139",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u1_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "万以上数的认识",
+    "knowledge_point_ids": [
+      "math_g4a_u1_kp03"
+    ],
+    "q_type": "single_choice",
+    "difficulty": 2,
+    "source_tag": "省略亿位近似",
+    "stem": "把 880420000 省略亿位后面的尾数，约是（  ）。",
+    "media": {},
+    "options": [
+      {
+        "key": "A",
+        "text": "10 亿"
+      },
+      {
+        "key": "B",
+        "text": "109 亿"
+      },
+      {
+        "key": "C",
+        "text": "19 亿"
+      },
+      {
+        "key": "D",
+        "text": "9 亿"
+      }
+    ],
+    "answer": "D",
+    "explanation": {
+      "exam_point": "亿以上数的四舍五入（求近似数）",
+      "method": "省略亿位尾数只看千万位数字：≥5 进 1，<5 舍去。",
+      "steps": [
+        "先分级找出亿位：8 亿，千万位数字是 8。",
+        "因为 8 ≥ 5，向亿位进 1。",
+        "约等于 9 亿。"
+      ],
+      "key_point": "省略哪一位后面的尾数，就只看它右边紧挨着的那一位！"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "((880420000 + 50000000) // 100000000) == 9"
+  },
+  {
+    "id": "q_math_g4a_fc_0140",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u1_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "万以上数的认识",
+    "knowledge_point_ids": [
+      "math_g4a_u1_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 1,
+    "source_tag": "十进制换算",
+    "stem": "5 亿里面有 ________ 个一千万。",
+    "media": {},
+    "options": [],
+    "answer": "50",
+    "explanation": {
+      "exam_point": "十进制计数法与相邻计数单位进率",
+      "method": "一亿 = 10 个一千万，用亿数直接乘 10。",
+      "steps": [
+        "相邻两个计数单位之间的进率都是 10，即 1 亿 = 10 个一千万。",
+        "所以 5 亿 = 5 × 10 = 50（个）一千万。"
+      ],
+      "key_point": "数清亿和千万之间隔几级：亿→千万是 1 级，进率为 10。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "5 * 10 == 50"
+  },
+  {
+    "id": "q_math_g4a_fc_0141",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u1_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "万以上数的认识",
+    "knowledge_point_ids": [
+      "math_g4a_u1_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 1,
+    "source_tag": "整亿改写",
+    "stem": "把 6800000000 改写成用“亿”作单位的数是 ________ 亿。",
+    "media": {},
+    "options": [],
+    "answer": "68",
+    "explanation": {
+      "exam_point": "整亿数的改写",
+      "method": "去掉末尾 8 个 0（个级 4 个 + 万级 4 个），添上“亿”字。",
+      "steps": [
+        "从右向左每 4 位分一级：68 | 0000 | 0000。",
+        "去掉个级和万级共 8 个 0，改写为 68 亿（用“=”号连接）。"
+      ],
+      "key_point": "改写不改变数的大小用“=”，近似数改变大小用“≈”。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "6800000000 // 100000000 == 68"
+  },
+  {
+    "id": "q_math_g4a_fc_0142",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u1_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "万以上数的认识",
+    "knowledge_point_ids": [
+      "math_g4a_u1_kp03"
+    ],
+    "q_type": "single_choice",
+    "difficulty": 2,
+    "source_tag": "省略亿位近似",
+    "stem": "把 1100000000 省略亿位后面的尾数，约是（  ）。",
+    "media": {},
+    "options": [
+      {
+        "key": "A",
+        "text": "1 亿"
+      },
+      {
+        "key": "B",
+        "text": "12 亿"
+      },
+      {
+        "key": "C",
+        "text": "10 亿"
+      },
+      {
+        "key": "D",
+        "text": "11 亿"
+      }
+    ],
+    "answer": "D",
+    "explanation": {
+      "exam_point": "亿以上数的四舍五入（求近似数）",
+      "method": "省略亿位尾数只看千万位数字：≥5 进 1，<5 舍去。",
+      "steps": [
+        "先分级找出亿位：11 亿，千万位数字是 0。",
+        "因为 0 < 5，直接舍去尾数。",
+        "约等于 11 亿。"
+      ],
+      "key_point": "省略哪一位后面的尾数，就只看它右边紧挨着的那一位！"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "((1100000000 + 50000000) // 100000000) == 11"
+  },
+  {
+    "id": "q_math_g4a_fc_0143",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u1_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "万以上数的认识",
+    "knowledge_point_ids": [
+      "math_g4a_u1_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 1,
+    "source_tag": "十进制换算",
+    "stem": "57 亿里面有 ________ 个一千万。",
+    "media": {},
+    "options": [],
+    "answer": "570",
+    "explanation": {
+      "exam_point": "十进制计数法与相邻计数单位进率",
+      "method": "一亿 = 10 个一千万，用亿数直接乘 10。",
+      "steps": [
+        "相邻两个计数单位之间的进率都是 10，即 1 亿 = 10 个一千万。",
+        "所以 57 亿 = 57 × 10 = 570（个）一千万。"
+      ],
+      "key_point": "数清亿和千万之间隔几级：亿→千万是 1 级，进率为 10。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "57 * 10 == 570"
+  },
+  {
+    "id": "q_math_g4a_fc_0144",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u1_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "万以上数的认识",
+    "knowledge_point_ids": [
+      "math_g4a_u1_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 1,
+    "source_tag": "整亿改写",
+    "stem": "把 5800000000 改写成用“亿”作单位的数是 ________ 亿。",
+    "media": {},
+    "options": [],
+    "answer": "58",
+    "explanation": {
+      "exam_point": "整亿数的改写",
+      "method": "去掉末尾 8 个 0（个级 4 个 + 万级 4 个），添上“亿”字。",
+      "steps": [
+        "从右向左每 4 位分一级：58 | 0000 | 0000。",
+        "去掉个级和万级共 8 个 0，改写为 58 亿（用“=”号连接）。"
+      ],
+      "key_point": "改写不改变数的大小用“=”，近似数改变大小用“≈”。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "5800000000 // 100000000 == 58"
+  },
+  {
+    "id": "q_math_g4a_fc_0145",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u1_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "万以上数的认识",
+    "knowledge_point_ids": [
+      "math_g4a_u1_kp03"
+    ],
+    "q_type": "single_choice",
+    "difficulty": 2,
+    "source_tag": "省略亿位近似",
+    "stem": "把 8420900000 省略亿位后面的尾数，约是（  ）。",
+    "media": {},
+    "options": [
+      {
+        "key": "A",
+        "text": "94 亿"
+      },
+      {
+        "key": "B",
+        "text": "84 亿"
+      },
+      {
+        "key": "C",
+        "text": "85 亿"
+      },
+      {
+        "key": "D",
+        "text": "64 亿"
+      }
+    ],
+    "answer": "B",
+    "explanation": {
+      "exam_point": "亿以上数的四舍五入（求近似数）",
+      "method": "省略亿位尾数只看千万位数字：≥5 进 1，<5 舍去。",
+      "steps": [
+        "先分级找出亿位：84 亿，千万位数字是 2。",
+        "因为 2 < 5，直接舍去尾数。",
+        "约等于 84 亿。"
+      ],
+      "key_point": "省略哪一位后面的尾数，就只看它右边紧挨着的那一位！"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "((8420900000 + 50000000) // 100000000) == 84"
+  },
+  {
+    "id": "q_math_g4a_fc_0146",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u1_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "万以上数的认识",
+    "knowledge_point_ids": [
+      "math_g4a_u1_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 1,
+    "source_tag": "十进制换算",
+    "stem": "72 亿里面有 ________ 个一千万。",
+    "media": {},
+    "options": [],
+    "answer": "720",
+    "explanation": {
+      "exam_point": "十进制计数法与相邻计数单位进率",
+      "method": "一亿 = 10 个一千万，用亿数直接乘 10。",
+      "steps": [
+        "相邻两个计数单位之间的进率都是 10，即 1 亿 = 10 个一千万。",
+        "所以 72 亿 = 72 × 10 = 720（个）一千万。"
+      ],
+      "key_point": "数清亿和千万之间隔几级：亿→千万是 1 级，进率为 10。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "72 * 10 == 720"
+  },
+  {
+    "id": "q_math_g4a_fc_0147",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u1_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "万以上数的认识",
+    "knowledge_point_ids": [
+      "math_g4a_u1_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 1,
+    "source_tag": "整亿改写",
+    "stem": "把 7200000000 改写成用“亿”作单位的数是 ________ 亿。",
+    "media": {},
+    "options": [],
+    "answer": "72",
+    "explanation": {
+      "exam_point": "整亿数的改写",
+      "method": "去掉末尾 8 个 0（个级 4 个 + 万级 4 个），添上“亿”字。",
+      "steps": [
+        "从右向左每 4 位分一级：72 | 0000 | 0000。",
+        "去掉个级和万级共 8 个 0，改写为 72 亿（用“=”号连接）。"
+      ],
+      "key_point": "改写不改变数的大小用“=”，近似数改变大小用“≈”。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "7200000000 // 100000000 == 72"
+  },
+  {
+    "id": "q_math_g4a_fc_0148",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u1_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "万以上数的认识",
+    "knowledge_point_ids": [
+      "math_g4a_u1_kp03"
+    ],
+    "q_type": "single_choice",
+    "difficulty": 2,
+    "source_tag": "省略亿位近似",
+    "stem": "把 8520580000 省略亿位后面的尾数，约是（  ）。",
+    "media": {},
+    "options": [
+      {
+        "key": "A",
+        "text": "105 亿"
+      },
+      {
+        "key": "B",
+        "text": "75 亿"
+      },
+      {
+        "key": "C",
+        "text": "85 亿"
+      },
+      {
+        "key": "D",
+        "text": "65 亿"
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "exam_point": "亿以上数的四舍五入（求近似数）",
+      "method": "省略亿位尾数只看千万位数字：≥5 进 1，<5 舍去。",
+      "steps": [
+        "先分级找出亿位：85 亿，千万位数字是 2。",
+        "因为 2 < 5，直接舍去尾数。",
+        "约等于 85 亿。"
+      ],
+      "key_point": "省略哪一位后面的尾数，就只看它右边紧挨着的那一位！"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "((8520580000 + 50000000) // 100000000) == 85"
+  },
+  {
+    "id": "q_math_g4a_fc_0149",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u1_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "万以上数的认识",
+    "knowledge_point_ids": [
+      "math_g4a_u1_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 1,
+    "source_tag": "十进制换算",
+    "stem": "21 亿里面有 ________ 个一千万。",
+    "media": {},
+    "options": [],
+    "answer": "210",
+    "explanation": {
+      "exam_point": "十进制计数法与相邻计数单位进率",
+      "method": "一亿 = 10 个一千万，用亿数直接乘 10。",
+      "steps": [
+        "相邻两个计数单位之间的进率都是 10，即 1 亿 = 10 个一千万。",
+        "所以 21 亿 = 21 × 10 = 210（个）一千万。"
+      ],
+      "key_point": "数清亿和千万之间隔几级：亿→千万是 1 级，进率为 10。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "21 * 10 == 210"
+  },
+  {
+    "id": "q_math_g4a_fc_0150",
+    "edition_id": "renjiao_2026_math",
+    "node_id": "math_g4a_u1_l3",
+    "grade": 4,
+    "semester": "up",
+    "subject": "math",
+    "topic": "万以上数的认识",
+    "knowledge_point_ids": [
+      "math_g4a_u1_kp03"
+    ],
+    "q_type": "fill_blank",
+    "difficulty": 1,
+    "source_tag": "整亿改写",
+    "stem": "把 500000000 改写成用“亿”作单位的数是 ________ 亿。",
+    "media": {},
+    "options": [],
+    "answer": "5",
+    "explanation": {
+      "exam_point": "整亿数的改写",
+      "method": "去掉末尾 8 个 0（个级 4 个 + 万级 4 个），添上“亿”字。",
+      "steps": [
+        "从右向左每 4 位分一级：5 | 0000 | 0000。",
+        "去掉个级和万级共 8 个 0，改写为 5 亿（用“=”号连接）。"
+      ],
+      "key_point": "改写不改变数的大小用“=”，近似数改变大小用“≈”。"
+    },
+    "verified_by": "sympy",
+    "verify_expr": "500000000 // 100000000 == 5"
+  }
+]

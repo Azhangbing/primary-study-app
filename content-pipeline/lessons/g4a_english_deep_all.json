@@ -9,12 +9,40 @@
     "title": "语法专题 · 一般现在时（Simple Present Tense）",
     "summary": "四年级核心时态！掌握经常性动作的表达、频率副词（often/always/usually）及第三人称单数动词变化。",
     "difficulty": 2,
-    "tags": ["语法专题", "一般现在时", "高频考点"],
+    "tags": [
+      "语法专题",
+      "一般现在时",
+      "高频考点"
+    ],
     "blocks": [
-      { "type": "concept", "title": "一般现在时核心用法", "text": "表示经常、习惯性发生的动作或客观事实。\n常见时间标志词：often（经常）, always（总是）, usually（通常）, every day（每天）, on Sundays（每逢周日）。\n• 非三单主语（I / we / you / they）：动词用原形。例：We often read books together.\n• 三单主语（he / she / it / 单个人名）：动词要加 -s/-es！例：He often plays football." },
-      { "type": "tip", "text": "三单变化口诀：\n1. 一般直接加 s（play → plays, read → reads）\n2. s/x/ch/sh/o 结尾加 es（go → goes, wash → washes, watch → watches）\n3. 辅音字母+y 变 y 为 i 加 es（study → studies）\n4. 特殊变化：have → has！" },
-      { "type": "example", "stem": "Tom ______ (watch) TV every evening, and his parents ______ (read) books.", "steps": ["时间标志 every evening 说明是一般现在时。", "Tom 是第三人称单数，watch 以 ch 结尾变 watches。", "his parents 是复数，read 用原形。"], "answer": "watches; read" },
-      { "type": "pitfall", "text": "否定句和疑问句加了 doesn't / Does 之后，后面动词必须变回原形！例：He doesn't play（不能写 plays！）。" }
+      {
+        "type": "concept",
+        "title": "一般现在时核心用法",
+        "text": "表示经常、习惯性发生的动作或客观事实。\n常见时间标志词：often（经常）, always（总是）, usually（通常）, every day（每天）, on Sundays（每逢周日）。\n• 非三单主语（I / we / you / they）：动词用原形。例：We often read books together.\n• 三单主语（he / she / it / 单个人名）：动词要加 -s/-es！例：He often plays football."
+      },
+      {
+        "type": "tip",
+        "text": "三单变化口诀：\n1. 一般直接加 s（play → plays, read → reads）\n2. s/x/ch/sh/o 结尾加 es（go → goes, wash → washes, watch → watches）\n3. 辅音字母+y 变 y 为 i 加 es（study → studies）\n4. 特殊变化：have → has！"
+      },
+      {
+        "type": "example",
+        "stem": "Tom ______ (watch) TV every evening, and his parents ______ (read) books.",
+        "steps": [
+          "时间标志 every evening 说明是一般现在时。",
+          "Tom 是第三人称单数，watch 以 ch 结尾变 watches。",
+          "his parents 是复数，read 用原形。"
+        ],
+        "answer": "watches; read"
+      },
+      {
+        "type": "pitfall",
+        "text": "否定句和疑问句加了 doesn't / Does 之后，后面动词必须变回原形！例：He doesn't play（不能写 plays！）。"
+      },
+      {
+        "type": "concept",
+        "title": "高频考点速查",
+        "text": "• 三单主语：he / she / it / 单个人名 / my father；\n• 动词三单变化：一般 +s；s/x/ch/sh/o +es；辅音+y 变 i +es；have→has；\n• 疑问/否定用助动词 does / doesn't，后面实义动词必须变回原形！"
+      }
     ]
   },
   {
@@ -27,10 +55,38 @@
     "title": "Unit 3B · There be 句型与场所活动",
     "summary": "彻底分清 There is 和 There are（就近原则），学会用 go to the ... to do ... 说明去场所做什么。",
     "difficulty": 2,
-    "tags": ["There be", "语法专题"],
+    "tags": [
+      "There be",
+      "语法专题"
+    ],
     "blocks": [
-      { "type": "concept", "title": "There is vs There are", "text": "• There is + 单数可数名词 / 不可数名词：There is a library near my home.\n• There are + 复数名词：There are two parks in my community.\n• 就近原则：哪个名词离 be 动词最近，就听它的！例：There is a book and two pens on the desk." },
-      { "type": "tip", "text": "场所活动固定搭配：\n• park → take a walk / fly a kite\n• library → read books\n• playground → play football / run\n• hospital → see a doctor" }
+      {
+        "type": "concept",
+        "title": "There is vs There are",
+        "text": "• There is + 单数可数名词 / 不可数名词：There is a library near my home.\n• There are + 复数名词：There are two parks in my community.\n• 就近原则：哪个名词离 be 动词最近，就听它的！例：There is a book and two pens on the desk."
+      },
+      {
+        "type": "tip",
+        "text": "场所活动固定搭配：\n• park → take a walk / fly a kite\n• library → read books\n• playground → play football / run\n• hospital → see a doctor"
+      },
+      {
+        "type": "pitfall",
+        "text": "易错对比：表示“某地有某物”必须用 There is/are，绝不能受中文影响写成 There have！"
+      },
+      {
+        "type": "example",
+        "stem": "There ______ two playgrounds in our community.",
+        "steps": [
+          "two playgrounds 是复数名词。",
+          "复数前面用 There are。"
+        ],
+        "answer": "are"
+      },
+      {
+        "type": "concept",
+        "title": "学霸考点清单",
+        "text": "• There is + 单数/不可数；There are + 复数；\n• “就近原则”：离 be 最近的名词决定单复数。"
+      }
     ]
   },
   {
@@ -43,11 +99,39 @@
     "title": "语法专题 · 现在进行时（Present Continuous）",
     "summary": "彻底掌握 am/is/are + 动词-ing 的结构、时间标志词与 -ing 变化规律，与一般现在时做清晰对比！",
     "difficulty": 2,
-    "tags": ["语法专题", "现在进行时", "高频考点"],
+    "tags": [
+      "语法专题",
+      "现在进行时",
+      "高频考点"
+    ],
     "blocks": [
-      { "type": "concept", "title": "现在进行时构成与标志词", "text": "表示说话这一刻“正在发生”的动作。\n公式：主语 + am / is / are + 动词-ing\n标志词：Look! / Listen! / now / right now / at the moment。\n• I am reading. | He/She/It is sweeping. | We/You/They are cleaning." },
-      { "type": "tip", "text": "动词 -ing 变化规则：\n1. 直接加 ing：read → reading, cook → cooking\n2. 不发音 e 结尾去 e 加 ing：make → making, write → writing, dance → dancing\n3. 重读闭音节双写尾字母加 ing：run → running, swim → swimming, sit → sitting" },
-      { "type": "pitfall", "text": "易错对比（常考混合题！）：\n• often / every day → 一般现在时（He cleans the room every day.）\n• Look! / now → 现在进行时（Look! He is cleaning the room.）\n千万不能漏掉 be 动词（写 He cleaning 是错的！）。" }
+      {
+        "type": "concept",
+        "title": "现在进行时构成与标志词",
+        "text": "表示说话这一刻“正在发生”的动作。\n公式：主语 + am / is / are + 动词-ing\n标志词：Look! / Listen! / now / right now / at the moment。\n• I am reading. | He/She/It is sweeping. | We/You/They are cleaning."
+      },
+      {
+        "type": "tip",
+        "text": "动词 -ing 变化规则：\n1. 直接加 ing：read → reading, cook → cooking\n2. 不发音 e 结尾去 e 加 ing：make → making, write → writing, dance → dancing\n3. 重读闭音节双写尾字母加 ing：run → running, swim → swimming, sit → sitting"
+      },
+      {
+        "type": "pitfall",
+        "text": "易错对比（常考混合题！）：\n• often / every day → 一般现在时（He cleans the room every day.）\n• Look! / now → 现在进行时（Look! He is cleaning the room.）\n千万不能漏掉 be 动词（写 He cleaning 是错的！）。"
+      },
+      {
+        "type": "example",
+        "stem": "Look! Tom ______ (run) in the park.",
+        "steps": [
+          "看到时间标志 Look! 确定是现在进行时 be + doing。",
+          "主语 Tom → is；run 为重读闭音节，双写 n 加 ing → running。"
+        ],
+        "answer": "is running"
+      },
+      {
+        "type": "concept",
+        "title": "学霸考点清单",
+        "text": "• 记住标志词：Look! / Listen! / now / right now；\n• 动词-ing 三大变化：直接 +ing、去 e +ing（make→making）、双写尾字母 +ing（run→running, swim→swimming）。"
+      }
     ]
   },
   {
@@ -60,15 +144,62 @@
     "title": "Unit 5B · 天气、温度与 can 的用法",
     "summary": "掌握 cold/cool/warm/hot 温度词与情态动词 can + 动词原形的表达。",
     "difficulty": 1,
-    "tags": ["情态动词can", "天气活动"],
+    "tags": [
+      "情态动词can",
+      "天气活动"
+    ],
     "blocks": [
-      { "type": "vocab", "items": [
-        { "word": "cold", "phonetic": "/kəʊld/", "meaning": "寒冷的", "example": "It's cold and snowy." },
-        { "word": "cool", "phonetic": "/kuːl/", "meaning": "凉爽的", "example": "It's cool in autumn." },
-        { "word": "warm", "phonetic": "/wɔːm/", "meaning": "温暖的", "example": "It's warm and sunny in spring." },
-        { "word": "hot", "phonetic": "/hɒt/", "meaning": "炎热的", "example": "It's hot in summer. I can swim." }
-      ]},
-      { "type": "tip", "text": "can 后面永远跟动词原形！没有三单变化：She can fly a kite.（不能写 She can flies!）" }
+      {
+        "type": "vocab",
+        "items": [
+          {
+            "word": "cold",
+            "phonetic": "/kəʊld/",
+            "meaning": "寒冷的",
+            "example": "It's cold and snowy."
+          },
+          {
+            "word": "cool",
+            "phonetic": "/kuːl/",
+            "meaning": "凉爽的",
+            "example": "It's cool in autumn."
+          },
+          {
+            "word": "warm",
+            "phonetic": "/wɔːm/",
+            "meaning": "温暖的",
+            "example": "It's warm and sunny in spring."
+          },
+          {
+            "word": "hot",
+            "phonetic": "/hɒt/",
+            "meaning": "炎热的",
+            "example": "It's hot in summer. I can swim."
+          }
+        ]
+      },
+      {
+        "type": "tip",
+        "text": "can 后面永远跟动词原形！没有三单变化：She can fly a kite.（不能写 She can flies!）"
+      },
+      {
+        "type": "pitfall",
+        "text": "温度词搭配：cold（冷）↔ hot（热）；cool（凉爽）↔ warm（温暖）。表示“我可以……”用 can + 动词原形。"
+      },
+      {
+        "type": "example",
+        "stem": "It's warm and sunny. We can ______ a kite.",
+        "steps": [
+          "warm and sunny 适合户外放风筝。",
+          "can 后面跟动词原形 fly。"
+        ],
+        "answer": "fly"
+      },
+      {
+        "type": "concept",
+        "title": "学霸考点清单",
+        "text": "• 结合天气合理建议活动与穿着（take an umbrella / wear a coat）。"
+      }
     ]
   },
   {
@@ -81,16 +212,63 @@
     "title": "Unit 6B · 四季表达与名词性物主代词",
     "summary": "分清 my/your/his/her 与 mine/yours/his/hers，熟练问答最喜欢的季节与衣物归属。",
     "difficulty": 2,
-    "tags": ["物主代词", "语法专题", "季节"],
+    "tags": [
+      "物主代词",
+      "语法专题",
+      "季节"
+    ],
     "blocks": [
-      { "type": "concept", "title": "形容词性 vs 名词性物主代词（高频必考）", "text": "• 后面【有名词】：my / your / his / her / our / their。例：This is my coat.\n• 后面【没名词】（自己顶一个名词）：mine / yours / his / hers / ours / theirs。例：This coat is mine." },
-      { "type": "vocab", "items": [
-        { "word": "spring", "phonetic": "/sprɪŋ/", "meaning": "春天", "example": "Spring is warm and green." },
-        { "word": "summer", "phonetic": "/ˈsʌmə/", "meaning": "夏天", "example": "I can swim in summer." },
-        { "word": "autumn", "phonetic": "/ˈɔːtəm/", "meaning": "秋天", "example": "Autumn is cool and golden." },
-        { "word": "winter", "phonetic": "/ˈwɪntə/", "meaning": "冬天", "example": "I wear a coat in winter." }
-      ]},
-      { "type": "pitfall", "text": "名词所有格表示“谁谁的”：Sarah's coat（Sarah的外套）、parents' room（父母复数的房间只加撇号）。" }
+      {
+        "type": "concept",
+        "title": "形容词性 vs 名词性物主代词（高频必考）",
+        "text": "• 后面【有名词】：my / your / his / her / our / their。例：This is my coat.\n• 后面【没名词】（自己顶一个名词）：mine / yours / his / hers / ours / theirs。例：This coat is mine."
+      },
+      {
+        "type": "vocab",
+        "items": [
+          {
+            "word": "spring",
+            "phonetic": "/sprɪŋ/",
+            "meaning": "春天",
+            "example": "Spring is warm and green."
+          },
+          {
+            "word": "summer",
+            "phonetic": "/ˈsʌmə/",
+            "meaning": "夏天",
+            "example": "I can swim in summer."
+          },
+          {
+            "word": "autumn",
+            "phonetic": "/ˈɔːtəm/",
+            "meaning": "秋天",
+            "example": "Autumn is cool and golden."
+          },
+          {
+            "word": "winter",
+            "phonetic": "/ˈwɪntə/",
+            "meaning": "冬天",
+            "example": "I wear a coat in winter."
+          }
+        ]
+      },
+      {
+        "type": "pitfall",
+        "text": "名词所有格表示“谁谁的”：Sarah's coat（Sarah的外套）、parents' room（父母复数的房间只加撇号）。"
+      },
+      {
+        "type": "tip",
+        "text": "物主代词黄金口诀：“有名则形，无名则名”——空格后有名词用 my/your/his/her/our/their；没名词直接放句末用 mine/yours/his/hers/ours/theirs。"
+      },
+      {
+        "type": "example",
+        "stem": "This is ______ coat. / This coat is ______.",
+        "steps": [
+          "第一句后面有名词 coat，填形容词性物主代词 my。",
+          "第二句后面无名词，填名词性物主代词 mine。"
+        ],
+        "answer": "my; mine"
+      }
     ]
   }
 ]

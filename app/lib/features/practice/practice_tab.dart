@@ -57,6 +57,7 @@ class PracticeTabState extends State<PracticeTab> {
     '说明方法与习作': (icon: '写', tag: '表达专项'),
     // 数学
     '三位数乘两位数': (icon: '乘', tag: '计算核心'),
+    '多位数简便运算': (icon: '简', tag: '巧算拓展'),
     '角的度量与分类': (icon: '角', tag: '几何基础'),
     '总价模型': (icon: '价', tag: '数量关系'),
     '路程模型': (icon: '路', tag: '数量关系'),
@@ -123,10 +124,10 @@ class PracticeTabState extends State<PracticeTab> {
         name: '计算专练',
         iconChar: '算',
         weight: '期末约 25–30%',
-        desc: '三位数乘两位数 / 积的变化规律',
+        desc: '三位数乘两位数 / 积的变化 / 简便运算',
         bg: Color(0xFFF1DED8),
         fg: Color(0xFF8D3322),
-        topics: ['三位数乘两位数', '积的变化规律'],
+        topics: ['三位数乘两位数', '多位数简便运算', '积的变化规律'],
       ),
       _ExamSection(
         name: '解决问题',
