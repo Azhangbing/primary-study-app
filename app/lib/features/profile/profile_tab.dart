@@ -24,7 +24,7 @@ class ProfileTabState extends State<ProfileTab> {
   Map<String, dynamic> _stats = const {'total': 0, 'accuracy': 0.0};
   Map<String, ({int qTotal, int attempts, int correct, int doneLessons, int totalLessons})>
       _overview = const {};
-  String _versionText = 'v0.6.0';
+  String _versionText = 'v0.9.0';
   int _totalQuestions = 0;
 
   @override
@@ -159,10 +159,14 @@ class ProfileTabState extends State<ProfileTab> {
             ),
             const SizedBox(height: 14),
 
-            // 严格 语 / 数 / 英 掌握概览
+            // 严格 语 / 数 / 英 掌握概览（统一暖纸细线风）
             Container(
               padding: const EdgeInsets.all(16),
-              decoration: AppColors.paperCard(radius: 20),
+              decoration: BoxDecoration(
+                color: AppColors.surface,
+                borderRadius: BorderRadius.circular(14),
+                border: Border.all(color: AppColors.border),
+              ),
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
@@ -184,9 +188,13 @@ class ProfileTabState extends State<ProfileTab> {
             ),
             const SizedBox(height: 14),
 
-            // 练习历史 & 设置入口
+            // 练习历史 & 设置入口（统一暖纸细线风）
             Container(
-              decoration: AppColors.paperCard(radius: 20),
+              decoration: BoxDecoration(
+                color: AppColors.surface,
+                borderRadius: BorderRadius.circular(14),
+                border: Border.all(color: AppColors.border),
+              ),
               child: Column(
                 children: [
                   ListTile(
@@ -221,11 +229,11 @@ class ProfileTabState extends State<ProfileTab> {
                       color: AppColors.textSecondary,
                     ),
                     title: const Text(
-                      '设置与检查更新',
+                      '设置、偏好与档案备份',
                       style: TextStyle(fontSize: 14, fontWeight: FontWeight.w700),
                     ),
                     subtitle: Text(
-                      '当前版本 $_versionText',
+                      '大字模式 · 英语慢速 · 换机备份 · $_versionText',
                       style: const TextStyle(fontSize: 12),
                     ),
                     trailing: const Icon(Icons.chevron_right_rounded),

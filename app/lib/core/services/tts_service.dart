@@ -1,22 +1,34 @@
 import 'package:flutter_tts/flutter_tts.dart';
 
+import 'app_prefs_service.dart';
+
 class TtsService {
   TtsService._();
   static final TtsService instance = TtsService._();
 
   final FlutterTts _tts = FlutterTts();
 
-  Future<void> speak(String text, {required String subject}) async {
-    final cleaned = text.replaceAll('_', ' ').trim();
+  Future<void> speak(
+    String text, {
+    required String subject,
+    bool? slowOverride,
+  }) async {
+    final cleaned = text
+        .replaceAll(RegExp(r'_{2,}'), ', ')
+        .replaceAll('_', ' ')
+        .replaceAll(RegExp(r'\s+'), ' ')
+        .trim();
     if (cleaned.isEmpty) return;
+    await AppPrefsService.instance.ensureLoaded();
+    final slow = slowOverride ?? AppPrefsService.instance.slowEnglish;
     try {
       await _tts.stop();
       if (subject == 'english') {
         await _tts.setLanguage('en-US');
-        await _tts.setSpeechRate(0.45);
+        await _tts.setSpeechRate(slow ? 0.35 : 0.46);
       } else {
         await _tts.setLanguage('zh-CN');
-        await _tts.setSpeechRate(0.5);
+        await _tts.setSpeechRate(slow ? 0.42 : 0.50);
       }
       await _tts.speak(cleaned);
     } catch (_) {

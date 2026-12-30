@@ -6485,51 +6485,6 @@
     "verified_by": "rule"
   },
   {
-    "id": "q_en_g4a_b_0159",
-    "edition_id": "pep_2026_en",
-    "node_id": "en_g4a_u1_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "english",
-    "topic": "冠词 a/an",
-    "knowledge_point_ids": [
-      "en_g4a_u1_kp01"
-    ],
-    "q_type": "single_choice",
-    "difficulty": 1,
-    "source_tag": "冠词填空",
-    "stem": "She wants ______ orange.",
-    "media": {
-      "audio_text": "She wants an orange."
-    },
-    "options": [
-      {
-        "key": "A",
-        "text": "a"
-      },
-      {
-        "key": "B",
-        "text": "an"
-      },
-      {
-        "key": "C",
-        "text": "the"
-      },
-      {
-        "key": "D",
-        "text": "/"
-      }
-    ],
-    "answer": "B",
-    "explanation": {
-      "steps": [
-        "orange 开头音素 /ɒ/ 是元音音素，用 an。"
-      ],
-      "key_point": "元音音素前用 an，辅音音素前用 a。"
-    },
-    "verified_by": "rule"
-  },
-  {
     "id": "q_en_g4a_b_0160",
     "edition_id": "pep_2026_en",
     "node_id": "en_g4a_u1_l1",
@@ -20765,34 +20720,6 @@
     "verified_by": "rule"
   },
   {
-    "id": "q_en_g4a_b_0513",
-    "edition_id": "pep_2026_en",
-    "node_id": "en_g4a_u4_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "english",
-    "topic": "现在进行时",
-    "knowledge_point_ids": [
-      "en_g4a_u4_kp02"
-    ],
-    "q_type": "fill_blank",
-    "difficulty": 2,
-    "source_tag": "动词-ing变形",
-    "stem": "写出动词 read 的 -ing 形式：________",
-    "media": {
-      "audio_text": "reading"
-    },
-    "options": [],
-    "answer": "reading",
-    "explanation": {
-      "steps": [
-        "read（读）的现在分词形式是 reading。"
-      ],
-      "key_point": "一般直接加 ing；去 e 加 ing；重读闭音节双写尾字母加 ing。"
-    },
-    "verified_by": "rule"
-  },
-  {
     "id": "q_en_g4a_b_0514",
     "edition_id": "pep_2026_en",
     "node_id": "en_g4a_u4_l1",
@@ -20861,34 +20788,6 @@
         "主语 We 搭配 be 动词 are，sweep（扫）→ sweeping。"
       ],
       "key_point": "现在进行时公式：am/is/are + 动词-ing，不能漏 be！"
-    },
-    "verified_by": "rule"
-  },
-  {
-    "id": "q_en_g4a_b_0516",
-    "edition_id": "pep_2026_en",
-    "node_id": "en_g4a_u4_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "english",
-    "topic": "现在进行时",
-    "knowledge_point_ids": [
-      "en_g4a_u4_kp02"
-    ],
-    "q_type": "fill_blank",
-    "difficulty": 2,
-    "source_tag": "动词-ing变形",
-    "stem": "写出动词 cook 的 -ing 形式：________",
-    "media": {
-      "audio_text": "cooking"
-    },
-    "options": [],
-    "answer": "cooking",
-    "explanation": {
-      "steps": [
-        "cook（做饭）的现在分词形式是 cooking。"
-      ],
-      "key_point": "一般直接加 ing；去 e 加 ing；重读闭音节双写尾字母加 ing。"
     },
     "verified_by": "rule"
   },
@@ -20965,34 +20864,6 @@
     "verified_by": "rule"
   },
   {
-    "id": "q_en_g4a_b_0519",
-    "edition_id": "pep_2026_en",
-    "node_id": "en_g4a_u4_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "english",
-    "topic": "现在进行时",
-    "knowledge_point_ids": [
-      "en_g4a_u4_kp02"
-    ],
-    "q_type": "fill_blank",
-    "difficulty": 2,
-    "source_tag": "动词-ing变形",
-    "stem": "写出动词 watch 的 -ing 形式：________",
-    "media": {
-      "audio_text": "watching"
-    },
-    "options": [],
-    "answer": "watching",
-    "explanation": {
-      "steps": [
-        "watch（看）的现在分词形式是 watching。"
-      ],
-      "key_point": "一般直接加 ing；去 e 加 ing；重读闭音节双写尾字母加 ing。"
-    },
-    "verified_by": "rule"
-  },
-  {
     "id": "q_en_g4a_b_0520",
     "edition_id": "pep_2026_en",
     "node_id": "en_g4a_u4_l1",
@@ -21061,34 +20932,6 @@
         "主语 Tom 搭配 be 动词 is，do（做）→ doing。"
       ],
       "key_point": "现在进行时公式：am/is/are + 动词-ing，不能漏 be！"
-    },
-    "verified_by": "rule"
-  },
-  {
-    "id": "q_en_g4a_b_0522",
-    "edition_id": "pep_2026_en",
-    "node_id": "en_g4a_u4_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "english",
-    "topic": "现在进行时",
-    "knowledge_point_ids": [
-      "en_g4a_u4_kp02"
-    ],
-    "q_type": "fill_blank",
-    "difficulty": 2,
-    "source_tag": "动词-ing变形",
-    "stem": "写出动词 study 的 -ing 形式：________",
-    "media": {
-      "audio_text": "studying"
-    },
-    "options": [],
-    "answer": "studying",
-    "explanation": {
-      "steps": [
-        "study（学习）的现在分词形式是 studying。"
-      ],
-      "key_point": "一般直接加 ing；去 e 加 ing；重读闭音节双写尾字母加 ing。"
     },
     "verified_by": "rule"
   },
@@ -21165,34 +21008,6 @@
     "verified_by": "rule"
   },
   {
-    "id": "q_en_g4a_b_0525",
-    "edition_id": "pep_2026_en",
-    "node_id": "en_g4a_u4_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "english",
-    "topic": "现在进行时",
-    "knowledge_point_ids": [
-      "en_g4a_u4_kp02"
-    ],
-    "q_type": "fill_blank",
-    "difficulty": 2,
-    "source_tag": "动词-ing变形",
-    "stem": "写出动词 swim 的 -ing 形式：________",
-    "media": {
-      "audio_text": "swimming"
-    },
-    "options": [],
-    "answer": "swimming",
-    "explanation": {
-      "steps": [
-        "swim（游泳）的现在分词形式是 swimming。"
-      ],
-      "key_point": "一般直接加 ing；去 e 加 ing；重读闭音节双写尾字母加 ing。"
-    },
-    "verified_by": "rule"
-  },
-  {
     "id": "q_en_g4a_b_0526",
     "edition_id": "pep_2026_en",
     "node_id": "en_g4a_u4_l1",
@@ -21261,34 +21076,6 @@
         "主语 He 搭配 be 动词 is，make（制作）→ making。"
       ],
       "key_point": "现在进行时公式：am/is/are + 动词-ing，不能漏 be！"
-    },
-    "verified_by": "rule"
-  },
-  {
-    "id": "q_en_g4a_b_0528",
-    "edition_id": "pep_2026_en",
-    "node_id": "en_g4a_u4_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "english",
-    "topic": "现在进行时",
-    "knowledge_point_ids": [
-      "en_g4a_u4_kp02"
-    ],
-    "q_type": "fill_blank",
-    "difficulty": 2,
-    "source_tag": "动词-ing变形",
-    "stem": "写出动词 write 的 -ing 形式：________",
-    "media": {
-      "audio_text": "writing"
-    },
-    "options": [],
-    "answer": "writing",
-    "explanation": {
-      "steps": [
-        "write（写）的现在分词形式是 writing。"
-      ],
-      "key_point": "一般直接加 ing；去 e 加 ing；重读闭音节双写尾字母加 ing。"
     },
     "verified_by": "rule"
   },
@@ -21365,34 +21152,6 @@
     "verified_by": "rule"
   },
   {
-    "id": "q_en_g4a_b_0531",
-    "edition_id": "pep_2026_en",
-    "node_id": "en_g4a_u4_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "english",
-    "topic": "现在进行时",
-    "knowledge_point_ids": [
-      "en_g4a_u4_kp02"
-    ],
-    "q_type": "fill_blank",
-    "difficulty": 2,
-    "source_tag": "动词-ing变形",
-    "stem": "写出动词 sing 的 -ing 形式：________",
-    "media": {
-      "audio_text": "singing"
-    },
-    "options": [],
-    "answer": "singing",
-    "explanation": {
-      "steps": [
-        "sing（唱歌）的现在分词形式是 singing。"
-      ],
-      "key_point": "一般直接加 ing；去 e 加 ing；重读闭音节双写尾字母加 ing。"
-    },
-    "verified_by": "rule"
-  },
-  {
     "id": "q_en_g4a_b_0532",
     "edition_id": "pep_2026_en",
     "node_id": "en_g4a_u4_l1",
@@ -21461,34 +21220,6 @@
         "主语 You 搭配 be 动词 are，wear（穿）→ wearing。"
       ],
       "key_point": "现在进行时公式：am/is/are + 动词-ing，不能漏 be！"
-    },
-    "verified_by": "rule"
-  },
-  {
-    "id": "q_en_g4a_b_0534",
-    "edition_id": "pep_2026_en",
-    "node_id": "en_g4a_u4_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "english",
-    "topic": "现在进行时",
-    "knowledge_point_ids": [
-      "en_g4a_u4_kp02"
-    ],
-    "q_type": "fill_blank",
-    "difficulty": 2,
-    "source_tag": "动词-ing变形",
-    "stem": "写出动词 play 的 -ing 形式：________",
-    "media": {
-      "audio_text": "playing"
-    },
-    "options": [],
-    "answer": "playing",
-    "explanation": {
-      "steps": [
-        "play（玩）的现在分词形式是 playing。"
-      ],
-      "key_point": "一般直接加 ing；去 e 加 ing；重读闭音节双写尾字母加 ing。"
     },
     "verified_by": "rule"
   },
@@ -21565,34 +21296,6 @@
     "verified_by": "rule"
   },
   {
-    "id": "q_en_g4a_b_0537",
-    "edition_id": "pep_2026_en",
-    "node_id": "en_g4a_u4_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "english",
-    "topic": "现在进行时",
-    "knowledge_point_ids": [
-      "en_g4a_u4_kp02"
-    ],
-    "q_type": "fill_blank",
-    "difficulty": 2,
-    "source_tag": "动词-ing变形",
-    "stem": "写出动词 sweep 的 -ing 形式：________",
-    "media": {
-      "audio_text": "sweeping"
-    },
-    "options": [],
-    "answer": "sweeping",
-    "explanation": {
-      "steps": [
-        "sweep（扫）的现在分词形式是 sweeping。"
-      ],
-      "key_point": "一般直接加 ing；去 e 加 ing；重读闭音节双写尾字母加 ing。"
-    },
-    "verified_by": "rule"
-  },
-  {
     "id": "q_en_g4a_b_0538",
     "edition_id": "pep_2026_en",
     "node_id": "en_g4a_u4_l1",
@@ -21661,34 +21364,6 @@
         "主语 We 搭配 be 动词 are，help（帮助）→ helping。"
       ],
       "key_point": "现在进行时公式：am/is/are + 动词-ing，不能漏 be！"
-    },
-    "verified_by": "rule"
-  },
-  {
-    "id": "q_en_g4a_b_0540",
-    "edition_id": "pep_2026_en",
-    "node_id": "en_g4a_u4_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "english",
-    "topic": "现在进行时",
-    "knowledge_point_ids": [
-      "en_g4a_u4_kp02"
-    ],
-    "q_type": "fill_blank",
-    "difficulty": 2,
-    "source_tag": "动词-ing变形",
-    "stem": "写出动词 wash 的 -ing 形式：________",
-    "media": {
-      "audio_text": "washing"
-    },
-    "options": [],
-    "answer": "washing",
-    "explanation": {
-      "steps": [
-        "wash（洗）的现在分词形式是 washing。"
-      ],
-      "key_point": "一般直接加 ing；去 e 加 ing；重读闭音节双写尾字母加 ing。"
     },
     "verified_by": "rule"
   },
@@ -21765,34 +21440,6 @@
     "verified_by": "rule"
   },
   {
-    "id": "q_en_g4a_b_0543",
-    "edition_id": "pep_2026_en",
-    "node_id": "en_g4a_u4_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "english",
-    "topic": "现在进行时",
-    "knowledge_point_ids": [
-      "en_g4a_u4_kp02"
-    ],
-    "q_type": "fill_blank",
-    "difficulty": 2,
-    "source_tag": "动词-ing变形",
-    "stem": "写出动词 do 的 -ing 形式：________",
-    "media": {
-      "audio_text": "doing"
-    },
-    "options": [],
-    "answer": "doing",
-    "explanation": {
-      "steps": [
-        "do（做）的现在分词形式是 doing。"
-      ],
-      "key_point": "一般直接加 ing；去 e 加 ing；重读闭音节双写尾字母加 ing。"
-    },
-    "verified_by": "rule"
-  },
-  {
     "id": "q_en_g4a_b_0544",
     "edition_id": "pep_2026_en",
     "node_id": "en_g4a_u4_l1",
@@ -21861,34 +21508,6 @@
         "主语 Tom 搭配 be 动词 is，fly（飞/放风筝）→ flying。"
       ],
       "key_point": "现在进行时公式：am/is/are + 动词-ing，不能漏 be！"
-    },
-    "verified_by": "rule"
-  },
-  {
-    "id": "q_en_g4a_b_0546",
-    "edition_id": "pep_2026_en",
-    "node_id": "en_g4a_u4_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "english",
-    "topic": "现在进行时",
-    "knowledge_point_ids": [
-      "en_g4a_u4_kp02"
-    ],
-    "q_type": "fill_blank",
-    "difficulty": 2,
-    "source_tag": "动词-ing变形",
-    "stem": "写出动词 run 的 -ing 形式：________",
-    "media": {
-      "audio_text": "running"
-    },
-    "options": [],
-    "answer": "running",
-    "explanation": {
-      "steps": [
-        "run（跑）的现在分词形式是 running。"
-      ],
-      "key_point": "一般直接加 ing；去 e 加 ing；重读闭音节双写尾字母加 ing。"
     },
     "verified_by": "rule"
   },
@@ -21965,34 +21584,6 @@
     "verified_by": "rule"
   },
   {
-    "id": "q_en_g4a_b_0549",
-    "edition_id": "pep_2026_en",
-    "node_id": "en_g4a_u4_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "english",
-    "topic": "现在进行时",
-    "knowledge_point_ids": [
-      "en_g4a_u4_kp02"
-    ],
-    "q_type": "fill_blank",
-    "difficulty": 2,
-    "source_tag": "动词-ing变形",
-    "stem": "写出动词 make 的 -ing 形式：________",
-    "media": {
-      "audio_text": "making"
-    },
-    "options": [],
-    "answer": "making",
-    "explanation": {
-      "steps": [
-        "make（制作）的现在分词形式是 making。"
-      ],
-      "key_point": "一般直接加 ing；去 e 加 ing；重读闭音节双写尾字母加 ing。"
-    },
-    "verified_by": "rule"
-  },
-  {
     "id": "q_en_g4a_b_0550",
     "edition_id": "pep_2026_en",
     "node_id": "en_g4a_u4_l1",
@@ -22061,34 +21652,6 @@
         "主语 He 搭配 be 动词 is，dance（跳舞）→ dancing。"
       ],
       "key_point": "现在进行时公式：am/is/are + 动词-ing，不能漏 be！"
-    },
-    "verified_by": "rule"
-  },
-  {
-    "id": "q_en_g4a_b_0552",
-    "edition_id": "pep_2026_en",
-    "node_id": "en_g4a_u4_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "english",
-    "topic": "现在进行时",
-    "knowledge_point_ids": [
-      "en_g4a_u4_kp02"
-    ],
-    "q_type": "fill_blank",
-    "difficulty": 2,
-    "source_tag": "动词-ing变形",
-    "stem": "写出动词 drive 的 -ing 形式：________",
-    "media": {
-      "audio_text": "driving"
-    },
-    "options": [],
-    "answer": "driving",
-    "explanation": {
-      "steps": [
-        "drive（驾驶）的现在分词形式是 driving。"
-      ],
-      "key_point": "一般直接加 ing；去 e 加 ing；重读闭音节双写尾字母加 ing。"
     },
     "verified_by": "rule"
   },
@@ -22165,34 +21728,6 @@
     "verified_by": "rule"
   },
   {
-    "id": "q_en_g4a_b_0555",
-    "edition_id": "pep_2026_en",
-    "node_id": "en_g4a_u4_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "english",
-    "topic": "现在进行时",
-    "knowledge_point_ids": [
-      "en_g4a_u4_kp02"
-    ],
-    "q_type": "fill_blank",
-    "difficulty": 2,
-    "source_tag": "动词-ing变形",
-    "stem": "写出动词 wear 的 -ing 形式：________",
-    "media": {
-      "audio_text": "wearing"
-    },
-    "options": [],
-    "answer": "wearing",
-    "explanation": {
-      "steps": [
-        "wear（穿）的现在分词形式是 wearing。"
-      ],
-      "key_point": "一般直接加 ing；去 e 加 ing；重读闭音节双写尾字母加 ing。"
-    },
-    "verified_by": "rule"
-  },
-  {
     "id": "q_en_g4a_b_0556",
     "edition_id": "pep_2026_en",
     "node_id": "en_g4a_u4_l1",
@@ -22261,34 +21796,6 @@
         "主语 You 搭配 be 动词 are，read（读）→ reading。"
       ],
       "key_point": "现在进行时公式：am/is/are + 动词-ing，不能漏 be！"
-    },
-    "verified_by": "rule"
-  },
-  {
-    "id": "q_en_g4a_b_0558",
-    "edition_id": "pep_2026_en",
-    "node_id": "en_g4a_u4_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "english",
-    "topic": "现在进行时",
-    "knowledge_point_ids": [
-      "en_g4a_u4_kp02"
-    ],
-    "q_type": "fill_blank",
-    "difficulty": 2,
-    "source_tag": "动词-ing变形",
-    "stem": "写出动词 clean 的 -ing 形式：________",
-    "media": {
-      "audio_text": "cleaning"
-    },
-    "options": [],
-    "answer": "cleaning",
-    "explanation": {
-      "steps": [
-        "clean（打扫）的现在分词形式是 cleaning。"
-      ],
-      "key_point": "一般直接加 ing；去 e 加 ing；重读闭音节双写尾字母加 ing。"
     },
     "verified_by": "rule"
   },
@@ -22365,34 +21872,6 @@
     "verified_by": "rule"
   },
   {
-    "id": "q_en_g4a_b_0561",
-    "edition_id": "pep_2026_en",
-    "node_id": "en_g4a_u4_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "english",
-    "topic": "现在进行时",
-    "knowledge_point_ids": [
-      "en_g4a_u4_kp02"
-    ],
-    "q_type": "fill_blank",
-    "difficulty": 2,
-    "source_tag": "动词-ing变形",
-    "stem": "写出动词 help 的 -ing 形式：________",
-    "media": {
-      "audio_text": "helping"
-    },
-    "options": [],
-    "answer": "helping",
-    "explanation": {
-      "steps": [
-        "help（帮助）的现在分词形式是 helping。"
-      ],
-      "key_point": "一般直接加 ing；去 e 加 ing；重读闭音节双写尾字母加 ing。"
-    },
-    "verified_by": "rule"
-  },
-  {
     "id": "q_en_g4a_b_0562",
     "edition_id": "pep_2026_en",
     "node_id": "en_g4a_u4_l1",
@@ -22461,34 +21940,6 @@
         "主语 We 搭配 be 动词 are，watch（看）→ watching。"
       ],
       "key_point": "现在进行时公式：am/is/are + 动词-ing，不能漏 be！"
-    },
-    "verified_by": "rule"
-  },
-  {
-    "id": "q_en_g4a_b_0564",
-    "edition_id": "pep_2026_en",
-    "node_id": "en_g4a_u4_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "english",
-    "topic": "现在进行时",
-    "knowledge_point_ids": [
-      "en_g4a_u4_kp02"
-    ],
-    "q_type": "fill_blank",
-    "difficulty": 2,
-    "source_tag": "动词-ing变形",
-    "stem": "写出动词 go 的 -ing 形式：________",
-    "media": {
-      "audio_text": "going"
-    },
-    "options": [],
-    "answer": "going",
-    "explanation": {
-      "steps": [
-        "go（去）的现在分词形式是 going。"
-      ],
-      "key_point": "一般直接加 ing；去 e 加 ing；重读闭音节双写尾字母加 ing。"
     },
     "verified_by": "rule"
   },
@@ -22565,34 +22016,6 @@
     "verified_by": "rule"
   },
   {
-    "id": "q_en_g4a_b_0567",
-    "edition_id": "pep_2026_en",
-    "node_id": "en_g4a_u4_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "english",
-    "topic": "现在进行时",
-    "knowledge_point_ids": [
-      "en_g4a_u4_kp02"
-    ],
-    "q_type": "fill_blank",
-    "difficulty": 2,
-    "source_tag": "动词-ing变形",
-    "stem": "写出动词 fly 的 -ing 形式：________",
-    "media": {
-      "audio_text": "flying"
-    },
-    "options": [],
-    "answer": "flying",
-    "explanation": {
-      "steps": [
-        "fly（飞/放风筝）的现在分词形式是 flying。"
-      ],
-      "key_point": "一般直接加 ing；去 e 加 ing；重读闭音节双写尾字母加 ing。"
-    },
-    "verified_by": "rule"
-  },
-  {
     "id": "q_en_g4a_b_0568",
     "edition_id": "pep_2026_en",
     "node_id": "en_g4a_u4_l1",
@@ -22661,34 +22084,6 @@
         "主语 Tom 搭配 be 动词 is，swim（游泳）→ swimming。"
       ],
       "key_point": "现在进行时公式：am/is/are + 动词-ing，不能漏 be！"
-    },
-    "verified_by": "rule"
-  },
-  {
-    "id": "q_en_g4a_b_0570",
-    "edition_id": "pep_2026_en",
-    "node_id": "en_g4a_u4_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "english",
-    "topic": "现在进行时",
-    "knowledge_point_ids": [
-      "en_g4a_u4_kp02"
-    ],
-    "q_type": "fill_blank",
-    "difficulty": 2,
-    "source_tag": "动词-ing变形",
-    "stem": "写出动词 sit 的 -ing 形式：________",
-    "media": {
-      "audio_text": "sitting"
-    },
-    "options": [],
-    "answer": "sitting",
-    "explanation": {
-      "steps": [
-        "sit（坐）的现在分词形式是 sitting。"
-      ],
-      "key_point": "一般直接加 ing；去 e 加 ing；重读闭音节双写尾字母加 ing。"
     },
     "verified_by": "rule"
   },
@@ -22765,34 +22160,6 @@
     "verified_by": "rule"
   },
   {
-    "id": "q_en_g4a_b_0573",
-    "edition_id": "pep_2026_en",
-    "node_id": "en_g4a_u4_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "english",
-    "topic": "现在进行时",
-    "knowledge_point_ids": [
-      "en_g4a_u4_kp02"
-    ],
-    "q_type": "fill_blank",
-    "difficulty": 2,
-    "source_tag": "动词-ing变形",
-    "stem": "写出动词 dance 的 -ing 形式：________",
-    "media": {
-      "audio_text": "dancing"
-    },
-    "options": [],
-    "answer": "dancing",
-    "explanation": {
-      "steps": [
-        "dance（跳舞）的现在分词形式是 dancing。"
-      ],
-      "key_point": "一般直接加 ing；去 e 加 ing；重读闭音节双写尾字母加 ing。"
-    },
-    "verified_by": "rule"
-  },
-  {
     "id": "q_en_g4a_b_0574",
     "edition_id": "pep_2026_en",
     "node_id": "en_g4a_u4_l1",
@@ -22861,34 +22228,6 @@
         "主语 He 搭配 be 动词 is，sing（唱歌）→ singing。"
       ],
       "key_point": "现在进行时公式：am/is/are + 动词-ing，不能漏 be！"
-    },
-    "verified_by": "rule"
-  },
-  {
-    "id": "q_en_g4a_b_0576",
-    "edition_id": "pep_2026_en",
-    "node_id": "en_g4a_u4_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "english",
-    "topic": "现在进行时",
-    "knowledge_point_ids": [
-      "en_g4a_u4_kp02"
-    ],
-    "q_type": "fill_blank",
-    "difficulty": 2,
-    "source_tag": "动词-ing变形",
-    "stem": "写出动词 walk 的 -ing 形式：________",
-    "media": {
-      "audio_text": "walking"
-    },
-    "options": [],
-    "answer": "walking",
-    "explanation": {
-      "steps": [
-        "walk（散步）的现在分词形式是 walking。"
-      ],
-      "key_point": "一般直接加 ing；去 e 加 ing；重读闭音节双写尾字母加 ing。"
     },
     "verified_by": "rule"
   },
@@ -22965,34 +22304,6 @@
     "verified_by": "rule"
   },
   {
-    "id": "q_en_g4a_b_0579",
-    "edition_id": "pep_2026_en",
-    "node_id": "en_g4a_u4_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "english",
-    "topic": "现在进行时",
-    "knowledge_point_ids": [
-      "en_g4a_u4_kp02"
-    ],
-    "q_type": "fill_blank",
-    "difficulty": 2,
-    "source_tag": "动词-ing变形",
-    "stem": "写出动词 read 的 -ing 形式：________",
-    "media": {
-      "audio_text": "reading"
-    },
-    "options": [],
-    "answer": "reading",
-    "explanation": {
-      "steps": [
-        "read（读）的现在分词形式是 reading。"
-      ],
-      "key_point": "一般直接加 ing；去 e 加 ing；重读闭音节双写尾字母加 ing。"
-    },
-    "verified_by": "rule"
-  },
-  {
     "id": "q_en_g4a_b_0580",
     "edition_id": "pep_2026_en",
     "node_id": "en_g4a_u4_l1",
@@ -23061,34 +22372,6 @@
         "主语 You 搭配 be 动词 are，sweep（扫）→ sweeping。"
       ],
       "key_point": "现在进行时公式：am/is/are + 动词-ing，不能漏 be！"
-    },
-    "verified_by": "rule"
-  },
-  {
-    "id": "q_en_g4a_b_0582",
-    "edition_id": "pep_2026_en",
-    "node_id": "en_g4a_u4_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "english",
-    "topic": "现在进行时",
-    "knowledge_point_ids": [
-      "en_g4a_u4_kp02"
-    ],
-    "q_type": "fill_blank",
-    "difficulty": 2,
-    "source_tag": "动词-ing变形",
-    "stem": "写出动词 cook 的 -ing 形式：________",
-    "media": {
-      "audio_text": "cooking"
-    },
-    "options": [],
-    "answer": "cooking",
-    "explanation": {
-      "steps": [
-        "cook（做饭）的现在分词形式是 cooking。"
-      ],
-      "key_point": "一般直接加 ing；去 e 加 ing；重读闭音节双写尾字母加 ing。"
     },
     "verified_by": "rule"
   },
@@ -23165,34 +22448,6 @@
     "verified_by": "rule"
   },
   {
-    "id": "q_en_g4a_b_0585",
-    "edition_id": "pep_2026_en",
-    "node_id": "en_g4a_u4_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "english",
-    "topic": "现在进行时",
-    "knowledge_point_ids": [
-      "en_g4a_u4_kp02"
-    ],
-    "q_type": "fill_blank",
-    "difficulty": 2,
-    "source_tag": "动词-ing变形",
-    "stem": "写出动词 watch 的 -ing 形式：________",
-    "media": {
-      "audio_text": "watching"
-    },
-    "options": [],
-    "answer": "watching",
-    "explanation": {
-      "steps": [
-        "watch（看）的现在分词形式是 watching。"
-      ],
-      "key_point": "一般直接加 ing；去 e 加 ing；重读闭音节双写尾字母加 ing。"
-    },
-    "verified_by": "rule"
-  },
-  {
     "id": "q_en_g4a_b_0586",
     "edition_id": "pep_2026_en",
     "node_id": "en_g4a_u4_l1",
@@ -23261,34 +22516,6 @@
         "主语 We 搭配 be 动词 are，do（做）→ doing。"
       ],
       "key_point": "现在进行时公式：am/is/are + 动词-ing，不能漏 be！"
-    },
-    "verified_by": "rule"
-  },
-  {
-    "id": "q_en_g4a_b_0588",
-    "edition_id": "pep_2026_en",
-    "node_id": "en_g4a_u4_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "english",
-    "topic": "现在进行时",
-    "knowledge_point_ids": [
-      "en_g4a_u4_kp02"
-    ],
-    "q_type": "fill_blank",
-    "difficulty": 2,
-    "source_tag": "动词-ing变形",
-    "stem": "写出动词 study 的 -ing 形式：________",
-    "media": {
-      "audio_text": "studying"
-    },
-    "options": [],
-    "answer": "studying",
-    "explanation": {
-      "steps": [
-        "study（学习）的现在分词形式是 studying。"
-      ],
-      "key_point": "一般直接加 ing；去 e 加 ing；重读闭音节双写尾字母加 ing。"
     },
     "verified_by": "rule"
   },
@@ -23365,34 +22592,6 @@
     "verified_by": "rule"
   },
   {
-    "id": "q_en_g4a_b_0591",
-    "edition_id": "pep_2026_en",
-    "node_id": "en_g4a_u4_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "english",
-    "topic": "现在进行时",
-    "knowledge_point_ids": [
-      "en_g4a_u4_kp02"
-    ],
-    "q_type": "fill_blank",
-    "difficulty": 2,
-    "source_tag": "动词-ing变形",
-    "stem": "写出动词 swim 的 -ing 形式：________",
-    "media": {
-      "audio_text": "swimming"
-    },
-    "options": [],
-    "answer": "swimming",
-    "explanation": {
-      "steps": [
-        "swim（游泳）的现在分词形式是 swimming。"
-      ],
-      "key_point": "一般直接加 ing；去 e 加 ing；重读闭音节双写尾字母加 ing。"
-    },
-    "verified_by": "rule"
-  },
-  {
     "id": "q_en_g4a_b_0592",
     "edition_id": "pep_2026_en",
     "node_id": "en_g4a_u4_l1",
@@ -23461,34 +22660,6 @@
         "主语 Tom 搭配 be 动词 is，make（制作）→ making。"
       ],
       "key_point": "现在进行时公式：am/is/are + 动词-ing，不能漏 be！"
-    },
-    "verified_by": "rule"
-  },
-  {
-    "id": "q_en_g4a_b_0594",
-    "edition_id": "pep_2026_en",
-    "node_id": "en_g4a_u4_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "english",
-    "topic": "现在进行时",
-    "knowledge_point_ids": [
-      "en_g4a_u4_kp02"
-    ],
-    "q_type": "fill_blank",
-    "difficulty": 2,
-    "source_tag": "动词-ing变形",
-    "stem": "写出动词 write 的 -ing 形式：________",
-    "media": {
-      "audio_text": "writing"
-    },
-    "options": [],
-    "answer": "writing",
-    "explanation": {
-      "steps": [
-        "write（写）的现在分词形式是 writing。"
-      ],
-      "key_point": "一般直接加 ing；去 e 加 ing；重读闭音节双写尾字母加 ing。"
     },
     "verified_by": "rule"
   },
@@ -23565,34 +22736,6 @@
     "verified_by": "rule"
   },
   {
-    "id": "q_en_g4a_b_0597",
-    "edition_id": "pep_2026_en",
-    "node_id": "en_g4a_u4_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "english",
-    "topic": "现在进行时",
-    "knowledge_point_ids": [
-      "en_g4a_u4_kp02"
-    ],
-    "q_type": "fill_blank",
-    "difficulty": 2,
-    "source_tag": "动词-ing变形",
-    "stem": "写出动词 sing 的 -ing 形式：________",
-    "media": {
-      "audio_text": "singing"
-    },
-    "options": [],
-    "answer": "singing",
-    "explanation": {
-      "steps": [
-        "sing（唱歌）的现在分词形式是 singing。"
-      ],
-      "key_point": "一般直接加 ing；去 e 加 ing；重读闭音节双写尾字母加 ing。"
-    },
-    "verified_by": "rule"
-  },
-  {
     "id": "q_en_g4a_b_0598",
     "edition_id": "pep_2026_en",
     "node_id": "en_g4a_u4_l1",
@@ -23661,34 +22804,6 @@
         "主语 He 搭配 be 动词 is，wear（穿）→ wearing。"
       ],
       "key_point": "现在进行时公式：am/is/are + 动词-ing，不能漏 be！"
-    },
-    "verified_by": "rule"
-  },
-  {
-    "id": "q_en_g4a_b_0600",
-    "edition_id": "pep_2026_en",
-    "node_id": "en_g4a_u4_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "english",
-    "topic": "现在进行时",
-    "knowledge_point_ids": [
-      "en_g4a_u4_kp02"
-    ],
-    "q_type": "fill_blank",
-    "difficulty": 2,
-    "source_tag": "动词-ing变形",
-    "stem": "写出动词 play 的 -ing 形式：________",
-    "media": {
-      "audio_text": "playing"
-    },
-    "options": [],
-    "answer": "playing",
-    "explanation": {
-      "steps": [
-        "play（玩）的现在分词形式是 playing。"
-      ],
-      "key_point": "一般直接加 ing；去 e 加 ing；重读闭音节双写尾字母加 ing。"
     },
     "verified_by": "rule"
   },
@@ -23765,34 +22880,6 @@
     "verified_by": "rule"
   },
   {
-    "id": "q_en_g4a_b_0603",
-    "edition_id": "pep_2026_en",
-    "node_id": "en_g4a_u4_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "english",
-    "topic": "现在进行时",
-    "knowledge_point_ids": [
-      "en_g4a_u4_kp02"
-    ],
-    "q_type": "fill_blank",
-    "difficulty": 2,
-    "source_tag": "动词-ing变形",
-    "stem": "写出动词 sweep 的 -ing 形式：________",
-    "media": {
-      "audio_text": "sweeping"
-    },
-    "options": [],
-    "answer": "sweeping",
-    "explanation": {
-      "steps": [
-        "sweep（扫）的现在分词形式是 sweeping。"
-      ],
-      "key_point": "一般直接加 ing；去 e 加 ing；重读闭音节双写尾字母加 ing。"
-    },
-    "verified_by": "rule"
-  },
-  {
     "id": "q_en_g4a_b_0604",
     "edition_id": "pep_2026_en",
     "node_id": "en_g4a_u4_l1",
@@ -23861,34 +22948,6 @@
         "主语 You 搭配 be 动词 are，help（帮助）→ helping。"
       ],
       "key_point": "现在进行时公式：am/is/are + 动词-ing，不能漏 be！"
-    },
-    "verified_by": "rule"
-  },
-  {
-    "id": "q_en_g4a_b_0606",
-    "edition_id": "pep_2026_en",
-    "node_id": "en_g4a_u4_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "english",
-    "topic": "现在进行时",
-    "knowledge_point_ids": [
-      "en_g4a_u4_kp02"
-    ],
-    "q_type": "fill_blank",
-    "difficulty": 2,
-    "source_tag": "动词-ing变形",
-    "stem": "写出动词 wash 的 -ing 形式：________",
-    "media": {
-      "audio_text": "washing"
-    },
-    "options": [],
-    "answer": "washing",
-    "explanation": {
-      "steps": [
-        "wash（洗）的现在分词形式是 washing。"
-      ],
-      "key_point": "一般直接加 ing；去 e 加 ing；重读闭音节双写尾字母加 ing。"
     },
     "verified_by": "rule"
   },
@@ -23965,34 +23024,6 @@
     "verified_by": "rule"
   },
   {
-    "id": "q_en_g4a_b_0609",
-    "edition_id": "pep_2026_en",
-    "node_id": "en_g4a_u4_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "english",
-    "topic": "现在进行时",
-    "knowledge_point_ids": [
-      "en_g4a_u4_kp02"
-    ],
-    "q_type": "fill_blank",
-    "difficulty": 2,
-    "source_tag": "动词-ing变形",
-    "stem": "写出动词 do 的 -ing 形式：________",
-    "media": {
-      "audio_text": "doing"
-    },
-    "options": [],
-    "answer": "doing",
-    "explanation": {
-      "steps": [
-        "do（做）的现在分词形式是 doing。"
-      ],
-      "key_point": "一般直接加 ing；去 e 加 ing；重读闭音节双写尾字母加 ing。"
-    },
-    "verified_by": "rule"
-  },
-  {
     "id": "q_en_g4a_b_0610",
     "edition_id": "pep_2026_en",
     "node_id": "en_g4a_u4_l1",
@@ -24061,34 +23092,6 @@
         "主语 We 搭配 be 动词 are，fly（飞/放风筝）→ flying。"
       ],
       "key_point": "现在进行时公式：am/is/are + 动词-ing，不能漏 be！"
-    },
-    "verified_by": "rule"
-  },
-  {
-    "id": "q_en_g4a_b_0612",
-    "edition_id": "pep_2026_en",
-    "node_id": "en_g4a_u4_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "english",
-    "topic": "现在进行时",
-    "knowledge_point_ids": [
-      "en_g4a_u4_kp02"
-    ],
-    "q_type": "fill_blank",
-    "difficulty": 2,
-    "source_tag": "动词-ing变形",
-    "stem": "写出动词 run 的 -ing 形式：________",
-    "media": {
-      "audio_text": "running"
-    },
-    "options": [],
-    "answer": "running",
-    "explanation": {
-      "steps": [
-        "run（跑）的现在分词形式是 running。"
-      ],
-      "key_point": "一般直接加 ing；去 e 加 ing；重读闭音节双写尾字母加 ing。"
     },
     "verified_by": "rule"
   },
@@ -24165,34 +23168,6 @@
     "verified_by": "rule"
   },
   {
-    "id": "q_en_g4a_b_0615",
-    "edition_id": "pep_2026_en",
-    "node_id": "en_g4a_u4_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "english",
-    "topic": "现在进行时",
-    "knowledge_point_ids": [
-      "en_g4a_u4_kp02"
-    ],
-    "q_type": "fill_blank",
-    "difficulty": 2,
-    "source_tag": "动词-ing变形",
-    "stem": "写出动词 make 的 -ing 形式：________",
-    "media": {
-      "audio_text": "making"
-    },
-    "options": [],
-    "answer": "making",
-    "explanation": {
-      "steps": [
-        "make（制作）的现在分词形式是 making。"
-      ],
-      "key_point": "一般直接加 ing；去 e 加 ing；重读闭音节双写尾字母加 ing。"
-    },
-    "verified_by": "rule"
-  },
-  {
     "id": "q_en_g4a_b_0616",
     "edition_id": "pep_2026_en",
     "node_id": "en_g4a_u4_l1",
@@ -24261,34 +23236,6 @@
         "主语 Tom 搭配 be 动词 is，dance（跳舞）→ dancing。"
       ],
       "key_point": "现在进行时公式：am/is/are + 动词-ing，不能漏 be！"
-    },
-    "verified_by": "rule"
-  },
-  {
-    "id": "q_en_g4a_b_0618",
-    "edition_id": "pep_2026_en",
-    "node_id": "en_g4a_u4_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "english",
-    "topic": "现在进行时",
-    "knowledge_point_ids": [
-      "en_g4a_u4_kp02"
-    ],
-    "q_type": "fill_blank",
-    "difficulty": 2,
-    "source_tag": "动词-ing变形",
-    "stem": "写出动词 drive 的 -ing 形式：________",
-    "media": {
-      "audio_text": "driving"
-    },
-    "options": [],
-    "answer": "driving",
-    "explanation": {
-      "steps": [
-        "drive（驾驶）的现在分词形式是 driving。"
-      ],
-      "key_point": "一般直接加 ing；去 e 加 ing；重读闭音节双写尾字母加 ing。"
     },
     "verified_by": "rule"
   },
@@ -24365,34 +23312,6 @@
     "verified_by": "rule"
   },
   {
-    "id": "q_en_g4a_b_0621",
-    "edition_id": "pep_2026_en",
-    "node_id": "en_g4a_u4_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "english",
-    "topic": "现在进行时",
-    "knowledge_point_ids": [
-      "en_g4a_u4_kp02"
-    ],
-    "q_type": "fill_blank",
-    "difficulty": 2,
-    "source_tag": "动词-ing变形",
-    "stem": "写出动词 wear 的 -ing 形式：________",
-    "media": {
-      "audio_text": "wearing"
-    },
-    "options": [],
-    "answer": "wearing",
-    "explanation": {
-      "steps": [
-        "wear（穿）的现在分词形式是 wearing。"
-      ],
-      "key_point": "一般直接加 ing；去 e 加 ing；重读闭音节双写尾字母加 ing。"
-    },
-    "verified_by": "rule"
-  },
-  {
     "id": "q_en_g4a_b_0622",
     "edition_id": "pep_2026_en",
     "node_id": "en_g4a_u4_l1",
@@ -24461,34 +23380,6 @@
         "主语 He 搭配 be 动词 is，read（读）→ reading。"
       ],
       "key_point": "现在进行时公式：am/is/are + 动词-ing，不能漏 be！"
-    },
-    "verified_by": "rule"
-  },
-  {
-    "id": "q_en_g4a_b_0624",
-    "edition_id": "pep_2026_en",
-    "node_id": "en_g4a_u4_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "english",
-    "topic": "现在进行时",
-    "knowledge_point_ids": [
-      "en_g4a_u4_kp02"
-    ],
-    "q_type": "fill_blank",
-    "difficulty": 2,
-    "source_tag": "动词-ing变形",
-    "stem": "写出动词 clean 的 -ing 形式：________",
-    "media": {
-      "audio_text": "cleaning"
-    },
-    "options": [],
-    "answer": "cleaning",
-    "explanation": {
-      "steps": [
-        "clean（打扫）的现在分词形式是 cleaning。"
-      ],
-      "key_point": "一般直接加 ing；去 e 加 ing；重读闭音节双写尾字母加 ing。"
     },
     "verified_by": "rule"
   },
@@ -24565,34 +23456,6 @@
     "verified_by": "rule"
   },
   {
-    "id": "q_en_g4a_b_0627",
-    "edition_id": "pep_2026_en",
-    "node_id": "en_g4a_u4_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "english",
-    "topic": "现在进行时",
-    "knowledge_point_ids": [
-      "en_g4a_u4_kp02"
-    ],
-    "q_type": "fill_blank",
-    "difficulty": 2,
-    "source_tag": "动词-ing变形",
-    "stem": "写出动词 help 的 -ing 形式：________",
-    "media": {
-      "audio_text": "helping"
-    },
-    "options": [],
-    "answer": "helping",
-    "explanation": {
-      "steps": [
-        "help（帮助）的现在分词形式是 helping。"
-      ],
-      "key_point": "一般直接加 ing；去 e 加 ing；重读闭音节双写尾字母加 ing。"
-    },
-    "verified_by": "rule"
-  },
-  {
     "id": "q_en_g4a_b_0628",
     "edition_id": "pep_2026_en",
     "node_id": "en_g4a_u4_l1",
@@ -24661,34 +23524,6 @@
         "主语 You 搭配 be 动词 are，watch（看）→ watching。"
       ],
       "key_point": "现在进行时公式：am/is/are + 动词-ing，不能漏 be！"
-    },
-    "verified_by": "rule"
-  },
-  {
-    "id": "q_en_g4a_b_0630",
-    "edition_id": "pep_2026_en",
-    "node_id": "en_g4a_u4_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "english",
-    "topic": "现在进行时",
-    "knowledge_point_ids": [
-      "en_g4a_u4_kp02"
-    ],
-    "q_type": "fill_blank",
-    "difficulty": 2,
-    "source_tag": "动词-ing变形",
-    "stem": "写出动词 go 的 -ing 形式：________",
-    "media": {
-      "audio_text": "going"
-    },
-    "options": [],
-    "answer": "going",
-    "explanation": {
-      "steps": [
-        "go（去）的现在分词形式是 going。"
-      ],
-      "key_point": "一般直接加 ing；去 e 加 ing；重读闭音节双写尾字母加 ing。"
     },
     "verified_by": "rule"
   },
@@ -24765,34 +23600,6 @@
     "verified_by": "rule"
   },
   {
-    "id": "q_en_g4a_b_0633",
-    "edition_id": "pep_2026_en",
-    "node_id": "en_g4a_u4_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "english",
-    "topic": "现在进行时",
-    "knowledge_point_ids": [
-      "en_g4a_u4_kp02"
-    ],
-    "q_type": "fill_blank",
-    "difficulty": 2,
-    "source_tag": "动词-ing变形",
-    "stem": "写出动词 fly 的 -ing 形式：________",
-    "media": {
-      "audio_text": "flying"
-    },
-    "options": [],
-    "answer": "flying",
-    "explanation": {
-      "steps": [
-        "fly（飞/放风筝）的现在分词形式是 flying。"
-      ],
-      "key_point": "一般直接加 ing；去 e 加 ing；重读闭音节双写尾字母加 ing。"
-    },
-    "verified_by": "rule"
-  },
-  {
     "id": "q_en_g4a_b_0634",
     "edition_id": "pep_2026_en",
     "node_id": "en_g4a_u4_l1",
@@ -24861,34 +23668,6 @@
         "主语 We 搭配 be 动词 are，swim（游泳）→ swimming。"
       ],
       "key_point": "现在进行时公式：am/is/are + 动词-ing，不能漏 be！"
-    },
-    "verified_by": "rule"
-  },
-  {
-    "id": "q_en_g4a_b_0636",
-    "edition_id": "pep_2026_en",
-    "node_id": "en_g4a_u4_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "english",
-    "topic": "现在进行时",
-    "knowledge_point_ids": [
-      "en_g4a_u4_kp02"
-    ],
-    "q_type": "fill_blank",
-    "difficulty": 2,
-    "source_tag": "动词-ing变形",
-    "stem": "写出动词 sit 的 -ing 形式：________",
-    "media": {
-      "audio_text": "sitting"
-    },
-    "options": [],
-    "answer": "sitting",
-    "explanation": {
-      "steps": [
-        "sit（坐）的现在分词形式是 sitting。"
-      ],
-      "key_point": "一般直接加 ing；去 e 加 ing；重读闭音节双写尾字母加 ing。"
     },
     "verified_by": "rule"
   },
@@ -24965,34 +23744,6 @@
     "verified_by": "rule"
   },
   {
-    "id": "q_en_g4a_b_0639",
-    "edition_id": "pep_2026_en",
-    "node_id": "en_g4a_u4_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "english",
-    "topic": "现在进行时",
-    "knowledge_point_ids": [
-      "en_g4a_u4_kp02"
-    ],
-    "q_type": "fill_blank",
-    "difficulty": 2,
-    "source_tag": "动词-ing变形",
-    "stem": "写出动词 dance 的 -ing 形式：________",
-    "media": {
-      "audio_text": "dancing"
-    },
-    "options": [],
-    "answer": "dancing",
-    "explanation": {
-      "steps": [
-        "dance（跳舞）的现在分词形式是 dancing。"
-      ],
-      "key_point": "一般直接加 ing；去 e 加 ing；重读闭音节双写尾字母加 ing。"
-    },
-    "verified_by": "rule"
-  },
-  {
     "id": "q_en_g4a_b_0640",
     "edition_id": "pep_2026_en",
     "node_id": "en_g4a_u4_l1",
@@ -25061,34 +23812,6 @@
         "主语 Tom 搭配 be 动词 is，sing（唱歌）→ singing。"
       ],
       "key_point": "现在进行时公式：am/is/are + 动词-ing，不能漏 be！"
-    },
-    "verified_by": "rule"
-  },
-  {
-    "id": "q_en_g4a_b_0642",
-    "edition_id": "pep_2026_en",
-    "node_id": "en_g4a_u4_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "english",
-    "topic": "现在进行时",
-    "knowledge_point_ids": [
-      "en_g4a_u4_kp02"
-    ],
-    "q_type": "fill_blank",
-    "difficulty": 2,
-    "source_tag": "动词-ing变形",
-    "stem": "写出动词 walk 的 -ing 形式：________",
-    "media": {
-      "audio_text": "walking"
-    },
-    "options": [],
-    "answer": "walking",
-    "explanation": {
-      "steps": [
-        "walk（散步）的现在分词形式是 walking。"
-      ],
-      "key_point": "一般直接加 ing；去 e 加 ing；重读闭音节双写尾字母加 ing。"
     },
     "verified_by": "rule"
   },
@@ -25165,34 +23888,6 @@
     "verified_by": "rule"
   },
   {
-    "id": "q_en_g4a_b_0645",
-    "edition_id": "pep_2026_en",
-    "node_id": "en_g4a_u4_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "english",
-    "topic": "现在进行时",
-    "knowledge_point_ids": [
-      "en_g4a_u4_kp02"
-    ],
-    "q_type": "fill_blank",
-    "difficulty": 2,
-    "source_tag": "动词-ing变形",
-    "stem": "写出动词 read 的 -ing 形式：________",
-    "media": {
-      "audio_text": "reading"
-    },
-    "options": [],
-    "answer": "reading",
-    "explanation": {
-      "steps": [
-        "read（读）的现在分词形式是 reading。"
-      ],
-      "key_point": "一般直接加 ing；去 e 加 ing；重读闭音节双写尾字母加 ing。"
-    },
-    "verified_by": "rule"
-  },
-  {
     "id": "q_en_g4a_b_0646",
     "edition_id": "pep_2026_en",
     "node_id": "en_g4a_u4_l1",
@@ -25261,34 +23956,6 @@
         "主语 He 搭配 be 动词 is，sweep（扫）→ sweeping。"
       ],
       "key_point": "现在进行时公式：am/is/are + 动词-ing，不能漏 be！"
-    },
-    "verified_by": "rule"
-  },
-  {
-    "id": "q_en_g4a_b_0648",
-    "edition_id": "pep_2026_en",
-    "node_id": "en_g4a_u4_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "english",
-    "topic": "现在进行时",
-    "knowledge_point_ids": [
-      "en_g4a_u4_kp02"
-    ],
-    "q_type": "fill_blank",
-    "difficulty": 2,
-    "source_tag": "动词-ing变形",
-    "stem": "写出动词 cook 的 -ing 形式：________",
-    "media": {
-      "audio_text": "cooking"
-    },
-    "options": [],
-    "answer": "cooking",
-    "explanation": {
-      "steps": [
-        "cook（做饭）的现在分词形式是 cooking。"
-      ],
-      "key_point": "一般直接加 ing；去 e 加 ing；重读闭音节双写尾字母加 ing。"
     },
     "verified_by": "rule"
   },
@@ -25365,34 +24032,6 @@
     "verified_by": "rule"
   },
   {
-    "id": "q_en_g4a_b_0651",
-    "edition_id": "pep_2026_en",
-    "node_id": "en_g4a_u4_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "english",
-    "topic": "现在进行时",
-    "knowledge_point_ids": [
-      "en_g4a_u4_kp02"
-    ],
-    "q_type": "fill_blank",
-    "difficulty": 2,
-    "source_tag": "动词-ing变形",
-    "stem": "写出动词 watch 的 -ing 形式：________",
-    "media": {
-      "audio_text": "watching"
-    },
-    "options": [],
-    "answer": "watching",
-    "explanation": {
-      "steps": [
-        "watch（看）的现在分词形式是 watching。"
-      ],
-      "key_point": "一般直接加 ing；去 e 加 ing；重读闭音节双写尾字母加 ing。"
-    },
-    "verified_by": "rule"
-  },
-  {
     "id": "q_en_g4a_b_0652",
     "edition_id": "pep_2026_en",
     "node_id": "en_g4a_u4_l1",
@@ -25461,34 +24100,6 @@
         "主语 You 搭配 be 动词 are，do（做）→ doing。"
       ],
       "key_point": "现在进行时公式：am/is/are + 动词-ing，不能漏 be！"
-    },
-    "verified_by": "rule"
-  },
-  {
-    "id": "q_en_g4a_b_0654",
-    "edition_id": "pep_2026_en",
-    "node_id": "en_g4a_u4_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "english",
-    "topic": "现在进行时",
-    "knowledge_point_ids": [
-      "en_g4a_u4_kp02"
-    ],
-    "q_type": "fill_blank",
-    "difficulty": 2,
-    "source_tag": "动词-ing变形",
-    "stem": "写出动词 study 的 -ing 形式：________",
-    "media": {
-      "audio_text": "studying"
-    },
-    "options": [],
-    "answer": "studying",
-    "explanation": {
-      "steps": [
-        "study（学习）的现在分词形式是 studying。"
-      ],
-      "key_point": "一般直接加 ing；去 e 加 ing；重读闭音节双写尾字母加 ing。"
     },
     "verified_by": "rule"
   },
@@ -25565,34 +24176,6 @@
     "verified_by": "rule"
   },
   {
-    "id": "q_en_g4a_b_0657",
-    "edition_id": "pep_2026_en",
-    "node_id": "en_g4a_u4_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "english",
-    "topic": "现在进行时",
-    "knowledge_point_ids": [
-      "en_g4a_u4_kp02"
-    ],
-    "q_type": "fill_blank",
-    "difficulty": 2,
-    "source_tag": "动词-ing变形",
-    "stem": "写出动词 swim 的 -ing 形式：________",
-    "media": {
-      "audio_text": "swimming"
-    },
-    "options": [],
-    "answer": "swimming",
-    "explanation": {
-      "steps": [
-        "swim（游泳）的现在分词形式是 swimming。"
-      ],
-      "key_point": "一般直接加 ing；去 e 加 ing；重读闭音节双写尾字母加 ing。"
-    },
-    "verified_by": "rule"
-  },
-  {
     "id": "q_en_g4a_b_0658",
     "edition_id": "pep_2026_en",
     "node_id": "en_g4a_u4_l1",
@@ -25665,34 +24248,6 @@
     "verified_by": "rule"
   },
   {
-    "id": "q_en_g4a_b_0660",
-    "edition_id": "pep_2026_en",
-    "node_id": "en_g4a_u4_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "english",
-    "topic": "现在进行时",
-    "knowledge_point_ids": [
-      "en_g4a_u4_kp02"
-    ],
-    "q_type": "fill_blank",
-    "difficulty": 2,
-    "source_tag": "动词-ing变形",
-    "stem": "写出动词 write 的 -ing 形式：________",
-    "media": {
-      "audio_text": "writing"
-    },
-    "options": [],
-    "answer": "writing",
-    "explanation": {
-      "steps": [
-        "write（写）的现在分词形式是 writing。"
-      ],
-      "key_point": "一般直接加 ing；去 e 加 ing；重读闭音节双写尾字母加 ing。"
-    },
-    "verified_by": "rule"
-  },
-  {
     "id": "q_en_g4a_b_0661",
     "edition_id": "pep_2026_en",
     "node_id": "en_g4a_u4_l1",
@@ -25761,34 +24316,6 @@
         "主语 I 搭配 be 动词 am，drive（驾驶）→ driving。"
       ],
       "key_point": "现在进行时公式：am/is/are + 动词-ing，不能漏 be！"
-    },
-    "verified_by": "rule"
-  },
-  {
-    "id": "q_en_g4a_b_0663",
-    "edition_id": "pep_2026_en",
-    "node_id": "en_g4a_u4_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "english",
-    "topic": "现在进行时",
-    "knowledge_point_ids": [
-      "en_g4a_u4_kp02"
-    ],
-    "q_type": "fill_blank",
-    "difficulty": 2,
-    "source_tag": "动词-ing变形",
-    "stem": "写出动词 sing 的 -ing 形式：________",
-    "media": {
-      "audio_text": "singing"
-    },
-    "options": [],
-    "answer": "singing",
-    "explanation": {
-      "steps": [
-        "sing（唱歌）的现在分词形式是 singing。"
-      ],
-      "key_point": "一般直接加 ing；去 e 加 ing；重读闭音节双写尾字母加 ing。"
     },
     "verified_by": "rule"
   },
@@ -26900,51 +25427,6 @@
     "verified_by": "rule"
   },
   {
-    "id": "q_en_g4a_b_0689",
-    "edition_id": "pep_2026_en",
-    "node_id": "en_g4a_u3_l2",
-    "grade": 4,
-    "semester": "up",
-    "subject": "english",
-    "topic": "There be 句型",
-    "knowledge_point_ids": [
-      "en_g4a_u3_kp02"
-    ],
-    "q_type": "single_choice",
-    "difficulty": 1,
-    "source_tag": "There is/are",
-    "stem": "There ______ many books in my community.",
-    "media": {
-      "audio_text": "There are many books in my community."
-    },
-    "options": [
-      {
-        "key": "A",
-        "text": "is"
-      },
-      {
-        "key": "B",
-        "text": "are"
-      },
-      {
-        "key": "C",
-        "text": "am"
-      },
-      {
-        "key": "D",
-        "text": "have"
-      }
-    ],
-    "answer": "B",
-    "explanation": {
-      "steps": [
-        "many books 是复数，所以用 There are。"
-      ],
-      "key_point": "There is + 单数/不可数；There are + 复数。"
-    },
-    "verified_by": "rule"
-  },
-  {
     "id": "q_en_g4a_b_0690",
     "edition_id": "pep_2026_en",
     "node_id": "en_g4a_u3_l2",
@@ -27620,96 +26102,6 @@
     "verified_by": "rule"
   },
   {
-    "id": "q_en_g4a_b_0705",
-    "edition_id": "pep_2026_en",
-    "node_id": "en_g4a_u3_l2",
-    "grade": 4,
-    "semester": "up",
-    "subject": "english",
-    "topic": "There be 句型",
-    "knowledge_point_ids": [
-      "en_g4a_u3_kp02"
-    ],
-    "q_type": "single_choice",
-    "difficulty": 1,
-    "source_tag": "There is/are",
-    "stem": "There ______ some shops in my community.",
-    "media": {
-      "audio_text": "There are some shops in my community."
-    },
-    "options": [
-      {
-        "key": "A",
-        "text": "am"
-      },
-      {
-        "key": "B",
-        "text": "are"
-      },
-      {
-        "key": "C",
-        "text": "is"
-      },
-      {
-        "key": "D",
-        "text": "have"
-      }
-    ],
-    "answer": "B",
-    "explanation": {
-      "steps": [
-        "some shops 是复数，所以用 There are。"
-      ],
-      "key_point": "There is + 单数/不可数；There are + 复数。"
-    },
-    "verified_by": "rule"
-  },
-  {
-    "id": "q_en_g4a_b_0706",
-    "edition_id": "pep_2026_en",
-    "node_id": "en_g4a_u3_l2",
-    "grade": 4,
-    "semester": "up",
-    "subject": "english",
-    "topic": "There be 句型",
-    "knowledge_point_ids": [
-      "en_g4a_u3_kp02"
-    ],
-    "q_type": "single_choice",
-    "difficulty": 1,
-    "source_tag": "There is/are",
-    "stem": "There ______ a park in my community.",
-    "media": {
-      "audio_text": "There is a park in my community."
-    },
-    "options": [
-      {
-        "key": "A",
-        "text": "are"
-      },
-      {
-        "key": "B",
-        "text": "have"
-      },
-      {
-        "key": "C",
-        "text": "am"
-      },
-      {
-        "key": "D",
-        "text": "is"
-      }
-    ],
-    "answer": "D",
-    "explanation": {
-      "steps": [
-        "a park 是单数，所以用 There is。"
-      ],
-      "key_point": "There is + 单数/不可数；There are + 复数。"
-    },
-    "verified_by": "rule"
-  },
-  {
     "id": "q_en_g4a_b_0707",
     "edition_id": "pep_2026_en",
     "node_id": "en_g4a_u3_l2",
@@ -27755,51 +26147,6 @@
     "verified_by": "rule"
   },
   {
-    "id": "q_en_g4a_b_0708",
-    "edition_id": "pep_2026_en",
-    "node_id": "en_g4a_u3_l2",
-    "grade": 4,
-    "semester": "up",
-    "subject": "english",
-    "topic": "There be 句型",
-    "knowledge_point_ids": [
-      "en_g4a_u3_kp02"
-    ],
-    "q_type": "single_choice",
-    "difficulty": 1,
-    "source_tag": "There is/are",
-    "stem": "There ______ a hospital in my community.",
-    "media": {
-      "audio_text": "There is a hospital in my community."
-    },
-    "options": [
-      {
-        "key": "A",
-        "text": "are"
-      },
-      {
-        "key": "B",
-        "text": "is"
-      },
-      {
-        "key": "C",
-        "text": "have"
-      },
-      {
-        "key": "D",
-        "text": "am"
-      }
-    ],
-    "answer": "B",
-    "explanation": {
-      "steps": [
-        "a hospital 是单数，所以用 There is。"
-      ],
-      "key_point": "There is + 单数/不可数；There are + 复数。"
-    },
-    "verified_by": "rule"
-  },
-  {
     "id": "q_en_g4a_b_0709",
     "edition_id": "pep_2026_en",
     "node_id": "en_g4a_u3_l2",
@@ -27839,51 +26186,6 @@
     "explanation": {
       "steps": [
         "many doctors 是复数，所以用 There are。"
-      ],
-      "key_point": "There is + 单数/不可数；There are + 复数。"
-    },
-    "verified_by": "rule"
-  },
-  {
-    "id": "q_en_g4a_b_0710",
-    "edition_id": "pep_2026_en",
-    "node_id": "en_g4a_u3_l2",
-    "grade": 4,
-    "semester": "up",
-    "subject": "english",
-    "topic": "There be 句型",
-    "knowledge_point_ids": [
-      "en_g4a_u3_kp02"
-    ],
-    "q_type": "single_choice",
-    "difficulty": 1,
-    "source_tag": "There is/are",
-    "stem": "There ______ a playground in my community.",
-    "media": {
-      "audio_text": "There is a playground in my community."
-    },
-    "options": [
-      {
-        "key": "A",
-        "text": "have"
-      },
-      {
-        "key": "B",
-        "text": "are"
-      },
-      {
-        "key": "C",
-        "text": "am"
-      },
-      {
-        "key": "D",
-        "text": "is"
-      }
-    ],
-    "answer": "D",
-    "explanation": {
-      "steps": [
-        "a playground 是单数，所以用 There is。"
       ],
       "key_point": "There is + 单数/不可数；There are + 复数。"
     },
@@ -28250,96 +26552,6 @@
     "verified_by": "rule"
   },
   {
-    "id": "q_en_g4a_b_0719",
-    "edition_id": "pep_2026_en",
-    "node_id": "en_g4a_u3_l2",
-    "grade": 4,
-    "semester": "up",
-    "subject": "english",
-    "topic": "There be 句型",
-    "knowledge_point_ids": [
-      "en_g4a_u3_kp02"
-    ],
-    "q_type": "single_choice",
-    "difficulty": 1,
-    "source_tag": "There is/are",
-    "stem": "There ______ two playgrounds in my community.",
-    "media": {
-      "audio_text": "There are two playgrounds in my community."
-    },
-    "options": [
-      {
-        "key": "A",
-        "text": "am"
-      },
-      {
-        "key": "B",
-        "text": "are"
-      },
-      {
-        "key": "C",
-        "text": "have"
-      },
-      {
-        "key": "D",
-        "text": "is"
-      }
-    ],
-    "answer": "B",
-    "explanation": {
-      "steps": [
-        "two playgrounds 是复数，所以用 There are。"
-      ],
-      "key_point": "There is + 单数/不可数；There are + 复数。"
-    },
-    "verified_by": "rule"
-  },
-  {
-    "id": "q_en_g4a_b_0720",
-    "edition_id": "pep_2026_en",
-    "node_id": "en_g4a_u3_l2",
-    "grade": 4,
-    "semester": "up",
-    "subject": "english",
-    "topic": "There be 句型",
-    "knowledge_point_ids": [
-      "en_g4a_u3_kp02"
-    ],
-    "q_type": "single_choice",
-    "difficulty": 1,
-    "source_tag": "There is/are",
-    "stem": "There ______ a hospital in my community.",
-    "media": {
-      "audio_text": "There is a hospital in my community."
-    },
-    "options": [
-      {
-        "key": "A",
-        "text": "are"
-      },
-      {
-        "key": "B",
-        "text": "am"
-      },
-      {
-        "key": "C",
-        "text": "have"
-      },
-      {
-        "key": "D",
-        "text": "is"
-      }
-    ],
-    "answer": "D",
-    "explanation": {
-      "steps": [
-        "a hospital 是单数，所以用 There is。"
-      ],
-      "key_point": "There is + 单数/不可数；There are + 复数。"
-    },
-    "verified_by": "rule"
-  },
-  {
     "id": "q_en_g4a_b_0721",
     "edition_id": "pep_2026_en",
     "node_id": "en_g4a_u3_l2",
@@ -28424,51 +26636,6 @@
     "explanation": {
       "steps": [
         "a park 是单数，所以用 There is。"
-      ],
-      "key_point": "There is + 单数/不可数；There are + 复数。"
-    },
-    "verified_by": "rule"
-  },
-  {
-    "id": "q_en_g4a_b_0723",
-    "edition_id": "pep_2026_en",
-    "node_id": "en_g4a_u3_l2",
-    "grade": 4,
-    "semester": "up",
-    "subject": "english",
-    "topic": "There be 句型",
-    "knowledge_point_ids": [
-      "en_g4a_u3_kp02"
-    ],
-    "q_type": "single_choice",
-    "difficulty": 1,
-    "source_tag": "There is/are",
-    "stem": "There ______ two parks in my community.",
-    "media": {
-      "audio_text": "There are two parks in my community."
-    },
-    "options": [
-      {
-        "key": "A",
-        "text": "have"
-      },
-      {
-        "key": "B",
-        "text": "am"
-      },
-      {
-        "key": "C",
-        "text": "is"
-      },
-      {
-        "key": "D",
-        "text": "are"
-      }
-    ],
-    "answer": "D",
-    "explanation": {
-      "steps": [
-        "two parks 是复数，所以用 There are。"
       ],
       "key_point": "There is + 单数/不可数；There are + 复数。"
     },
@@ -32856,49 +31023,6 @@
     "verified_by": "rule"
   },
   {
-    "id": "q_en_g4a_b_0823",
-    "edition_id": "pep_2026_en",
-    "node_id": "en_g4a_u6_l2",
-    "grade": 4,
-    "semester": "up",
-    "subject": "english",
-    "topic": "物主代词与单复数",
-    "knowledge_point_ids": [
-      "en_g4a_u6_kp02"
-    ],
-    "q_type": "single_choice",
-    "difficulty": 2,
-    "source_tag": "名词性物主代词",
-    "stem": "This book is ______.",
-    "media": {},
-    "options": [
-      {
-        "key": "A",
-        "text": "yourself"
-      },
-      {
-        "key": "B",
-        "text": "you"
-      },
-      {
-        "key": "C",
-        "text": "your"
-      },
-      {
-        "key": "D",
-        "text": "yours"
-      }
-    ],
-    "answer": "D",
-    "explanation": {
-      "steps": [
-        "横线后面没有名词，要用名词性物主代词 yours（你的/你们的）。"
-      ],
-      "key_point": "mine = my + 名词，单独放句末。"
-    },
-    "verified_by": "rule"
-  },
-  {
     "id": "q_en_g4a_b_0824",
     "edition_id": "pep_2026_en",
     "node_id": "en_g4a_u6_l2",
@@ -33495,92 +31619,6 @@
     "explanation": {
       "steps": [
         "横线后面没有名词，要用名词性物主代词 hers（她的）。"
-      ],
-      "key_point": "mine = my + 名词，单独放句末。"
-    },
-    "verified_by": "rule"
-  },
-  {
-    "id": "q_en_g4a_b_0838",
-    "edition_id": "pep_2026_en",
-    "node_id": "en_g4a_u6_l2",
-    "grade": 4,
-    "semester": "up",
-    "subject": "english",
-    "topic": "物主代词与单复数",
-    "knowledge_point_ids": [
-      "en_g4a_u6_kp02"
-    ],
-    "q_type": "single_choice",
-    "difficulty": 2,
-    "source_tag": "形容词性物主代词",
-    "stem": "This is ______ cap.",
-    "media": {},
-    "options": [
-      {
-        "key": "A",
-        "text": "us"
-      },
-      {
-        "key": "B",
-        "text": "we"
-      },
-      {
-        "key": "C",
-        "text": "our"
-      },
-      {
-        "key": "D",
-        "text": "ours"
-      }
-    ],
-    "answer": "C",
-    "explanation": {
-      "steps": [
-        "后面有名词 cap，要用形容词性物主代词 our（我们的）。"
-      ],
-      "key_point": "有名词用 my/your/his/her/our/their；没名词用 mine/yours/his/hers/ours/theirs。"
-    },
-    "verified_by": "rule"
-  },
-  {
-    "id": "q_en_g4a_b_0839",
-    "edition_id": "pep_2026_en",
-    "node_id": "en_g4a_u6_l2",
-    "grade": 4,
-    "semester": "up",
-    "subject": "english",
-    "topic": "物主代词与单复数",
-    "knowledge_point_ids": [
-      "en_g4a_u6_kp02"
-    ],
-    "q_type": "single_choice",
-    "difficulty": 2,
-    "source_tag": "名词性物主代词",
-    "stem": "This book is ______.",
-    "media": {},
-    "options": [
-      {
-        "key": "A",
-        "text": "their"
-      },
-      {
-        "key": "B",
-        "text": "them"
-      },
-      {
-        "key": "C",
-        "text": "theirs"
-      },
-      {
-        "key": "D",
-        "text": "they"
-      }
-    ],
-    "answer": "C",
-    "explanation": {
-      "steps": [
-        "横线后面没有名词，要用名词性物主代词 theirs（他们的）。"
       ],
       "key_point": "mine = my + 名词，单独放句末。"
     },
@@ -36905,51 +34943,6 @@
     "verified_by": "rule"
   },
   {
-    "id": "q_en_g4a_b_0914",
-    "edition_id": "pep_2026_en",
-    "node_id": "en_g4a_u6_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "english",
-    "topic": "情景交际与阅读",
-    "knowledge_point_ids": [
-      "en_g4a_u6_kp01"
-    ],
-    "q_type": "single_choice",
-    "difficulty": 1,
-    "source_tag": "情景问答",
-    "stem": "— Whose socks are these?\n— ______",
-    "media": {
-      "audio_text": "Whose socks are these?"
-    },
-    "options": [
-      {
-        "key": "A",
-        "text": "He can cook."
-      },
-      {
-        "key": "B",
-        "text": "It's my brother's."
-      },
-      {
-        "key": "C",
-        "text": "They're my brother's."
-      },
-      {
-        "key": "D",
-        "text": "I like spring."
-      }
-    ],
-    "answer": "C",
-    "explanation": {
-      "steps": [
-        "根据问句意思与代词匹配，正确回答是：They're my brother's."
-      ],
-      "key_point": "抓疑问词（What/How/Whose/Which）和单复数性别。"
-    },
-    "verified_by": "rule"
-  },
-  {
     "id": "q_en_g4a_b_0915",
     "edition_id": "pep_2026_en",
     "node_id": "en_g4a_u6_l2",
@@ -37040,51 +35033,6 @@
     "verified_by": "rule"
   },
   {
-    "id": "q_en_g4a_b_0917",
-    "edition_id": "pep_2026_en",
-    "node_id": "en_g4a_u1_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "english",
-    "topic": "情景交际与阅读",
-    "knowledge_point_ids": [
-      "en_g4a_u1_kp01"
-    ],
-    "q_type": "single_choice",
-    "difficulty": 1,
-    "source_tag": "情景问答",
-    "stem": "— What's your mother's job?\n— ______",
-    "media": {
-      "audio_text": "What's your mother's job?"
-    },
-    "options": [
-      {
-        "key": "A",
-        "text": "She's a kind doctor."
-      },
-      {
-        "key": "B",
-        "text": "I can sweep the floor."
-      },
-      {
-        "key": "C",
-        "text": "He's a farmer."
-      },
-      {
-        "key": "D",
-        "text": "It's cold in winter."
-      }
-    ],
-    "answer": "A",
-    "explanation": {
-      "steps": [
-        "根据问句意思与代词匹配，正确回答是：She's a kind doctor."
-      ],
-      "key_point": "抓疑问词（What/How/Whose/Which）和单复数性别。"
-    },
-    "verified_by": "rule"
-  },
-  {
     "id": "q_en_g4a_b_0918",
     "edition_id": "pep_2026_en",
     "node_id": "en_g4a_u1_l2",
@@ -37169,96 +35117,6 @@
     "explanation": {
       "steps": [
         "根据问句意思与代词匹配，正确回答是：He is tall and has short hair."
-      ],
-      "key_point": "抓疑问词（What/How/Whose/Which）和单复数性别。"
-    },
-    "verified_by": "rule"
-  },
-  {
-    "id": "q_en_g4a_b_0920",
-    "edition_id": "pep_2026_en",
-    "node_id": "en_g4a_u3_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "english",
-    "topic": "情景交际与阅读",
-    "knowledge_point_ids": [
-      "en_g4a_u3_kp01"
-    ],
-    "q_type": "single_choice",
-    "difficulty": 1,
-    "source_tag": "情景问答",
-    "stem": "— What's near your home?\n— ______",
-    "media": {
-      "audio_text": "What's near your home?"
-    },
-    "options": [
-      {
-        "key": "A",
-        "text": "I like summer."
-      },
-      {
-        "key": "B",
-        "text": "There is a nice library and a park."
-      },
-      {
-        "key": "C",
-        "text": "She is cooking."
-      },
-      {
-        "key": "D",
-        "text": "He's very quiet."
-      }
-    ],
-    "answer": "B",
-    "explanation": {
-      "steps": [
-        "根据问句意思与代词匹配，正确回答是：There is a nice library and a park."
-      ],
-      "key_point": "抓疑问词（What/How/Whose/Which）和单复数性别。"
-    },
-    "verified_by": "rule"
-  },
-  {
-    "id": "q_en_g4a_b_0921",
-    "edition_id": "pep_2026_en",
-    "node_id": "en_g4a_u4_l2",
-    "grade": 4,
-    "semester": "up",
-    "subject": "english",
-    "topic": "情景交际与阅读",
-    "knowledge_point_ids": [
-      "en_g4a_u4_kp02"
-    ],
-    "q_type": "single_choice",
-    "difficulty": 1,
-    "source_tag": "情景问答",
-    "stem": "— What is the firefighter doing?\n— ______",
-    "media": {
-      "audio_text": "What is the firefighter doing?"
-    },
-    "options": [
-      {
-        "key": "A",
-        "text": "It's cloudy."
-      },
-      {
-        "key": "B",
-        "text": "He is helping people stay safe."
-      },
-      {
-        "key": "C",
-        "text": "They're Sarah's."
-      },
-      {
-        "key": "D",
-        "text": "He helps yesterday."
-      }
-    ],
-    "answer": "B",
-    "explanation": {
-      "steps": [
-        "根据问句意思与代词匹配，正确回答是：He is helping people stay safe."
       ],
       "key_point": "抓疑问词（What/How/Whose/Which）和单复数性别。"
     },
@@ -38975,51 +36833,6 @@
     "verified_by": "rule"
   },
   {
-    "id": "q_en_g4a_b_0960",
-    "edition_id": "pep_2026_en",
-    "node_id": "en_g4a_u7_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "english",
-    "topic": "情景交际与阅读",
-    "knowledge_point_ids": [
-      "en_g4a_u7_kp01"
-    ],
-    "q_type": "single_choice",
-    "difficulty": 2,
-    "source_tag": "微阅读理解",
-    "stem": "阅读短文回答问题：\n\"I have a best friend, Leo. He is tall and strong. He has short hair. He often plays basketball after school. Right now he is doing his homework.\"\n\n问题：What is Leo doing right now?",
-    "media": {
-      "audio_text": "I have a best friend, Leo. He is tall and strong. He has short hair. He often plays basketball after school. Right now he is doing his homework."
-    },
-    "options": [
-      {
-        "key": "A",
-        "text": "He is singing."
-      },
-      {
-        "key": "B",
-        "text": "He is doing his homework."
-      },
-      {
-        "key": "C",
-        "text": "He is playing basketball."
-      },
-      {
-        "key": "D",
-        "text": "He is watching TV."
-      }
-    ],
-    "answer": "B",
-    "explanation": {
-      "steps": [
-        "回到原文定位关键句，可得答案：He is doing his homework."
-      ],
-      "key_point": "阅读题一定回原文找证据词！"
-    },
-    "verified_by": "rule"
-  },
-  {
     "id": "q_en_g4a_b_0961",
     "edition_id": "pep_2026_en",
     "node_id": "en_g4a_u7_l1",
@@ -39104,51 +36917,6 @@
     "explanation": {
       "steps": [
         "回到原文定位关键句，可得答案：Sunny and warm."
-      ],
-      "key_point": "阅读题一定回原文找证据词！"
-    },
-    "verified_by": "rule"
-  },
-  {
-    "id": "q_en_g4a_b_0963",
-    "edition_id": "pep_2026_en",
-    "node_id": "en_g4a_u7_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "english",
-    "topic": "情景交际与阅读",
-    "knowledge_point_ids": [
-      "en_g4a_u7_kp01"
-    ],
-    "q_type": "single_choice",
-    "difficulty": 2,
-    "source_tag": "微阅读理解",
-    "stem": "阅读短文回答问题：\n\"I have a best friend, Leo. He is tall and strong. He has short hair. He often plays basketball after school. Right now he is doing his homework.\"\n\n问题：What is Leo doing right now?",
-    "media": {
-      "audio_text": "I have a best friend, Leo. He is tall and strong. He has short hair. He often plays basketball after school. Right now he is doing his homework."
-    },
-    "options": [
-      {
-        "key": "A",
-        "text": "He is watching TV."
-      },
-      {
-        "key": "B",
-        "text": "He is playing basketball."
-      },
-      {
-        "key": "C",
-        "text": "He is singing."
-      },
-      {
-        "key": "D",
-        "text": "He is doing his homework."
-      }
-    ],
-    "answer": "D",
-    "explanation": {
-      "steps": [
-        "回到原文定位关键句，可得答案：He is doing his homework."
       ],
       "key_point": "阅读题一定回原文找证据词！"
     },
@@ -39470,51 +37238,6 @@
     "verified_by": "rule"
   },
   {
-    "id": "q_en_g4a_b_0971",
-    "edition_id": "pep_2026_en",
-    "node_id": "en_g4a_u7_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "english",
-    "topic": "情景交际与阅读",
-    "knowledge_point_ids": [
-      "en_g4a_u7_kp01"
-    ],
-    "q_type": "single_choice",
-    "difficulty": 2,
-    "source_tag": "微阅读理解",
-    "stem": "阅读短文回答问题：\n\"Look! We are in the park. It is sunny and warm today. Tom is flying a kite. Lucy is reading a book under a tree. I am running with my dog.\"\n\n问题：What is Tom doing?",
-    "media": {
-      "audio_text": "Look! We are in the park. It is sunny and warm today. Tom is flying a kite. Lucy is reading a book under a tree. I am running with my dog."
-    },
-    "options": [
-      {
-        "key": "A",
-        "text": "He is reading."
-      },
-      {
-        "key": "B",
-        "text": "He is flying a kite."
-      },
-      {
-        "key": "C",
-        "text": "He is cooking."
-      },
-      {
-        "key": "D",
-        "text": "He is sleeping."
-      }
-    ],
-    "answer": "B",
-    "explanation": {
-      "steps": [
-        "回到原文定位关键句，可得答案：He is flying a kite."
-      ],
-      "key_point": "阅读题一定回原文找证据词！"
-    },
-    "verified_by": "rule"
-  },
-  {
     "id": "q_en_g4a_b_0972",
     "edition_id": "pep_2026_en",
     "node_id": "en_g4a_u7_l1",
@@ -39644,96 +37367,6 @@
     "explanation": {
       "steps": [
         "回到原文定位关键句，可得答案：Sunny and warm."
-      ],
-      "key_point": "阅读题一定回原文找证据词！"
-    },
-    "verified_by": "rule"
-  },
-  {
-    "id": "q_en_g4a_b_0975",
-    "edition_id": "pep_2026_en",
-    "node_id": "en_g4a_u7_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "english",
-    "topic": "情景交际与阅读",
-    "knowledge_point_ids": [
-      "en_g4a_u7_kp01"
-    ],
-    "q_type": "single_choice",
-    "difficulty": 2,
-    "source_tag": "微阅读理解",
-    "stem": "阅读短文回答问题：\n\"I have a best friend, Leo. He is tall and strong. He has short hair. He often plays basketball after school. Right now he is doing his homework.\"\n\n问题：What is Leo doing right now?",
-    "media": {
-      "audio_text": "I have a best friend, Leo. He is tall and strong. He has short hair. He often plays basketball after school. Right now he is doing his homework."
-    },
-    "options": [
-      {
-        "key": "A",
-        "text": "He is playing basketball."
-      },
-      {
-        "key": "B",
-        "text": "He is singing."
-      },
-      {
-        "key": "C",
-        "text": "He is watching TV."
-      },
-      {
-        "key": "D",
-        "text": "He is doing his homework."
-      }
-    ],
-    "answer": "D",
-    "explanation": {
-      "steps": [
-        "回到原文定位关键句，可得答案：He is doing his homework."
-      ],
-      "key_point": "阅读题一定回原文找证据词！"
-    },
-    "verified_by": "rule"
-  },
-  {
-    "id": "q_en_g4a_b_0976",
-    "edition_id": "pep_2026_en",
-    "node_id": "en_g4a_u7_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "english",
-    "topic": "情景交际与阅读",
-    "knowledge_point_ids": [
-      "en_g4a_u7_kp01"
-    ],
-    "q_type": "single_choice",
-    "difficulty": 2,
-    "source_tag": "微阅读理解",
-    "stem": "阅读短文回答问题：\n\"Hello! I'm Amy. My father is a factory worker. My mother is a doctor. I often sweep the floor and clean the room at home.\"\n\n问题：How does Amy help at home?",
-    "media": {
-      "audio_text": "Hello! I'm Amy. My father is a factory worker. My mother is a doctor. I often sweep the floor and clean the room at home."
-    },
-    "options": [
-      {
-        "key": "A",
-        "text": "She swims."
-      },
-      {
-        "key": "B",
-        "text": "She sweeps the floor and cleans the room."
-      },
-      {
-        "key": "C",
-        "text": "She flies a kite."
-      },
-      {
-        "key": "D",
-        "text": "She drives a bus."
-      }
-    ],
-    "answer": "B",
-    "explanation": {
-      "steps": [
-        "回到原文定位关键句，可得答案：She sweeps the floor and cleans the room."
       ],
       "key_point": "阅读题一定回原文找证据词！"
     },
@@ -40049,51 +37682,6 @@
     "explanation": {
       "steps": [
         "回到原文定位关键句，可得答案：He is flying a kite."
-      ],
-      "key_point": "阅读题一定回原文找证据词！"
-    },
-    "verified_by": "rule"
-  },
-  {
-    "id": "q_en_g4a_b_0984",
-    "edition_id": "pep_2026_en",
-    "node_id": "en_g4a_u7_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "english",
-    "topic": "情景交际与阅读",
-    "knowledge_point_ids": [
-      "en_g4a_u7_kp01"
-    ],
-    "q_type": "single_choice",
-    "difficulty": 2,
-    "source_tag": "微阅读理解",
-    "stem": "阅读短文回答问题：\n\"I have a best friend, Leo. He is tall and strong. He has short hair. He often plays basketball after school. Right now he is doing his homework.\"\n\n问题：What is Leo doing right now?",
-    "media": {
-      "audio_text": "I have a best friend, Leo. He is tall and strong. He has short hair. He often plays basketball after school. Right now he is doing his homework."
-    },
-    "options": [
-      {
-        "key": "A",
-        "text": "He is watching TV."
-      },
-      {
-        "key": "B",
-        "text": "He is playing basketball."
-      },
-      {
-        "key": "C",
-        "text": "He is singing."
-      },
-      {
-        "key": "D",
-        "text": "He is doing his homework."
-      }
-    ],
-    "answer": "D",
-    "explanation": {
-      "steps": [
-        "回到原文定位关键句，可得答案：He is doing his homework."
       ],
       "key_point": "阅读题一定回原文找证据词！"
     },
@@ -40454,51 +38042,6 @@
     "explanation": {
       "steps": [
         "回到原文定位关键句，可得答案：Under a tree."
-      ],
-      "key_point": "阅读题一定回原文找证据词！"
-    },
-    "verified_by": "rule"
-  },
-  {
-    "id": "q_en_g4a_b_0993",
-    "edition_id": "pep_2026_en",
-    "node_id": "en_g4a_u7_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "english",
-    "topic": "情景交际与阅读",
-    "knowledge_point_ids": [
-      "en_g4a_u7_kp01"
-    ],
-    "q_type": "single_choice",
-    "difficulty": 2,
-    "source_tag": "微阅读理解",
-    "stem": "阅读短文回答问题：\n\"I have a best friend, Leo. He is tall and strong. He has short hair. He often plays basketball after school. Right now he is doing his homework.\"\n\n问题：What is Leo doing right now?",
-    "media": {
-      "audio_text": "I have a best friend, Leo. He is tall and strong. He has short hair. He often plays basketball after school. Right now he is doing his homework."
-    },
-    "options": [
-      {
-        "key": "A",
-        "text": "He is watching TV."
-      },
-      {
-        "key": "B",
-        "text": "He is singing."
-      },
-      {
-        "key": "C",
-        "text": "He is playing basketball."
-      },
-      {
-        "key": "D",
-        "text": "He is doing his homework."
-      }
-    ],
-    "answer": "D",
-    "explanation": {
-      "steps": [
-        "回到原文定位关键句，可得答案：He is doing his homework."
       ],
       "key_point": "阅读题一定回原文找证据词！"
     },

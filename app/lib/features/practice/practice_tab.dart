@@ -509,6 +509,38 @@ class PracticeTabState extends State<PracticeTab> {
     widget.onDataChanged();
   }
 
+  Future<void> _startEnglishBlindListening() async {
+    final qs = await LocalDb.instance.getAudioQuestions(
+      grade: _grade,
+      semester: _semester,
+      subject: 'english',
+      limit: 15,
+    );
+    if (qs.isEmpty || !mounted) {
+      if (mounted) {
+        ScaffoldMessenger.of(context).showSnackBar(
+          const SnackBar(content: Text('当前暂无带音频的英语听力题')),
+        );
+      }
+      return;
+    }
+    await Navigator.of(context).push(
+      MaterialPageRoute(
+        builder: (_) => PracticeSessionPage(
+          title: '英语盲听专练（${qs.length}题）',
+          mode: 'listening',
+          grade: _grade,
+          semester: _semester,
+          subject: 'english',
+          questions: qs,
+          blindListening: true,
+        ),
+      ),
+    );
+    await reload();
+    widget.onDataChanged();
+  }
+
   Future<void> _startMockPaper() async {
     final style = SubjectStyle.of(widget.selectedSubject);
     final qs = await LocalDb.instance.getQuestionsSmart(
@@ -587,6 +619,80 @@ class PracticeTabState extends State<PracticeTab> {
             ),
             const SizedBox(height: 12),
 
+            // 英语专属一键「盲听专练」入口（盘活 864 条自带音频的听力题）
+            if (widget.selectedSubject == 'english') ...[
+              InkWell(
+                borderRadius: BorderRadius.circular(14),
+                onTap: _startEnglishBlindListening,
+                child: Container(
+                  padding: const EdgeInsets.symmetric(
+                    horizontal: 14,
+                    vertical: 12,
+                  ),
+                  decoration: BoxDecoration(
+                    gradient: LinearGradient(
+                      colors: SubjectStyle.english.gradient,
+                      begin: Alignment.topLeft,
+                      end: Alignment.bottomRight,
+                    ),
+                    borderRadius: BorderRadius.circular(14),
+                  ),
+                  child: Row(
+                    children: [
+                      const Icon(
+                        Icons.headphones_rounded,
+                        color: AppColors.gold,
+                        size: 24,
+                      ),
+                      const SizedBox(width: 10),
+                      const Expanded(
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            Text(
+                              '英语盲听专练（先听后看）',
+                              style: TextStyle(
+                                fontSize: 14,
+                                fontWeight: FontWeight.w900,
+                                color: Colors.white,
+                              ),
+                            ),
+                            SizedBox(height: 2),
+                            Text(
+                              '作答前隐藏题干 · 支持 0.75× 慢速清晰重播',
+                              style: TextStyle(
+                                fontSize: 11.5,
+                                color: Colors.white70,
+                              ),
+                            ),
+                          ],
+                        ),
+                      ),
+                      Container(
+                        padding: const EdgeInsets.symmetric(
+                          horizontal: 11,
+                          vertical: 5,
+                        ),
+                        decoration: BoxDecoration(
+                          color: AppColors.gold,
+                          borderRadius: BorderRadius.circular(16),
+                        ),
+                        child: const Text(
+                          '去听练 →',
+                          style: TextStyle(
+                            fontSize: 11.5,
+                            fontWeight: FontWeight.w900,
+                            color: AppColors.goldInk,
+                          ),
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
+              ),
+              const SizedBox(height: 12),
+            ],
+
             // 练习维度切换：知识点专项（默认） / 试卷题型 / 单元与模拟
             Container(
               padding: const EdgeInsets.all(4),
@@ -652,134 +758,149 @@ class PracticeTabState extends State<PracticeTab> {
   }
 
   Widget _buildTopicsList(SubjectStyle style) {
-    return Column(
-      children: [
-        for (var i = 0; i < _topics.length; i++) ...[
-          if (i > 0) const SizedBox(height: 10),
-          Builder(
-            builder: (_) {
-              final t = _topics[i];
-              final pal =
-                  AppColors.topicPalette[i % AppColors.topicPalette.length];
-              final meta = _topicMeta[t.topic] ??
-                  (icon: style.shortLabel, tag: '核心专题');
-              final stat = _topicStats[t.topic];
-              final att = stat?.attempts ?? 0;
-              final pct = att == 0 ? 0.0 : (stat!.correct / att);
-              final statusLabel = att == 0
-                  ? '未练 · ${t.count}题'
-                  : '掌握 ${(pct * 100).round()}% · ${t.count}题';
+    return Container(
+      decoration: BoxDecoration(
+        color: AppColors.surface,
+        borderRadius: BorderRadius.circular(14),
+        border: Border.all(color: AppColors.border),
+      ),
+      child: Column(
+        children: [
+          for (var i = 0; i < _topics.length; i++) ...[
+            if (i > 0)
+              const Divider(
+                height: 1,
+                thickness: 0.7,
+                indent: 66,
+                color: Color(0xFFE7E2D4),
+              ),
+            Builder(
+              builder: (_) {
+                final t = _topics[i];
+                final pal =
+                    AppColors.topicPalette[i % AppColors.topicPalette.length];
+                final meta = _topicMeta[t.topic] ??
+                    (icon: style.shortLabel, tag: '核心专题');
+                final stat = _topicStats[t.topic];
+                final att = stat?.attempts ?? 0;
+                final pct = att == 0 ? 0.0 : (stat!.correct / att);
+                final statusLabel = att == 0
+                    ? '未练 · ${t.count}题'
+                    : '掌握 ${(pct * 100).round()}% · ${t.count}题';
 
-              return InkWell(
-                borderRadius: BorderRadius.circular(18),
-                onTap: () => _launchSheet(
-                  title: '${style.label} · ${t.topic}',
-                  mode: 'topic',
-                  topics: [t.topic],
-                ),
-                child: Container(
-                  padding: const EdgeInsets.all(13),
-                  decoration: AppColors.paperCard(radius: 18),
-                  child: Row(
-                    children: [
-                      Container(
-                        width: 42,
-                        height: 42,
-                        decoration: BoxDecoration(
-                          color: pal.bg,
-                          borderRadius: BorderRadius.circular(12),
-                        ),
-                        child: Center(
-                          child: Text(
-                            meta.icon,
-                            style: TextStyle(
-                              fontSize: meta.icon.length > 1 ? 12.5 : 15,
-                              fontWeight: FontWeight.w900,
-                              color: pal.fg,
+                return InkWell(
+                  onTap: () => _launchSheet(
+                    title: '${style.label} · ${t.topic}',
+                    mode: 'topic',
+                    topics: [t.topic],
+                  ),
+                  child: Padding(
+                    padding: const EdgeInsets.symmetric(
+                      horizontal: 13,
+                      vertical: 12,
+                    ),
+                    child: Row(
+                      children: [
+                        Container(
+                          width: 40,
+                          height: 40,
+                          decoration: BoxDecoration(
+                            color: pal.bg,
+                            borderRadius: BorderRadius.circular(9),
+                          ),
+                          child: Center(
+                            child: Text(
+                              meta.icon,
+                              style: TextStyle(
+                                fontSize: meta.icon.length > 1 ? 12 : 14.5,
+                                fontWeight: FontWeight.w900,
+                                color: pal.fg,
+                              ),
                             ),
                           ),
                         ),
-                      ),
-                      const SizedBox(width: 12),
-                      Expanded(
-                        child: Column(
-                          crossAxisAlignment: CrossAxisAlignment.start,
-                          children: [
-                            Row(
-                              children: [
-                                Flexible(
-                                  child: Text(
-                                    t.topic,
-                                    maxLines: 1,
-                                    overflow: TextOverflow.ellipsis,
+                        const SizedBox(width: 12),
+                        Expanded(
+                          child: Column(
+                            crossAxisAlignment: CrossAxisAlignment.start,
+                            children: [
+                              Row(
+                                children: [
+                                  Flexible(
+                                    child: Text(
+                                      t.topic,
+                                      maxLines: 1,
+                                      overflow: TextOverflow.ellipsis,
+                                      style: const TextStyle(
+                                        fontSize: 14.5,
+                                        fontWeight: FontWeight.w800,
+                                        color: AppColors.textPrimary,
+                                      ),
+                                    ),
+                                  ),
+                                  const SizedBox(width: 6),
+                                  Container(
+                                    padding: const EdgeInsets.symmetric(
+                                      horizontal: 6,
+                                      vertical: 1.5,
+                                    ),
+                                    decoration: BoxDecoration(
+                                      color: pal.bg,
+                                      borderRadius: BorderRadius.circular(5),
+                                    ),
+                                    child: Text(
+                                      meta.tag,
+                                      style: TextStyle(
+                                        fontSize: 10.5,
+                                        fontWeight: FontWeight.w700,
+                                        color: pal.fg,
+                                      ),
+                                    ),
+                                  ),
+                                ],
+                              ),
+                              const SizedBox(height: 6),
+                              Row(
+                                children: [
+                                  Expanded(
+                                    child: ClipRRect(
+                                      borderRadius: BorderRadius.circular(3),
+                                      child: LinearProgressIndicator(
+                                        value: pct,
+                                        minHeight: 4.5,
+                                        backgroundColor: AppColors.surfaceAlt,
+                                        valueColor:
+                                            AlwaysStoppedAnimation(pal.fg),
+                                      ),
+                                    ),
+                                  ),
+                                  const SizedBox(width: 8),
+                                  Text(
+                                    statusLabel,
                                     style: const TextStyle(
-                                      fontSize: 14.5,
-                                      fontWeight: FontWeight.w800,
-                                      color: AppColors.textPrimary,
+                                      fontSize: 11.5,
+                                      color: AppColors.textSecondary,
                                     ),
                                   ),
-                                ),
-                                const SizedBox(width: 6),
-                                Container(
-                                  padding: const EdgeInsets.symmetric(
-                                    horizontal: 6,
-                                    vertical: 1.5,
-                                  ),
-                                  decoration: BoxDecoration(
-                                    color: pal.bg,
-                                    borderRadius: BorderRadius.circular(6),
-                                  ),
-                                  child: Text(
-                                    meta.tag,
-                                    style: TextStyle(
-                                      fontSize: 10.5,
-                                      fontWeight: FontWeight.w700,
-                                      color: pal.fg,
-                                    ),
-                                  ),
-                                ),
-                              ],
-                            ),
-                            const SizedBox(height: 6),
-                            Row(
-                              children: [
-                                Expanded(
-                                  child: ClipRRect(
-                                    borderRadius: BorderRadius.circular(4),
-                                    child: LinearProgressIndicator(
-                                      value: pct,
-                                      minHeight: 5.5,
-                                      backgroundColor: AppColors.surfaceAlt,
-                                      valueColor: AlwaysStoppedAnimation(pal.fg),
-                                    ),
-                                  ),
-                                ),
-                                const SizedBox(width: 8),
-                                Text(
-                                  statusLabel,
-                                  style: const TextStyle(
-                                    fontSize: 11.5,
-                                    color: AppColors.textSecondary,
-                                  ),
-                                ),
-                              ],
-                            ),
-                          ],
+                                ],
+                              ),
+                            ],
+                          ),
                         ),
-                      ),
-                      const SizedBox(width: 6),
-                      const Icon(
-                        Icons.chevron_right_rounded,
-                        color: AppColors.textSecondary,
-                      ),
-                    ],
+                        const SizedBox(width: 6),
+                        const Icon(
+                          Icons.chevron_right_rounded,
+                          color: AppColors.textSecondary,
+                        ),
+                      ],
+                    ),
                   ),
-                ),
-              );
-            },
-          ),
+                );
+              },
+            ),
+          ],
         ],
-      ],
+      ),
     );
   }
 
@@ -801,15 +922,26 @@ class PracticeTabState extends State<PracticeTab> {
         final cnt =
             s.topics.fold<int>(0, (sum, tp) => sum + (topicCountMap[tp] ?? 0));
         return InkWell(
-          borderRadius: BorderRadius.circular(20),
-          onTap: () => _launchSheet(
-            title: '${SubjectStyle.of(widget.selectedSubject).label} · ${s.name}',
-            mode: 'exam_section',
-            topics: s.topics,
-          ),
+          borderRadius: BorderRadius.circular(16),
+          onTap: () {
+            if (widget.selectedSubject == 'english' && s.name == '听力训练') {
+              _startEnglishBlindListening();
+            } else {
+              _launchSheet(
+                title:
+                    '${SubjectStyle.of(widget.selectedSubject).label} · ${s.name}',
+                mode: 'exam_section',
+                topics: s.topics,
+              );
+            }
+          },
           child: Container(
             padding: const EdgeInsets.all(14),
-            decoration: AppColors.paperCard(radius: 20),
+            decoration: BoxDecoration(
+              color: AppColors.surface,
+              borderRadius: BorderRadius.circular(16),
+              border: Border.all(color: AppColors.border),
+            ),
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [

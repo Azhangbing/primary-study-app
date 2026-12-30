@@ -20,6 +20,35 @@
         "text": "1. What's your father's job? → He's a doctor.\n2. How can we help our family? → We can sweep the floor.\n3. What does she look like? → She has long hair and big eyes.\n4. What's the weather like? → It's sunny and warm.\n5. Whose socks are these? → They're mine."
       },
       {
+        "type": "vocab",
+        "items": [
+          {
+            "word": "community",
+            "phonetic": "/kəˈmjuːnəti/",
+            "meaning": "社区",
+            "example": "Everyone helps keep our community clean."
+          },
+          {
+            "word": "weather",
+            "phonetic": "/ˈweðə(r)/",
+            "meaning": "天气",
+            "example": "What's the weather like in autumn?"
+          },
+          {
+            "word": "season",
+            "phonetic": "/ˈsiːzn/",
+            "meaning": "季节",
+            "example": "Which season do you like best?"
+          },
+          {
+            "word": "whose",
+            "phonetic": "/huːz/",
+            "meaning": "谁的（提问物品归属）",
+            "example": "Whose sweater is this? It's mine."
+          }
+        ]
+      },
+      {
         "type": "tip",
         "text": "总复习框架：① 职业问答（What's ... job?）② 描述朋友（is + 形容词 / has + 部位）③ 社区与 There be ④ 现在进行时（Look! + be doing）⑤ 天气穿着 ⑥ 归属（Whose + 单复数 + 名词性物主代词）。"
       },

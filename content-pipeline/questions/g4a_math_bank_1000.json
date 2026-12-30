@@ -7128,49 +7128,6 @@
     "verified_by": "rule"
   },
   {
-    "id": "q_math_g4a_b_0182",
-    "edition_id": "renjiao_2026_math",
-    "node_id": "math_g4a_u2_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "math",
-    "topic": "角的度量与分类",
-    "knowledge_point_ids": [
-      "math_g4a_u2_kp01"
-    ],
-    "q_type": "single_choice",
-    "difficulty": 1,
-    "source_tag": "角的分类",
-    "stem": "一个 43° 的角属于（  ）。",
-    "media": {},
-    "options": [
-      {
-        "key": "A",
-        "text": "锐角"
-      },
-      {
-        "key": "B",
-        "text": "直角"
-      },
-      {
-        "key": "C",
-        "text": "钝角"
-      },
-      {
-        "key": "D",
-        "text": "平角"
-      }
-    ],
-    "answer": "A",
-    "explanation": {
-      "steps": [
-        "43° 属于锐角范围。"
-      ],
-      "key_point": "锐角<90°=直角<钝角<180°=平角。"
-    },
-    "verified_by": "rule"
-  },
-  {
     "id": "q_math_g4a_b_0183",
     "edition_id": "renjiao_2026_math",
     "node_id": "math_g4a_u2_l1",
@@ -7472,49 +7429,6 @@
     "verified_by": "rule"
   },
   {
-    "id": "q_math_g4a_b_0190",
-    "edition_id": "renjiao_2026_math",
-    "node_id": "math_g4a_u2_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "math",
-    "topic": "角的度量与分类",
-    "knowledge_point_ids": [
-      "math_g4a_u2_kp01"
-    ],
-    "q_type": "single_choice",
-    "difficulty": 1,
-    "source_tag": "角的分类",
-    "stem": "一个 65° 的角属于（  ）。",
-    "media": {},
-    "options": [
-      {
-        "key": "A",
-        "text": "锐角"
-      },
-      {
-        "key": "B",
-        "text": "直角"
-      },
-      {
-        "key": "C",
-        "text": "钝角"
-      },
-      {
-        "key": "D",
-        "text": "平角"
-      }
-    ],
-    "answer": "A",
-    "explanation": {
-      "steps": [
-        "65° 属于锐角范围。"
-      ],
-      "key_point": "锐角<90°=直角<钝角<180°=平角。"
-    },
-    "verified_by": "rule"
-  },
-  {
     "id": "q_math_g4a_b_0191",
     "edition_id": "renjiao_2026_math",
     "node_id": "math_g4a_u2_l1",
@@ -7687,49 +7601,6 @@
     "verified_by": "rule"
   },
   {
-    "id": "q_math_g4a_b_0195",
-    "edition_id": "renjiao_2026_math",
-    "node_id": "math_g4a_u2_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "math",
-    "topic": "角的度量与分类",
-    "knowledge_point_ids": [
-      "math_g4a_u2_kp01"
-    ],
-    "q_type": "single_choice",
-    "difficulty": 1,
-    "source_tag": "角的分类",
-    "stem": "一个 64° 的角属于（  ）。",
-    "media": {},
-    "options": [
-      {
-        "key": "A",
-        "text": "锐角"
-      },
-      {
-        "key": "B",
-        "text": "直角"
-      },
-      {
-        "key": "C",
-        "text": "钝角"
-      },
-      {
-        "key": "D",
-        "text": "平角"
-      }
-    ],
-    "answer": "A",
-    "explanation": {
-      "steps": [
-        "64° 属于锐角范围。"
-      ],
-      "key_point": "锐角<90°=直角<钝角<180°=平角。"
-    },
-    "verified_by": "rule"
-  },
-  {
     "id": "q_math_g4a_b_0196",
     "edition_id": "renjiao_2026_math",
     "node_id": "math_g4a_u2_l1",
@@ -7767,92 +7638,6 @@
     "explanation": {
       "steps": [
         "19° 属于锐角范围。"
-      ],
-      "key_point": "锐角<90°=直角<钝角<180°=平角。"
-    },
-    "verified_by": "rule"
-  },
-  {
-    "id": "q_math_g4a_b_0197",
-    "edition_id": "renjiao_2026_math",
-    "node_id": "math_g4a_u2_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "math",
-    "topic": "角的度量与分类",
-    "knowledge_point_ids": [
-      "math_g4a_u2_kp01"
-    ],
-    "q_type": "single_choice",
-    "difficulty": 1,
-    "source_tag": "角的分类",
-    "stem": "一个 64° 的角属于（  ）。",
-    "media": {},
-    "options": [
-      {
-        "key": "A",
-        "text": "锐角"
-      },
-      {
-        "key": "B",
-        "text": "直角"
-      },
-      {
-        "key": "C",
-        "text": "钝角"
-      },
-      {
-        "key": "D",
-        "text": "平角"
-      }
-    ],
-    "answer": "A",
-    "explanation": {
-      "steps": [
-        "64° 属于锐角范围。"
-      ],
-      "key_point": "锐角<90°=直角<钝角<180°=平角。"
-    },
-    "verified_by": "rule"
-  },
-  {
-    "id": "q_math_g4a_b_0198",
-    "edition_id": "renjiao_2026_math",
-    "node_id": "math_g4a_u2_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "math",
-    "topic": "角的度量与分类",
-    "knowledge_point_ids": [
-      "math_g4a_u2_kp01"
-    ],
-    "q_type": "single_choice",
-    "difficulty": 1,
-    "source_tag": "角的分类",
-    "stem": "一个 31° 的角属于（  ）。",
-    "media": {},
-    "options": [
-      {
-        "key": "A",
-        "text": "锐角"
-      },
-      {
-        "key": "B",
-        "text": "直角"
-      },
-      {
-        "key": "C",
-        "text": "钝角"
-      },
-      {
-        "key": "D",
-        "text": "平角"
-      }
-    ],
-    "answer": "A",
-    "explanation": {
-      "steps": [
-        "31° 属于锐角范围。"
       ],
       "key_point": "锐角<90°=直角<钝角<180°=平角。"
     },
@@ -7989,49 +7774,6 @@
   },
   {
     "id": "q_math_g4a_b_0202",
-    "edition_id": "renjiao_2026_math",
-    "node_id": "math_g4a_u2_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "math",
-    "topic": "角的度量与分类",
-    "knowledge_point_ids": [
-      "math_g4a_u2_kp01"
-    ],
-    "q_type": "single_choice",
-    "difficulty": 1,
-    "source_tag": "角的分类",
-    "stem": "一个 58° 的角属于（  ）。",
-    "media": {},
-    "options": [
-      {
-        "key": "A",
-        "text": "锐角"
-      },
-      {
-        "key": "B",
-        "text": "直角"
-      },
-      {
-        "key": "C",
-        "text": "钝角"
-      },
-      {
-        "key": "D",
-        "text": "平角"
-      }
-    ],
-    "answer": "A",
-    "explanation": {
-      "steps": [
-        "58° 属于锐角范围。"
-      ],
-      "key_point": "锐角<90°=直角<钝角<180°=平角。"
-    },
-    "verified_by": "rule"
-  },
-  {
-    "id": "q_math_g4a_b_0203",
     "edition_id": "renjiao_2026_math",
     "node_id": "math_g4a_u2_l1",
     "grade": 4,
@@ -8240,49 +7982,6 @@
     "explanation": {
       "steps": [
         "149° 属于钝角范围。"
-      ],
-      "key_point": "锐角<90°=直角<钝角<180°=平角。"
-    },
-    "verified_by": "rule"
-  },
-  {
-    "id": "q_math_g4a_b_0208",
-    "edition_id": "renjiao_2026_math",
-    "node_id": "math_g4a_u2_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "math",
-    "topic": "角的度量与分类",
-    "knowledge_point_ids": [
-      "math_g4a_u2_kp01"
-    ],
-    "q_type": "single_choice",
-    "difficulty": 1,
-    "source_tag": "角的分类",
-    "stem": "一个 65° 的角属于（  ）。",
-    "media": {},
-    "options": [
-      {
-        "key": "A",
-        "text": "锐角"
-      },
-      {
-        "key": "B",
-        "text": "直角"
-      },
-      {
-        "key": "C",
-        "text": "钝角"
-      },
-      {
-        "key": "D",
-        "text": "平角"
-      }
-    ],
-    "answer": "A",
-    "explanation": {
-      "steps": [
-        "65° 属于锐角范围。"
       ],
       "key_point": "锐角<90°=直角<钝角<180°=平角。"
     },
@@ -8842,49 +8541,6 @@
     "explanation": {
       "steps": [
         "29° 属于锐角范围。"
-      ],
-      "key_point": "锐角<90°=直角<钝角<180°=平角。"
-    },
-    "verified_by": "rule"
-  },
-  {
-    "id": "q_math_g4a_b_0222",
-    "edition_id": "renjiao_2026_math",
-    "node_id": "math_g4a_u2_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "math",
-    "topic": "角的度量与分类",
-    "knowledge_point_ids": [
-      "math_g4a_u2_kp01"
-    ],
-    "q_type": "single_choice",
-    "difficulty": 1,
-    "source_tag": "角的分类",
-    "stem": "一个 27° 的角属于（  ）。",
-    "media": {},
-    "options": [
-      {
-        "key": "A",
-        "text": "锐角"
-      },
-      {
-        "key": "B",
-        "text": "直角"
-      },
-      {
-        "key": "C",
-        "text": "钝角"
-      },
-      {
-        "key": "D",
-        "text": "平角"
-      }
-    ],
-    "answer": "A",
-    "explanation": {
-      "steps": [
-        "27° 属于锐角范围。"
       ],
       "key_point": "锐角<90°=直角<钝角<180°=平角。"
     },
@@ -10655,37 +10311,6 @@
     "verify_expr": "180 - 118 == 62"
   },
   {
-    "id": "q_math_g4a_b_0269",
-    "edition_id": "renjiao_2026_math",
-    "node_id": "math_g4a_u2_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "math",
-    "topic": "角的度量与分类",
-    "knowledge_point_ids": [
-      "math_g4a_u2_kp01"
-    ],
-    "q_type": "fill_blank",
-    "difficulty": 1,
-    "source_tag": "平角计算",
-    "stem": "∠1 和 ∠2 拼成一个平角，∠1 = 58°，∠2 = ________°。",
-    "media": {},
-    "options": [],
-    "answer": "122",
-    "explanation": {
-      "steps": [
-        "180° - 58° = 122°。"
-      ],
-      "key_point": "两个角拼成平角直接用 180° 减。"
-    },
-    "verified_by": "sympy",
-    "verify_expr": "180 - 58 == 122",
-    "answer_aliases": [
-      "122°",
-      "122度"
-    ]
-  },
-  {
     "id": "q_math_g4a_b_0270",
     "edition_id": "renjiao_2026_math",
     "node_id": "math_g4a_u2_l1",
@@ -10877,36 +10502,6 @@
     "verify_expr": "90 - 17 == 73",
     "answer_aliases": [
       "73°"
-    ]
-  },
-  {
-    "id": "q_math_g4a_b_0276",
-    "edition_id": "renjiao_2026_math",
-    "node_id": "math_g4a_u2_l2",
-    "grade": 4,
-    "semester": "up",
-    "subject": "math",
-    "topic": "角的度量与分类",
-    "knowledge_point_ids": [
-      "math_g4a_u2_kp02"
-    ],
-    "q_type": "fill_blank",
-    "difficulty": 1,
-    "source_tag": "直角互余",
-    "stem": "∠1 和 ∠2 拼成一个直角，∠1 = 71°，∠2 = ________°。",
-    "media": {},
-    "options": [],
-    "answer": "19",
-    "explanation": {
-      "steps": [
-        "90° - 71° = 19°。"
-      ],
-      "key_point": "直角等于 90°。"
-    },
-    "verified_by": "sympy",
-    "verify_expr": "90 - 71 == 19",
-    "answer_aliases": [
-      "19°"
     ]
   },
   {
@@ -11120,36 +10715,6 @@
     ]
   },
   {
-    "id": "q_math_g4a_b_0284",
-    "edition_id": "renjiao_2026_math",
-    "node_id": "math_g4a_u2_l2",
-    "grade": 4,
-    "semester": "up",
-    "subject": "math",
-    "topic": "角的度量与分类",
-    "knowledge_point_ids": [
-      "math_g4a_u2_kp02"
-    ],
-    "q_type": "fill_blank",
-    "difficulty": 1,
-    "source_tag": "直角互余",
-    "stem": "∠1 和 ∠2 拼成一个直角，∠1 = 31°，∠2 = ________°。",
-    "media": {},
-    "options": [],
-    "answer": "59",
-    "explanation": {
-      "steps": [
-        "90° - 31° = 59°。"
-      ],
-      "key_point": "直角等于 90°。"
-    },
-    "verified_by": "sympy",
-    "verify_expr": "90 - 31 == 59",
-    "answer_aliases": [
-      "59°"
-    ]
-  },
-  {
     "id": "q_math_g4a_b_0285",
     "edition_id": "renjiao_2026_math",
     "node_id": "math_g4a_u2_l2",
@@ -11330,96 +10895,6 @@
     ]
   },
   {
-    "id": "q_math_g4a_b_0291",
-    "edition_id": "renjiao_2026_math",
-    "node_id": "math_g4a_u2_l2",
-    "grade": 4,
-    "semester": "up",
-    "subject": "math",
-    "topic": "角的度量与分类",
-    "knowledge_point_ids": [
-      "math_g4a_u2_kp02"
-    ],
-    "q_type": "fill_blank",
-    "difficulty": 1,
-    "source_tag": "直角互余",
-    "stem": "∠1 和 ∠2 拼成一个直角，∠1 = 31°，∠2 = ________°。",
-    "media": {},
-    "options": [],
-    "answer": "59",
-    "explanation": {
-      "steps": [
-        "90° - 31° = 59°。"
-      ],
-      "key_point": "直角等于 90°。"
-    },
-    "verified_by": "sympy",
-    "verify_expr": "90 - 31 == 59",
-    "answer_aliases": [
-      "59°"
-    ]
-  },
-  {
-    "id": "q_math_g4a_b_0292",
-    "edition_id": "renjiao_2026_math",
-    "node_id": "math_g4a_u2_l2",
-    "grade": 4,
-    "semester": "up",
-    "subject": "math",
-    "topic": "角的度量与分类",
-    "knowledge_point_ids": [
-      "math_g4a_u2_kp02"
-    ],
-    "q_type": "fill_blank",
-    "difficulty": 1,
-    "source_tag": "直角互余",
-    "stem": "∠1 和 ∠2 拼成一个直角，∠1 = 23°，∠2 = ________°。",
-    "media": {},
-    "options": [],
-    "answer": "67",
-    "explanation": {
-      "steps": [
-        "90° - 23° = 67°。"
-      ],
-      "key_point": "直角等于 90°。"
-    },
-    "verified_by": "sympy",
-    "verify_expr": "90 - 23 == 67",
-    "answer_aliases": [
-      "67°"
-    ]
-  },
-  {
-    "id": "q_math_g4a_b_0293",
-    "edition_id": "renjiao_2026_math",
-    "node_id": "math_g4a_u2_l2",
-    "grade": 4,
-    "semester": "up",
-    "subject": "math",
-    "topic": "角的度量与分类",
-    "knowledge_point_ids": [
-      "math_g4a_u2_kp02"
-    ],
-    "q_type": "fill_blank",
-    "difficulty": 1,
-    "source_tag": "直角互余",
-    "stem": "∠1 和 ∠2 拼成一个直角，∠1 = 31°，∠2 = ________°。",
-    "media": {},
-    "options": [],
-    "answer": "59",
-    "explanation": {
-      "steps": [
-        "90° - 31° = 59°。"
-      ],
-      "key_point": "直角等于 90°。"
-    },
-    "verified_by": "sympy",
-    "verify_expr": "90 - 31 == 59",
-    "answer_aliases": [
-      "59°"
-    ]
-  },
-  {
     "id": "q_math_g4a_b_0294",
     "edition_id": "renjiao_2026_math",
     "node_id": "math_g4a_u2_l2",
@@ -11447,36 +10922,6 @@
     "verify_expr": "90 - 27 == 63",
     "answer_aliases": [
       "63°"
-    ]
-  },
-  {
-    "id": "q_math_g4a_b_0295",
-    "edition_id": "renjiao_2026_math",
-    "node_id": "math_g4a_u2_l2",
-    "grade": 4,
-    "semester": "up",
-    "subject": "math",
-    "topic": "角的度量与分类",
-    "knowledge_point_ids": [
-      "math_g4a_u2_kp02"
-    ],
-    "q_type": "fill_blank",
-    "difficulty": 1,
-    "source_tag": "直角互余",
-    "stem": "∠1 和 ∠2 拼成一个直角，∠1 = 55°，∠2 = ________°。",
-    "media": {},
-    "options": [],
-    "answer": "35",
-    "explanation": {
-      "steps": [
-        "90° - 55° = 35°。"
-      ],
-      "key_point": "直角等于 90°。"
-    },
-    "verified_by": "sympy",
-    "verify_expr": "90 - 55 == 35",
-    "answer_aliases": [
-      "35°"
     ]
   },
   {
@@ -11567,66 +11012,6 @@
     "verify_expr": "90 - 29 == 61",
     "answer_aliases": [
       "61°"
-    ]
-  },
-  {
-    "id": "q_math_g4a_b_0299",
-    "edition_id": "renjiao_2026_math",
-    "node_id": "math_g4a_u2_l2",
-    "grade": 4,
-    "semester": "up",
-    "subject": "math",
-    "topic": "角的度量与分类",
-    "knowledge_point_ids": [
-      "math_g4a_u2_kp02"
-    ],
-    "q_type": "fill_blank",
-    "difficulty": 1,
-    "source_tag": "直角互余",
-    "stem": "∠1 和 ∠2 拼成一个直角，∠1 = 27°，∠2 = ________°。",
-    "media": {},
-    "options": [],
-    "answer": "63",
-    "explanation": {
-      "steps": [
-        "90° - 27° = 63°。"
-      ],
-      "key_point": "直角等于 90°。"
-    },
-    "verified_by": "sympy",
-    "verify_expr": "90 - 27 == 63",
-    "answer_aliases": [
-      "63°"
-    ]
-  },
-  {
-    "id": "q_math_g4a_b_0300",
-    "edition_id": "renjiao_2026_math",
-    "node_id": "math_g4a_u2_l2",
-    "grade": 4,
-    "semester": "up",
-    "subject": "math",
-    "topic": "角的度量与分类",
-    "knowledge_point_ids": [
-      "math_g4a_u2_kp02"
-    ],
-    "q_type": "fill_blank",
-    "difficulty": 1,
-    "source_tag": "直角互余",
-    "stem": "∠1 和 ∠2 拼成一个直角，∠1 = 55°，∠2 = ________°。",
-    "media": {},
-    "options": [],
-    "answer": "35",
-    "explanation": {
-      "steps": [
-        "90° - 55° = 35°。"
-      ],
-      "key_point": "直角等于 90°。"
-    },
-    "verified_by": "sympy",
-    "verify_expr": "90 - 55 == 35",
-    "answer_aliases": [
-      "35°"
     ]
   },
   {
@@ -14986,38 +14371,6 @@
     ]
   },
   {
-    "id": "q_math_g4a_b_0390",
-    "edition_id": "renjiao_2026_math",
-    "node_id": "math_g4a_u3_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "math",
-    "topic": "三位数乘两位数",
-    "knowledge_point_ids": [
-      "math_g4a_u3_kp01"
-    ],
-    "q_type": "fill_blank",
-    "difficulty": 2,
-    "source_tag": "竖式计算",
-    "stem": "计算：189 × 53 = ________",
-    "media": {},
-    "options": [],
-    "answer": "10017",
-    "explanation": {
-      "steps": [
-        "189 × 3 = 567",
-        "189 × 50 = 9450",
-        "合计 = 10017。"
-      ],
-      "key_point": "检查进位与末尾对齐。"
-    },
-    "verified_by": "sympy",
-    "verify_expr": "189 * 53 == 10017",
-    "answer_aliases": [
-      "10,017"
-    ]
-  },
-  {
     "id": "q_math_g4a_b_0391",
     "edition_id": "renjiao_2026_math",
     "node_id": "math_g4a_u3_l1",
@@ -18044,36 +17397,6 @@
     },
     "verified_by": "sympy",
     "verify_expr": "570 * 80 == 45600"
-  },
-  {
-    "id": "q_math_g4a_b_0473",
-    "edition_id": "renjiao_2026_math",
-    "node_id": "math_g4a_u3_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "math",
-    "topic": "三位数乘两位数",
-    "knowledge_point_ids": [
-      "math_g4a_u3_kp01"
-    ],
-    "q_type": "fill_blank",
-    "difficulty": 2,
-    "source_tag": "末尾有0乘法",
-    "stem": "计算：350 × 60 = ________",
-    "media": {},
-    "options": [],
-    "answer": "21000",
-    "explanation": {
-      "steps": [
-        "先算 35 × 6 = 210，末尾再添 2 个 0，结果 21000。"
-      ],
-      "key_point": "因数末尾有 0 时先去 0 相乘再添回。"
-    },
-    "verified_by": "sympy",
-    "verify_expr": "350 * 60 == 21000",
-    "answer_aliases": [
-      "21,000"
-    ]
   },
   {
     "id": "q_math_g4a_b_0474",
@@ -34972,36 +34295,6 @@
     ]
   },
   {
-    "id": "q_math_g4a_b_0948",
-    "edition_id": "renjiao_2026_math",
-    "node_id": "math_g4a_u5_l2",
-    "grade": 4,
-    "semester": "up",
-    "subject": "math",
-    "topic": "平行与四边形",
-    "knowledge_point_ids": [
-      "math_g4a_u5_kp01"
-    ],
-    "q_type": "fill_blank",
-    "difficulty": 2,
-    "source_tag": "平行四边形周长",
-    "stem": "一个平行四边形相邻两条边分别是 8 厘米和 16 厘米，它的周长是 ________ 厘米。",
-    "media": {},
-    "options": [],
-    "answer": "48",
-    "explanation": {
-      "steps": [
-        "对边相等，周长 = (8 + 16) × 2 = 48（厘米）。"
-      ],
-      "key_point": "平行四边形两组对边分别相等。"
-    },
-    "verified_by": "sympy",
-    "verify_expr": "(8 + 16) * 2 == 48",
-    "answer_aliases": [
-      "48厘米"
-    ]
-  },
-  {
     "id": "q_math_g4a_b_0949",
     "edition_id": "renjiao_2026_math",
     "node_id": "math_g4a_u5_l2",
@@ -35087,36 +34380,6 @@
     },
     "verified_by": "sympy",
     "verify_expr": "(14 + 15) * 2 == 58",
-    "answer_aliases": [
-      "58厘米"
-    ]
-  },
-  {
-    "id": "q_math_g4a_b_0952",
-    "edition_id": "renjiao_2026_math",
-    "node_id": "math_g4a_u5_l2",
-    "grade": 4,
-    "semester": "up",
-    "subject": "math",
-    "topic": "平行与四边形",
-    "knowledge_point_ids": [
-      "math_g4a_u5_kp01"
-    ],
-    "q_type": "fill_blank",
-    "difficulty": 2,
-    "source_tag": "平行四边形周长",
-    "stem": "一个平行四边形相邻两条边分别是 20 厘米和 9 厘米，它的周长是 ________ 厘米。",
-    "media": {},
-    "options": [],
-    "answer": "58",
-    "explanation": {
-      "steps": [
-        "对边相等，周长 = (20 + 9) × 2 = 58（厘米）。"
-      ],
-      "key_point": "平行四边形两组对边分别相等。"
-    },
-    "verified_by": "sympy",
-    "verify_expr": "(20 + 9) * 2 == 58",
     "answer_aliases": [
       "58厘米"
     ]
@@ -36279,33 +35542,6 @@
     "verify_expr": "max(18, 16, 79) == 79"
   },
   {
-    "id": "q_math_g4a_b_0988",
-    "edition_id": "renjiao_2026_math",
-    "node_id": "math_g4a_u6_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "math",
-    "topic": "条形统计图",
-    "knowledge_point_ids": [
-      "math_g4a_u6_kp02"
-    ],
-    "q_type": "fill_blank",
-    "difficulty": 2,
-    "source_tag": "每格代表几",
-    "stem": "条形统计图中 1 格代表 10 人，表示 30 人要画 ________ 格。",
-    "media": {},
-    "options": [],
-    "answer": "3",
-    "explanation": {
-      "steps": [
-        "30 ÷ 10 = 3（格）。"
-      ],
-      "key_point": "格数 = 总数量 ÷ 每格表示数。"
-    },
-    "verified_by": "sympy",
-    "verify_expr": "30 // 10 == 3"
-  },
-  {
     "id": "q_math_g4a_b_0989",
     "edition_id": "renjiao_2026_math",
     "node_id": "math_g4a_u6_l2",
@@ -36715,33 +35951,6 @@
     "verify_expr": "max(95, 34, 38) == 95"
   },
   {
-    "id": "q_math_g4a_b_1000",
-    "edition_id": "renjiao_2026_math",
-    "node_id": "math_g4a_u6_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "math",
-    "topic": "条形统计图",
-    "knowledge_point_ids": [
-      "math_g4a_u6_kp02"
-    ],
-    "q_type": "fill_blank",
-    "difficulty": 2,
-    "source_tag": "每格代表几",
-    "stem": "条形统计图中 1 格代表 10 人，表示 90 人要画 ________ 格。",
-    "media": {},
-    "options": [],
-    "answer": "9",
-    "explanation": {
-      "steps": [
-        "90 ÷ 10 = 9（格）。"
-      ],
-      "key_point": "格数 = 总数量 ÷ 每格表示数。"
-    },
-    "verified_by": "sympy",
-    "verify_expr": "90 // 10 == 9"
-  },
-  {
     "id": "q_math_g4a_b_1001",
     "edition_id": "renjiao_2026_math",
     "node_id": "math_g4a_u6_l2",
@@ -36999,33 +36208,6 @@
     "verify_expr": "max(41, 77, 42) == 77"
   },
   {
-    "id": "q_math_g4a_b_1008",
-    "edition_id": "renjiao_2026_math",
-    "node_id": "math_g4a_u6_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "math",
-    "topic": "条形统计图",
-    "knowledge_point_ids": [
-      "math_g4a_u6_kp02"
-    ],
-    "q_type": "fill_blank",
-    "difficulty": 2,
-    "source_tag": "每格代表几",
-    "stem": "条形统计图中 1 格代表 5 人，表示 20 人要画 ________ 格。",
-    "media": {},
-    "options": [],
-    "answer": "4",
-    "explanation": {
-      "steps": [
-        "20 ÷ 5 = 4（格）。"
-      ],
-      "key_point": "格数 = 总数量 ÷ 每格表示数。"
-    },
-    "verified_by": "sympy",
-    "verify_expr": "20 // 5 == 4"
-  },
-  {
     "id": "q_math_g4a_b_1009",
     "edition_id": "renjiao_2026_math",
     "node_id": "math_g4a_u6_l2",
@@ -37068,33 +36250,6 @@
     },
     "verified_by": "sympy",
     "verify_expr": "max(55, 41, 29) == 55"
-  },
-  {
-    "id": "q_math_g4a_b_1010",
-    "edition_id": "renjiao_2026_math",
-    "node_id": "math_g4a_u6_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "math",
-    "topic": "条形统计图",
-    "knowledge_point_ids": [
-      "math_g4a_u6_kp02"
-    ],
-    "q_type": "fill_blank",
-    "difficulty": 2,
-    "source_tag": "每格代表几",
-    "stem": "条形统计图中 1 格代表 10 人，表示 120 人要画 ________ 格。",
-    "media": {},
-    "options": [],
-    "answer": "12",
-    "explanation": {
-      "steps": [
-        "120 ÷ 10 = 12（格）。"
-      ],
-      "key_point": "格数 = 总数量 ÷ 每格表示数。"
-    },
-    "verified_by": "sympy",
-    "verify_expr": "120 // 10 == 12"
   },
   {
     "id": "q_math_g4a_b_1011",
@@ -37425,33 +36580,6 @@
     "verify_expr": "max(21, 84, 23) == 84"
   },
   {
-    "id": "q_math_g4a_b_1020",
-    "edition_id": "renjiao_2026_math",
-    "node_id": "math_g4a_u6_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "math",
-    "topic": "条形统计图",
-    "knowledge_point_ids": [
-      "math_g4a_u6_kp02"
-    ],
-    "q_type": "fill_blank",
-    "difficulty": 2,
-    "source_tag": "每格代表几",
-    "stem": "条形统计图中 1 格代表 10 人，表示 90 人要画 ________ 格。",
-    "media": {},
-    "options": [],
-    "answer": "9",
-    "explanation": {
-      "steps": [
-        "90 ÷ 10 = 9（格）。"
-      ],
-      "key_point": "格数 = 总数量 ÷ 每格表示数。"
-    },
-    "verified_by": "sympy",
-    "verify_expr": "90 // 10 == 9"
-  },
-  {
     "id": "q_math_g4a_b_1021",
     "edition_id": "renjiao_2026_math",
     "node_id": "math_g4a_u6_l2",
@@ -37494,33 +36622,6 @@
     },
     "verified_by": "sympy",
     "verify_expr": "max(30, 93, 49) == 93"
-  },
-  {
-    "id": "q_math_g4a_b_1022",
-    "edition_id": "renjiao_2026_math",
-    "node_id": "math_g4a_u6_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "math",
-    "topic": "条形统计图",
-    "knowledge_point_ids": [
-      "math_g4a_u6_kp02"
-    ],
-    "q_type": "fill_blank",
-    "difficulty": 2,
-    "source_tag": "每格代表几",
-    "stem": "条形统计图中 1 格代表 2 人，表示 24 人要画 ________ 格。",
-    "media": {},
-    "options": [],
-    "answer": "12",
-    "explanation": {
-      "steps": [
-        "24 ÷ 2 = 12（格）。"
-      ],
-      "key_point": "格数 = 总数量 ÷ 每格表示数。"
-    },
-    "verified_by": "sympy",
-    "verify_expr": "24 // 2 == 12"
   },
   {
     "id": "q_math_g4a_b_1023",
@@ -37780,33 +36881,6 @@
     "verify_expr": "max(87, 67, 17) == 87"
   },
   {
-    "id": "q_math_g4a_b_1030",
-    "edition_id": "renjiao_2026_math",
-    "node_id": "math_g4a_u6_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "math",
-    "topic": "条形统计图",
-    "knowledge_point_ids": [
-      "math_g4a_u6_kp02"
-    ],
-    "q_type": "fill_blank",
-    "difficulty": 2,
-    "source_tag": "每格代表几",
-    "stem": "条形统计图中 1 格代表 2 人，表示 28 人要画 ________ 格。",
-    "media": {},
-    "options": [],
-    "answer": "14",
-    "explanation": {
-      "steps": [
-        "28 ÷ 2 = 14（格）。"
-      ],
-      "key_point": "格数 = 总数量 ÷ 每格表示数。"
-    },
-    "verified_by": "sympy",
-    "verify_expr": "28 // 2 == 14"
-  },
-  {
     "id": "q_math_g4a_b_1031",
     "edition_id": "renjiao_2026_math",
     "node_id": "math_g4a_u6_l2",
@@ -37922,33 +36996,6 @@
     "verify_expr": "max(60, 39, 89) == 89"
   },
   {
-    "id": "q_math_g4a_b_1034",
-    "edition_id": "renjiao_2026_math",
-    "node_id": "math_g4a_u6_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "math",
-    "topic": "条形统计图",
-    "knowledge_point_ids": [
-      "math_g4a_u6_kp02"
-    ],
-    "q_type": "fill_blank",
-    "difficulty": 2,
-    "source_tag": "每格代表几",
-    "stem": "条形统计图中 1 格代表 10 人，表示 120 人要画 ________ 格。",
-    "media": {},
-    "options": [],
-    "answer": "12",
-    "explanation": {
-      "steps": [
-        "120 ÷ 10 = 12（格）。"
-      ],
-      "key_point": "格数 = 总数量 ÷ 每格表示数。"
-    },
-    "verified_by": "sympy",
-    "verify_expr": "120 // 10 == 12"
-  },
-  {
     "id": "q_math_g4a_b_1035",
     "edition_id": "renjiao_2026_math",
     "node_id": "math_g4a_u6_l2",
@@ -37991,33 +37038,6 @@
     },
     "verified_by": "sympy",
     "verify_expr": "max(74, 49, 70) == 74"
-  },
-  {
-    "id": "q_math_g4a_b_1036",
-    "edition_id": "renjiao_2026_math",
-    "node_id": "math_g4a_u6_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "math",
-    "topic": "条形统计图",
-    "knowledge_point_ids": [
-      "math_g4a_u6_kp02"
-    ],
-    "q_type": "fill_blank",
-    "difficulty": 2,
-    "source_tag": "每格代表几",
-    "stem": "条形统计图中 1 格代表 10 人，表示 100 人要画 ________ 格。",
-    "media": {},
-    "options": [],
-    "answer": "10",
-    "explanation": {
-      "steps": [
-        "100 ÷ 10 = 10（格）。"
-      ],
-      "key_point": "格数 = 总数量 ÷ 每格表示数。"
-    },
-    "verified_by": "sympy",
-    "verify_expr": "100 // 10 == 10"
   },
   {
     "id": "q_math_g4a_b_1037",
@@ -38135,33 +37155,6 @@
     "verify_expr": "max(77, 82, 68) == 82"
   },
   {
-    "id": "q_math_g4a_b_1040",
-    "edition_id": "renjiao_2026_math",
-    "node_id": "math_g4a_u6_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "math",
-    "topic": "条形统计图",
-    "knowledge_point_ids": [
-      "math_g4a_u6_kp02"
-    ],
-    "q_type": "fill_blank",
-    "difficulty": 2,
-    "source_tag": "每格代表几",
-    "stem": "条形统计图中 1 格代表 10 人，表示 110 人要画 ________ 格。",
-    "media": {},
-    "options": [],
-    "answer": "11",
-    "explanation": {
-      "steps": [
-        "110 ÷ 10 = 11（格）。"
-      ],
-      "key_point": "格数 = 总数量 ÷ 每格表示数。"
-    },
-    "verified_by": "sympy",
-    "verify_expr": "110 // 10 == 11"
-  },
-  {
     "id": "q_math_g4a_b_1041",
     "edition_id": "renjiao_2026_math",
     "node_id": "math_g4a_u6_l2",
@@ -38204,33 +37197,6 @@
     },
     "verified_by": "sympy",
     "verify_expr": "max(82, 64, 61) == 82"
-  },
-  {
-    "id": "q_math_g4a_b_1042",
-    "edition_id": "renjiao_2026_math",
-    "node_id": "math_g4a_u6_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "math",
-    "topic": "条形统计图",
-    "knowledge_point_ids": [
-      "math_g4a_u6_kp02"
-    ],
-    "q_type": "fill_blank",
-    "difficulty": 2,
-    "source_tag": "每格代表几",
-    "stem": "条形统计图中 1 格代表 2 人，表示 16 人要画 ________ 格。",
-    "media": {},
-    "options": [],
-    "answer": "8",
-    "explanation": {
-      "steps": [
-        "16 ÷ 2 = 8（格）。"
-      ],
-      "key_point": "格数 = 总数量 ÷ 每格表示数。"
-    },
-    "verified_by": "sympy",
-    "verify_expr": "16 // 2 == 8"
   },
   {
     "id": "q_math_g4a_b_1043",
@@ -39833,34 +38799,6 @@
     "verify_expr": "(48 - 14 * 2) // (4 - 2) == 10"
   },
   {
-    "id": "q_math_g4a_b_1086",
-    "edition_id": "renjiao_2026_math",
-    "node_id": "math_g4a_u8_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "math",
-    "topic": "鸡兔同笼",
-    "knowledge_point_ids": [
-      "math_g4a_u8_kp01"
-    ],
-    "q_type": "fill_blank",
-    "difficulty": 3,
-    "source_tag": "经典思维",
-    "stem": "共有 自行车 和 小轿车 17 个，合计 56 个轮子，自行车 有 ________ 个/只/辆。",
-    "media": {},
-    "options": [],
-    "answer": "6",
-    "explanation": {
-      "steps": [
-        "先求小轿车：(56 - 17×2) ÷ 2 = 11。",
-        "再求自行车：17 - 11 = 6。"
-      ],
-      "key_point": "算完务必代回验算总数和总脚/轮数！"
-    },
-    "verified_by": "sympy",
-    "verify_expr": "17 - ((56 - 17 * 2) // 2) == 6"
-  },
-  {
     "id": "q_math_g4a_b_1087",
     "edition_id": "renjiao_2026_math",
     "node_id": "math_g4a_u8_l1",
@@ -41237,34 +40175,6 @@
     },
     "verified_by": "sympy",
     "verify_expr": "(78 - 26 * 2) // (4 - 2) == 13"
-  },
-  {
-    "id": "q_math_g4a_b_1124",
-    "edition_id": "renjiao_2026_math",
-    "node_id": "math_g4a_u8_l1",
-    "grade": 4,
-    "semester": "up",
-    "subject": "math",
-    "topic": "鸡兔同笼",
-    "knowledge_point_ids": [
-      "math_g4a_u8_kp01"
-    ],
-    "q_type": "fill_blank",
-    "difficulty": 3,
-    "source_tag": "经典思维",
-    "stem": "共有 鸡 和 兔 28 个，合计 80 条腿，鸡 有 ________ 个/只/辆。",
-    "media": {},
-    "options": [],
-    "answer": "16",
-    "explanation": {
-      "steps": [
-        "先求兔：(80 - 28×2) ÷ 2 = 12。",
-        "再求鸡：28 - 12 = 16。"
-      ],
-      "key_point": "算完务必代回验算总数和总脚/轮数！"
-    },
-    "verified_by": "sympy",
-    "verify_expr": "28 - ((80 - 28 * 2) // 2) == 16"
   },
   {
     "id": "q_math_g4a_b_1125",

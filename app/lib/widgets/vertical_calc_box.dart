@@ -2,20 +2,23 @@ import 'package:flutter/material.dart';
 
 import '../core/theme/app_theme.dart';
 
-/// 像草稿本一样逐列右对齐展示乘法竖式计算过程
+/// 像草稿本一样逐列右对齐展示乘法竖式或等步左对齐脱式巧算过程
 class VerticalCalcBox extends StatelessWidget {
   const VerticalCalcBox({
     super.key,
     required this.verticalText,
-    this.title = '列竖式计算',
+    this.title,
   });
 
   final String verticalText;
-  final String title;
+  final String? title;
 
   @override
   Widget build(BuildContext context) {
     final lines = verticalText.split('\n');
+    final isStepCalc =
+        verticalText.contains('\n= ') && !verticalText.contains('×     ');
+    final headerTitle = title ?? (isStepCalc ? '脱式巧算过程' : '列竖式计算');
 
     return Container(
       width: double.infinity,
@@ -38,7 +41,7 @@ class VerticalCalcBox extends StatelessWidget {
               ),
               const SizedBox(width: 5),
               Text(
-                title,
+                headerTitle,
                 style: const TextStyle(
                   fontSize: 12,
                   fontWeight: FontWeight.w800,

@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 
 import '../../core/db/local_db.dart';
+import '../../core/services/app_prefs_service.dart';
 import '../../core/services/reward_service.dart';
 import '../../core/services/tts_service.dart';
 import '../../core/theme/app_theme.dart';
@@ -81,6 +82,7 @@ class _LessonDetailPageState extends State<LessonDetailPage> {
   @override
   void initState() {
     super.initState();
+    AppPrefsService.instance.ensureLoaded();
     _load();
   }
 
@@ -572,8 +574,40 @@ class _LessonDetailPageState extends State<LessonDetailPage> {
               color: AppColors.textSecondary,
             ),
           ),
-          trailing: _steps.isNotEmpty
-              ? InkWell(
+          trailing: Row(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              ListenableBuilder(
+                listenable: AppPrefsService.instance,
+                builder: (_, __) {
+                  final big = AppPrefsService.instance.largeFont;
+                  return InkWell(
+                    borderRadius: BorderRadius.circular(8),
+                    onTap: () => AppPrefsService.instance.setLargeFont(!big),
+                    child: Container(
+                      padding: const EdgeInsets.symmetric(
+                        horizontal: 8,
+                        vertical: 5,
+                      ),
+                      decoration: BoxDecoration(
+                        color: big ? style.primary : AppColors.surfaceAlt,
+                        borderRadius: BorderRadius.circular(8),
+                      ),
+                      child: Text(
+                        big ? '大字' : 'A+',
+                        style: TextStyle(
+                          fontSize: 11.5,
+                          fontWeight: FontWeight.w800,
+                          color: big ? Colors.white : AppColors.textPrimary,
+                        ),
+                      ),
+                    ),
+                  );
+                },
+              ),
+              if (_steps.isNotEmpty) ...[
+                const SizedBox(width: 6),
+                InkWell(
                   borderRadius: BorderRadius.circular(8),
                   onTap: () => setState(() => _fullNoteMode = false),
                   child: Container(
@@ -594,13 +628,28 @@ class _LessonDetailPageState extends State<LessonDetailPage> {
                       ),
                     ),
                   ),
-                )
-              : const SizedBox(width: 48),
+                ),
+              ],
+            ],
+          ),
         ),
       ),
-      body: ListView(
-        padding: const EdgeInsets.only(bottom: 36),
-        children: [
+      body: ListenableBuilder(
+        listenable: AppPrefsService.instance,
+        builder: (context, child) {
+          final mq = MediaQuery.of(context);
+          return MediaQuery(
+            data: mq.copyWith(
+              textScaler: TextScaler.linear(
+                AppPrefsService.instance.readingScale,
+              ),
+            ),
+            child: child!,
+          );
+        },
+        child: ListView(
+          padding: const EdgeInsets.only(bottom: 36),
+          children: [
           // 1. 顶部通栏彩色章节头（无圆角漂浮卡片感，如教辅篇章扉页）
           Container(
             width: double.infinity,
@@ -907,6 +956,7 @@ class _LessonDetailPageState extends State<LessonDetailPage> {
           ),
         ],
       ),
+      ),
       bottomNavigationBar: Container(
         decoration: const BoxDecoration(
           color: _paper,
@@ -1053,9 +1103,22 @@ class _LessonDetailPageState extends State<LessonDetailPage> {
           ),
         ),
       ),
-      body: ListView(
-        padding: const EdgeInsets.fromLTRB(20, 16, 20, 32),
-        children: [
+      body: ListenableBuilder(
+        listenable: AppPrefsService.instance,
+        builder: (context, child) {
+          final mq = MediaQuery.of(context);
+          return MediaQuery(
+            data: mq.copyWith(
+              textScaler: TextScaler.linear(
+                AppPrefsService.instance.readingScale,
+              ),
+            ),
+            child: child!,
+          );
+        },
+        child: ListView(
+          padding: const EdgeInsets.fromLTRB(20, 16, 20, 32),
+          children: [
           _buildFoxLine(
             style: style,
             quizMode: isQuiz,
@@ -1102,6 +1165,7 @@ class _LessonDetailPageState extends State<LessonDetailPage> {
             _buildInlineQuiz(step.question!, style),
           ],
         ],
+      ),
       ),
       bottomNavigationBar: Container(
         decoration: const BoxDecoration(

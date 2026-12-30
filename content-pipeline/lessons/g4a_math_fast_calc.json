@@ -9,12 +9,21 @@
     "title": "多位数简便运算与凑整巧算（拓展专题）",
     "summary": "掌握加减乘中常见的“好朋友数”凑整、拆数简算以及乘法分配律的正用与逆用，让多位数计算又快又准。",
     "difficulty": 2,
-    "tags": ["拓展专题", "凑整巧算", "乘法分配律"],
+    "tags": [
+      "拓展专题",
+      "凑整巧算",
+      "乘法分配律"
+    ],
     "blocks": [
       {
         "type": "concept",
         "title": "必背“好朋友数”凑整规律",
         "text": "① 加法凑整：观察个位凑 10 或末两位凑 100（如 68+32=100、75+25=100），可交换位置先加。\n② 连减凑整：a − b − c = a − (b + c)，当 b+c 是整十/整百数时先加再减。\n③ 乘法凑整：25×4=100，125×8=1000，看到 25 找 4，看到 125 找 8。"
+      },
+      {
+        "type": "svg",
+        "title": "简便运算黄金凑整搭档（25×4 · 125×8 · 分配律）",
+        "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 360 112' width='360' height='112'><rect width='360' height='112' rx='10' fill='#F8FAFC'/><rect x='16' y='18' width='100' height='36' rx='8' fill='#DCE5F2' stroke='#1F4178'/><text x='66' y='41' text-anchor='middle' font-size='13' font-weight='bold' fill='#1F4178'>25 × 4 = 100</text><rect x='128' y='18' width='112' height='36' rx='8' fill='#D9E8E1' stroke='#1A6247'/><text x='184' y='41' text-anchor='middle' font-size='13' font-weight='bold' fill='#1A6247'>125 × 8 = 1000</text><rect x='252' y='18' width='92' height='36' rx='8' fill='#EFE3C8' stroke='#8B5710'/><text x='298' y='41' text-anchor='middle' font-size='12' font-weight='bold' fill='#8B5710'>101 = 100+1</text><rect x='16' y='66' width='328' height='32' rx='6' fill='#F2EFF7' stroke='#3C347A'/><text x='180' y='87' text-anchor='middle' font-size='12' font-weight='bold' fill='#3C347A'>提公因数：a × b + a × c = a × (b + c)</text></svg>"
       },
       {
         "type": "concept",

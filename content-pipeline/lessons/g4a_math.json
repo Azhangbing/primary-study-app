@@ -20,6 +20,11 @@
         "text": "从右边起每 4 位分一级：个级（个、十、百、千）、万级（万、十万、百万、千万）、亿级（亿、十亿、百亿、千亿）。每相邻两个计数单位之间的进率都是 10。"
       },
       {
+        "type": "svg",
+        "title": "四位分级数位顺序表（亿级 · 万级 · 个级）",
+        "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 360 112' width='360' height='112'><rect width='360' height='112' rx='10' fill='#F8FAFC'/><rect x='14' y='14' width='108' height='26' rx='4' fill='#E6DDF0' stroke='#4E3582'/><text x='68' y='31' text-anchor='middle' font-size='12' font-weight='bold' fill='#3C347A'>亿 级</text><rect x='126' y='14' width='108' height='26' rx='4' fill='#DCE5F2' stroke='#1F4178'/><text x='180' y='31' text-anchor='middle' font-size='12' font-weight='bold' fill='#1F4178'>万 级</text><rect x='238' y='14' width='108' height='26' rx='4' fill='#D9E8E1' stroke='#1A6247'/><text x='292' y='31' text-anchor='middle' font-size='12' font-weight='bold' fill='#1A6247'>个 级</text><rect x='14' y='44' width='332' height='28' rx='4' fill='#FFFFFF' stroke='#CBD5E1'/><text x='28' y='62' font-size='10.5' fill='#334155'>千亿 百亿 十亿 亿</text><text x='137' y='62' font-size='10.5' fill='#1F4178'>千万 百万 十万 万</text><text x='253' y='62' font-size='10.5' fill='#1A6247'>千   百   十   个</text><line x1='124' y1='44' x2='124' y2='72' stroke='#9F2538' stroke-width='2' stroke-dasharray='3 2'/><line x1='236' y1='44' x2='236' y2='72' stroke='#9F2538' stroke-width='2' stroke-dasharray='3 2'/><text x='180' y='96' text-anchor='middle' font-size='11.5' fill='#9F2538' font-weight='bold'>从右往左每 4 位画虚线分级，每级末尾 0 不读</text></svg>"
+      },
+      {
         "type": "tip",
         "text": "读“0”口诀：每级末尾不管有几个 0，都不读；其他数位上有一个 0 或连续几个 0，都只读一个“零”。"
       },
@@ -242,6 +247,11 @@
         "type": "concept",
         "title": "路程模型三角公式",
         "text": "• 路程 = 速度 × 时间\n• 速度 = 路程 ÷ 时间\n• 时间 = 路程 ÷ 速度\n单位一定要匹配：速度是“米/分”，时间就必须换算成分钟。"
+      },
+      {
+        "type": "svg",
+        "title": "路程模型线段图：速度 × 时间 = 路程",
+        "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 360 112' width='360' height='112'><rect width='360' height='112' rx='10' fill='#F8FAFC'/><line x1='28' y1='56' x2='332' y2='56' stroke='#1F4178' stroke-width='3'/><line x1='28' y1='46' x2='28' y2='66' stroke='#1F4178' stroke-width='2.5'/><line x1='104' y1='50' x2='104' y2='62' stroke='#1F4178' stroke-width='2'/><line x1='180' y1='50' x2='180' y2='62' stroke='#1F4178' stroke-width='2'/><line x1='256' y1='50' x2='256' y2='62' stroke='#1F4178' stroke-width='2'/><line x1='332' y1='46' x2='332' y2='66' stroke='#1F4178' stroke-width='2.5'/><text x='66' y='44' text-anchor='middle' font-size='11' fill='#1A6247' font-weight='bold'>每小时 65 千米</text><text x='142' y='44' text-anchor='middle' font-size='10.5' fill='#64748B'>第2小时</text><text x='218' y='44' text-anchor='middle' font-size='10.5' fill='#64748B'>第3小时</text><text x='294' y='44' text-anchor='middle' font-size='10.5' fill='#64748B'>第4小时</text><path d='M 28 70 Q 180 92 332 70' fill='none' stroke='#9F2538' stroke-width='1.8' stroke-dasharray='4 3'/><text x='180' y='100' text-anchor='middle' font-size='12' fill='#9F2538' font-weight='bold'>总路程 = 速度 65 × 时间 4 = 260 千米</text></svg>"
       },
       {
         "type": "tip",

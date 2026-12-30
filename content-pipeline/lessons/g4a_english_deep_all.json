@@ -21,6 +21,35 @@
         "text": "表示经常、习惯性发生的动作或客观事实。\n常见时间标志词：often（经常）, always（总是）, usually（通常）, every day（每天）, on Sundays（每逢周日）。\n• 非三单主语（I / we / you / they）：动词用原形。例：We often read books together.\n• 三单主语（he / she / it / 单个人名）：动词要加 -s/-es！例：He often plays football."
       },
       {
+        "type": "vocab",
+        "items": [
+          {
+            "word": "always",
+            "phonetic": "/ˈɔːlweɪz/",
+            "meaning": "总是，一直（一般现在时标志词）",
+            "example": "She always helps me with my English."
+          },
+          {
+            "word": "often",
+            "phonetic": "/ˈɒfn/",
+            "meaning": "经常，常常",
+            "example": "He often plays football after school."
+          },
+          {
+            "word": "studies",
+            "phonetic": "/ˈstʌdiz/",
+            "meaning": "学习（study 的第三人称单数形式）",
+            "example": "My best friend studies very hard."
+          },
+          {
+            "word": "watches",
+            "phonetic": "/ˈwɒtʃɪz/",
+            "meaning": "观看（watch 的第三人称单数形式）",
+            "example": "Grandpa watches TV in the evening."
+          }
+        ]
+      },
+      {
         "type": "tip",
         "text": "三单变化口诀：\n1. 一般直接加 s（play → plays, read → reads）\n2. s/x/ch/sh/o 结尾加 es（go → goes, wash → washes, watch → watches）\n3. 辅音字母+y 变 y 为 i 加 es（study → studies）\n4. 特殊变化：have → has！"
       },
@@ -66,6 +95,35 @@
         "text": "• There is + 单数可数名词 / 不可数名词：There is a library near my home.\n• There are + 复数名词：There are two parks in my community.\n• 就近原则：哪个名词离 be 动词最近，就听它的！例：There is a book and two pens on the desk."
       },
       {
+        "type": "vocab",
+        "items": [
+          {
+            "word": "library",
+            "phonetic": "/ˈlaɪbrəri/",
+            "meaning": "图书馆",
+            "example": "There is a quiet library near my home."
+          },
+          {
+            "word": "playground",
+            "phonetic": "/ˈpleɪɡraʊnd/",
+            "meaning": "操场；游乐场",
+            "example": "There are many children on the playground."
+          },
+          {
+            "word": "supermarket",
+            "phonetic": "/ˈsuːpəmɑːkɪt/",
+            "meaning": "超市",
+            "example": "We can buy fresh fruit in the supermarket."
+          },
+          {
+            "word": "take a walk",
+            "phonetic": "/teɪk ə wɔːk/",
+            "meaning": "散步",
+            "example": "My parents often take a walk in the park."
+          }
+        ]
+      },
+      {
         "type": "tip",
         "text": "场所活动固定搭配：\n• park → take a walk / fly a kite\n• library → read books\n• playground → play football / run\n• hospital → see a doctor"
       },
@@ -109,6 +167,35 @@
         "type": "concept",
         "title": "现在进行时构成与标志词",
         "text": "表示说话这一刻“正在发生”的动作。\n公式：主语 + am / is / are + 动词-ing\n标志词：Look! / Listen! / now / right now / at the moment。\n• I am reading. | He/She/It is sweeping. | We/You/They are cleaning."
+      },
+      {
+        "type": "vocab",
+        "items": [
+          {
+            "word": "cleaning",
+            "phonetic": "/ˈkliːnɪŋ/",
+            "meaning": "正在打扫（clean 的现在分词）",
+            "example": "Look! They are cleaning the community park."
+          },
+          {
+            "word": "helping",
+            "phonetic": "/ˈhelpɪŋ/",
+            "meaning": "正在帮助",
+            "example": "She is helping an old man cross the street."
+          },
+          {
+            "word": "running",
+            "phonetic": "/ˈrʌnɪŋ/",
+            "meaning": "正在跑（重读闭音节双写 n 加 -ing）",
+            "example": "Listen! The boys are running on the grass."
+          },
+          {
+            "word": "making",
+            "phonetic": "/ˈmeɪkɪŋ/",
+            "meaning": "正在制作（去不发音 e 加 -ing）",
+            "example": "Chen Jie is making the bed now."
+          }
+        ]
       },
       {
         "type": "tip",

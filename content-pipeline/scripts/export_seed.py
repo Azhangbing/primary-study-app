@@ -79,17 +79,63 @@ def format_vertical_mul(a: int, b: int) -> str:
 
 
 _MUL_RE = re.compile(r"(\d{2,4})\s*×\s*(\d{2,3})")
+_FAST_CALC_EXPR_RE = re.compile(
+    r"(?:算式\s*|计算[：:]\s*|简便方法计算[：:]\s*)([0-9+\-−×÷()（）\s]+?)(?:\s*(?:巧算|简便|计算|的结果|=))"
+)
+
+
+def format_fast_calc_steps(item: dict) -> str:
+    """为多位数简便运算生成作业本风格的左对齐脱式巧算过程。"""
+    stem = item.get("stem", "")
+    exp = item.get("explanation") or {}
+    steps = exp.get("steps") or []
+    ans = str(item.get("answer", "")).strip()
+    if item.get("q_type") == "single_choice":
+        for opt in (item.get("options") or []):
+            if str(opt.get("key", "")).upper() == ans.upper():
+                ans = str(opt.get("text", "")).strip()
+                break
+    m = _FAST_CALC_EXPR_RE.search(stem)
+    if not m:
+        return ""
+    expr = re.sub(r"\s+", " ", m.group(1)).strip()
+    eq_lines = [f"  {expr}"]
+    for s in steps:
+        # 提取步骤里的形如 `A = B` 的等式片段
+        parts = re.findall(r"[（(]?\d[\d\s+\-×÷()（）]*=\s*\d[\d\s+\-×÷()（）]*", s)
+        for p in parts:
+            cleaned = p.strip().rstrip("。，；,.;")
+            # 拆出等号右侧作为脱式推进
+            if "=" in cleaned:
+                lhs, rhs = [x.strip() for x in cleaned.split("=", 1)]
+                if lhs and lhs != expr and not any(lhs in line for line in eq_lines):
+                    if any(op in lhs for op in ("+", "-", "×", "÷")) and len(lhs) >= len(expr) - 4:
+                        eq_lines.append(f"= {lhs}")
+                if rhs and rhs != ans and any(op in rhs for op in ("+", "-", "×", "÷")):
+                    if f"= {rhs}" not in eq_lines:
+                        eq_lines.append(f"= {rhs}")
+    if ans and ans.isdigit():
+        if f"= {ans}" not in eq_lines:
+            eq_lines.append(f"= {ans}")
+    return "\n".join(eq_lines) if len(eq_lines) >= 3 else ""
 
 
 def attach_vertical_if_needed(item: dict) -> None:
     if item.get("subject") != "math":
         return
-    if item.get("topic") != "三位数乘两位数":
-        return
     exp = item.get("explanation")
     if not isinstance(exp, dict):
         return
     if exp.get("vertical"):
+        return
+    topic = item.get("topic")
+    if topic == "多位数简便运算":
+        fc_box = format_fast_calc_steps(item)
+        if fc_box:
+            exp["vertical"] = fc_box
+            item["explanation"] = exp
+        return
+    if topic != "三位数乘两位数":
         return
     m = _MUL_RE.search(item.get("stem", ""))
     if not m:
@@ -137,6 +183,50 @@ _EXAM_METHOD_MAP: dict[tuple[str, str], tuple[str, str]] = {
 }
 
 
+_FINE_METHOD_RULES: list[tuple[str, tuple[str, ...], str]] = [
+    # 语文细分解题方法
+    ("chinese", ("注音", "读音", "拼音"), "逐字拼读声母、韵母和声调，重点留意平翘舌、前后鼻音与声调标注位置。"),
+    ("chinese", ("反义词",), "先明确词义的中心方向，再找感情色彩和词性都对称相反的词语。"),
+    ("chinese", ("近义词",), "把备选词放回原句语境试读，选词义最贴近、搭配最自然的一项。"),
+    ("chinese", ("错别字", "字形", "形近字"), "结合偏旁表义规律区分形近字，再联系词语意思验证用字是否准确。"),
+    ("chinese", ("多音字",), "牢记“据义定音”：先看这个字在词里表什么意思，再锁定准确读音。"),
+    ("chinese", ("默写", "古诗", "诗句", "名言"), "先回忆全诗情境与上下句对仗，再检查易错难写字与作者朝代对应。"),
+    ("chinese", ("文言",), "采用“组词法”和“联系上下文法”推敲文言单字实词含义，再顺畅串译全句。"),
+    ("chinese", ("比喻", "拟人", "排比", "夸张", "反问", "设问", "修辞"), "先抓修辞标志词（像/犹如→比喻，人的动作→拟人，自问自答→设问），再体会画面与情感。"),
+    ("chinese", ("病句", "修改"), "先通读全句找常见病因（搭配不当/成分残缺/语义重复/词序颠倒），做最小改动。"),
+    ("chinese", ("短文阅读", "阅读"), "带着问题回原文圈画关键句，信息题忠实原文，主旨题重点看开头、结尾与抒情句。"),
+    ("chinese", ("说明方法", "习作"), "列数字看数据、作比较看对比对象、打比方看喻体、举例子看“例如”，习作题抓细节与顺序。"),
+    # 数学细分解题方法
+    ("math", ("近似数", "四舍五入"), "先找到“省略哪一位后面的尾数”，只看它右边紧邻的一位：≥5 向前进 1，<5 直接舍去。"),
+    ("math", ("比较", "大小"), "大数比大小先数位数（位数多的数大），位数相同则从最高位起逐位比较。"),
+    ("math", ("末尾有0",), "末尾有 0 的乘法先把 0 前面的数相乘，再数清两个因数末尾共有几个 0 补在积的后面。"),
+    ("math", ("角的度量", "平角", "直角", "补角"), "牢记直角 90°、平角 180°、周角 360°，看图找拼角或补角直接做加减运算。"),
+    ("math", ("垂线", "垂直", "平行"), "紧扣“在同一平面内”“点到直线垂线段最短”“平行线间距离处处相等”三条几何判据。"),
+    ("math", ("梯形", "平行四边形"), "平行四边形两组对边平行且相等；梯形只有一组对边平行，高是两底间的垂线段。"),
+    # 英语细分解题方法
+    ("english", ("三单", "一般现在时"), "先圈主语：第三人称单数（he/she/it/单数人名）动词加 s/es；I/we/you/they 及助动词后用原形。"),
+    ("english", ("进行时", "现在分词"), "抓标志词 Look!/Listen!/now，先配准 am/is/are，再检查 -ing 变形（直加 / 去 e / 双写）。"),
+    ("english", ("物主代词", "Whose"), "口诀“有名则形，无名则名”：空后有名词填 my/your/his，无名词填 mine/yours/his。"),
+    ("english", ("冠词", "a/an"), "只看单词第一个【发音音素】：元音音素（如 office /ɒ/、apple /æ/）前用 an，其余用 a。"),
+    ("english", ("There be",), "There be 遵循“就近原则”：紧邻单数或不可数名词用 is，复数名词用 are，绝不用 have。"),
+    ("english", ("拼写", "词汇"), "结合音标与自然拼读拆解音节，注意字母组合发音及名词单复数、动词形态。"),
+    ("english", ("听力", "阅读", "交际"), "先看清疑问词（What/Where/Whose/Which）和人称性别，从音频或对话中抓取核心词匹配。"),
+]
+
+
+def _refine_method(item: dict, default_method: str) -> str:
+    subj = item.get("subject", "")
+    haystack = " ".join([
+        str(item.get("source_tag", "")),
+        str(item.get("topic", "")),
+        str(item.get("stem", ""))[:80],
+    ])
+    for r_subj, keywords, method_text in _FINE_METHOD_RULES:
+        if r_subj == subj and any(kw in haystack for kw in keywords):
+            return method_text
+    return default_method
+
+
 def enrich_explanation(item: dict) -> None:
     exp = item.get("explanation")
     if not isinstance(exp, dict):
@@ -151,7 +241,7 @@ def enrich_explanation(item: dict) -> None:
         tag = (item.get("source_tag") or "").strip()
         exp["exam_point"] = f"{topic} · {tag}" if tag and tag != topic else default_exam
     if not exp.get("method"):
-        exp["method"] = default_method
+        exp["method"] = _refine_method(item, default_method)
     steps = list(exp.get("steps") or [])
     tip = (exp.get("key_point") or "").strip()
     if len(steps) < 2:

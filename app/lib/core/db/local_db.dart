@@ -2,6 +2,7 @@ import 'dart:convert';
 
 import 'package:flutter/services.dart' show rootBundle;
 import 'package:path/path.dart' as p;
+import 'package:shared_preferences/shared_preferences.dart';
 import 'package:sqflite/sqflite.dart';
 
 import '../../models/study_models.dart';
@@ -18,7 +19,7 @@ class LocalDb {
     final path = p.join(dir, 'primary_study.db');
     _db = await openDatabase(
       path,
-      version: 6,
+      version: 7,
       onCreate: (database, version) async {
         await _createTables(database);
       },
@@ -173,6 +174,11 @@ class LocalDb {
     final raw = await rootBundle.loadString('assets/seed/seed_g4a.json');
     final data = jsonDecode(raw) as Map<String, dynamic>;
     final batch = database.batch();
+
+    // 仅刷新 3 张公开教学内容表（清掉已去重的旧题目），100% 保留个人学习记录与错题本
+    batch.delete('curriculum_nodes');
+    batch.delete('knowledge_points');
+    batch.delete('questions');
 
     for (final item in (data['curriculum_nodes'] as List)) {
       batch.insert(
@@ -790,5 +796,142 @@ class LocalDb {
       for (final r in rows)
         (r['topic'] ?? '综合') as String: ((r['cnt'] ?? 0) as num).toInt(),
     };
+  }
+
+  /// 仅拉取带 audio_text 的英语听力题（用于「英语盲听」训练）
+  Future<List<QuestionItem>> getAudioQuestions({
+    required int grade,
+    required String semester,
+    required String subject,
+    int limit = 15,
+  }) async {
+    final database = await db;
+    final rows = await database.query(
+      'questions',
+      where: "grade = ? AND semester = ? AND subject = ? AND media_json LIKE '%audio_text%'",
+      whereArgs: [grade, semester, subject],
+    );
+    final all = rows
+        .map(QuestionItem.fromDbMap)
+        .where((q) => (q.audioText ?? '').trim().isNotEmpty)
+        .toList();
+    // 优先排入新增的情景盲听题（_v09_lst_）与精选非批量题
+    final listeningCurated =
+        all.where((q) => q.id.contains('_lst_')).toList()..shuffle();
+    final otherCurated =
+        all.where((q) => !q.id.contains('_lst_') && !q.id.contains('_b_')).toList()
+          ..shuffle();
+    final bulk = all.where((q) => q.id.contains('_b_')).toList()..shuffle();
+    final merged = [...listeningCurated, ...otherCurated, ...bulk];
+    if (merged.length > limit) {
+      return merged.sublist(0, limit);
+    }
+    return merged;
+  }
+
+  /// 导出纯本地学习档案 JSON（仅含个人记录：练习历史、错题本、课时进度、星星/连胜）
+  Future<String> exportLearningBackupJson() async {
+    final database = await db;
+    final prefs = await SharedPreferences.getInstance();
+    final sessions = await database.query('practice_sessions');
+    final attempts = await database.query('practice_attempts');
+    final wrongBook = await database.query('wrong_book');
+    final lessonProgress = await database.query('lesson_progress');
+
+    final payload = {
+      'backup_version': 1,
+      'exported_at': DateTime.now().toIso8601String(),
+      'rewards': {
+        'total_stars': prefs.getInt('reward_total_stars') ?? 0,
+        'streak_days': prefs.getInt('reward_streak_days') ?? 0,
+        'last_study_day': prefs.getString('reward_streak_last_date') ?? '',
+      },
+      'practice_sessions': sessions,
+      'practice_attempts': attempts,
+      'wrong_book': wrongBook,
+      'lesson_progress': lessonProgress,
+    };
+    return const JsonEncoder.withIndent('  ').convert(payload);
+  }
+
+  /// 从 JSON 文本导入学习档案（合并覆盖，不清空公开题库）
+  Future<({int sessions, int wrongCount, int lessons})>
+      importLearningBackupJson(String rawJson) async {
+    final decoded = jsonDecode(rawJson);
+    if (decoded is! Map<String, dynamic> ||
+        decoded['backup_version'] == null) {
+      throw const FormatException('备份格式不正确，请粘贴完整的学习档案 JSON');
+    }
+
+    final sessions = (decoded['practice_sessions'] as List? ?? const [])
+        .map((e) => Map<String, dynamic>.from(e as Map))
+        .toList();
+    final attempts = (decoded['practice_attempts'] as List? ?? const [])
+        .map((e) => Map<String, dynamic>.from(e as Map))
+        .toList();
+    final wrongRows = (decoded['wrong_book'] as List? ?? const [])
+        .map((e) => Map<String, dynamic>.from(e as Map))
+        .toList();
+    final lessonRows = (decoded['lesson_progress'] as List? ?? const [])
+        .map((e) => Map<String, dynamic>.from(e as Map))
+        .toList();
+
+    final database = await db;
+    await database.transaction((txn) async {
+      final batch = txn.batch();
+      for (final r in sessions) {
+        batch.insert(
+          'practice_sessions',
+          r,
+          conflictAlgorithm: ConflictAlgorithm.replace,
+        );
+      }
+      for (final r in attempts) {
+        batch.insert(
+          'practice_attempts',
+          r,
+          conflictAlgorithm: ConflictAlgorithm.replace,
+        );
+      }
+      for (final r in wrongRows) {
+        batch.insert(
+          'wrong_book',
+          r,
+          conflictAlgorithm: ConflictAlgorithm.replace,
+        );
+      }
+      for (final r in lessonRows) {
+        batch.insert(
+          'lesson_progress',
+          r,
+          conflictAlgorithm: ConflictAlgorithm.replace,
+        );
+      }
+      await batch.commit(noResult: true);
+    });
+
+    final rewards = decoded['rewards'];
+    if (rewards is Map) {
+      final prefs = await SharedPreferences.getInstance();
+      final stars = (rewards['total_stars'] as num?)?.toInt();
+      final streak = (rewards['streak_days'] as num?)?.toInt();
+      final day = rewards['last_study_day'] as String?;
+      if (stars != null && stars > (prefs.getInt('reward_total_stars') ?? 0)) {
+        await prefs.setInt('reward_total_stars', stars);
+      }
+      if (streak != null &&
+          streak > (prefs.getInt('reward_streak_days') ?? 0)) {
+        await prefs.setInt('reward_streak_days', streak);
+      }
+      if (day != null && day.isNotEmpty) {
+        await prefs.setString('reward_streak_last_date', day);
+      }
+    }
+
+    return (
+      sessions: sessions.length,
+      wrongCount: wrongRows.length,
+      lessons: lessonRows.length,
+    );
   }
 }

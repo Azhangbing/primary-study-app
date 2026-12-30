@@ -31943,50 +31943,6 @@
     "verified_by": "rule"
   },
   {
-    "id": "q_zh_g4a_b_0921",
-    "edition_id": "tongbian_2026_zh",
-    "node_id": "zh_g4a_u2_l5",
-    "grade": 4,
-    "semester": "up",
-    "subject": "chinese",
-    "topic": "修辞手法",
-    "knowledge_point_ids": [
-      "zh_g4a_u2_kp01"
-    ],
-    "q_type": "single_choice",
-    "difficulty": 3,
-    "source_tag": "考试高频·修辞归类",
-    "stem": "下列句子中，所用修辞手法与其他三项不同的是（  ）。",
-    "media": {},
-    "options": [
-      {
-        "key": "A",
-        "text": "风在吼，马在叫，黄河在咆哮！"
-      },
-      {
-        "key": "B",
-        "text": "是谁来呼风唤雨呢？当然是人类。"
-      },
-      {
-        "key": "C",
-        "text": "我仿佛看见它们在对我眨眼，仿佛听见它们在小声说话。"
-      },
-      {
-        "key": "D",
-        "text": "头白的芦苇，也妆成一瞬的红颜了。"
-      }
-    ],
-    "answer": "B",
-    "explanation": {
-      "steps": [
-        "其余三项均为拟人。",
-        "不同项为设问：自问自答，引起读者思考。"
-      ],
-      "key_point": "做归类题先逐句标注修辞再对比。"
-    },
-    "verified_by": "rule"
-  },
-  {
     "id": "q_zh_g4a_b_0922",
     "edition_id": "tongbian_2026_zh",
     "node_id": "zh_g4a_u3_l9",
